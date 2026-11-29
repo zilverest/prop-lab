@@ -1000,3 +1000,5 @@ ts,snapshot_ts,board_date,week_key,event_id,commence_time,home,away,hours_to_kic
 2026-11-29T17:06:01Z,2026-11-29T17:04:26Z,2026-11-29,2026-11-23,819067,2026-11-29T21:25:00Z,Arizona Cardinals,Washington Commanders,4.32,fresh,762,2,0,1,7944,0,12,14,,fresh
 2026-11-29T17:06:01Z,2026-11-29T17:04:26Z,2026-11-29,2026-11-23,819066,2026-11-29T21:25:00Z,San Francisco 49ers,Seattle Seahawks,4.32,fresh,796,7,4,17,10808,8,16,24,,fresh
 2026-11-29T17:06:01Z,2026-11-29T17:04:26Z,2026-11-29,2026-11-23,819029,2026-11-30T01:20:00Z,Cleveland Browns,Las Vegas Raiders,8.23,fresh,694,7,1,19,8658,0,22,28,,fresh
+2026-11-29T23:17:30Z,2026-11-29T23:17:01Z,2026-11-29,2026-11-23,819029,2026-11-30T01:20:00Z,Cleveland Browns,Las Vegas Raiders,2.04,fresh,744,5,0,9,11776,0,24,28,,fresh
+2026-11-29T23:17:30Z,2026-11-29T23:17:01Z,2026-11-29,2026-11-23,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,25.96,fresh,788,2,0,1,11054,0,26,34,,fresh
