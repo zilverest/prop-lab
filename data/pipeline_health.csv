@@ -639,3 +639,4 @@ ts,phase,status,events,rows,api_calls,api_remaining,note
 2026-11-29T03:54:27Z,research,ok,0,0,0,,legacy_auto=False; sgp_obs=10
 2026-11-29T04:16:32Z,capture,ok,12,1759,98,4890,hours_before=144; shadow=22; e1=3
 2026-11-29T04:16:58Z,research,ok,0,0,7,4873,legacy_auto=True; sgp_obs=10
+2026-11-29T07:49:36Z,capture,ok,10,4062,36,4748,hours_before=30.0; shadow=22; e1=11
