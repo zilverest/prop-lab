@@ -21275,3 +21275,988 @@ ts,sport,event_id,commence_time,hours_to_kick,market,player,side,team,open_point
 2026-11-29T07:48:36Z,football_nfl,819043,2026-11-29T18:00:00Z,10.19,player_pass_completions,Michael Penix Jr.,Under,,17.5,17.5,15,3,lengthening,-0.0256,0.0,7.7
 2026-11-29T07:48:36Z,football_nfl,819043,2026-11-29T18:00:00Z,10.19,player_receptions,Justin Jefferson,Under,,7.5,7.5,9,3,lengthening,-0.0241,0.0,7.2
 2026-11-29T07:48:36Z,football_nfl,819043,2026-11-29T18:00:00Z,10.19,player_pass_yds,Michael Penix Jr.,Over,,197.5,197.5,8,3,lengthening,-0.0227,0.0,6.8
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Chris Olave,Over,,66.5,67.5,11,7,point_up,0.0,1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Chris Olave,Under,,66.5,67.5,11,7,point_up,0.0,1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Devaughn Vele,Over,,25.5,23.5,9,9,point_down,0.0,-1.56,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Devaughn Vele,Under,,25.5,23.5,9,9,point_down,0.0,-1.56,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Tee Higgins,Over,,66.0,63.0,13,8,point_down,0.0,-4.38,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Tee Higgins,Under,,66.0,63.0,13,8,point_down,0.0,-4.38,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Samaje Perine,Over,,26.5,28.5,9,9,point_up,0.0,2.11,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Samaje Perine,Under,,26.5,28.5,9,9,point_up,0.0,2.11,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Travis Etienne Jr.,Over,,46.5,48.5,18,17,point_up,0.0,2.41,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Travis Etienne Jr.,Under,,46.5,48.5,18,17,point_up,0.0,2.41,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Mike Gesicki,Over,,25.5,24.5,10,7,point_down,0.0,-1.14,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Mike Gesicki,Under,,25.5,24.5,10,7,point_down,0.0,-1.14,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Tyler Shough,Over,,37.5,36.5,10,10,point_down,0.0,-1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Tyler Shough,Under,,37.5,36.5,10,10,point_down,0.0,-1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_completions,Joe Burrow,Over,,26.5,25.5,10,10,point_down,0.0,-1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_completions,Joe Burrow,Under,,26.5,25.5,10,10,point_down,0.0,-1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_yds,Joe Burrow,Over,,284.0,281.0,8,8,point_down,0.0,-6.0,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_yds,Joe Burrow,Under,,284.0,281.0,8,8,point_down,0.0,-6.0,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_yds,Tyler Shough,Over,,232.5,229.5,9,8,point_down,0.0,-3.0,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_yds,Tyler Shough,Under,,232.5,229.5,9,8,point_down,0.0,-3.0,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Ja'Marr Chase,Over,,95.0,93.0,10,6,point_down,0.0,-1.83,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Ja'Marr Chase,Under,,95.0,93.0,10,6,point_down,0.0,-1.83,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Chase Brown,Over,,44.5,43.5,10,7,point_down,0.0,-1.14,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Chase Brown,Under,,44.5,43.5,10,7,point_down,0.0,-1.14,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Tyler Shough,Over,,20.5,22.5,9,6,point_up,0.0,1.83,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Tyler Shough,Under,,20.5,22.5,9,6,point_up,0.0,1.83,100.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Samaje Perine,Over,,9.5,8.5,7,6,point_down,0.0,-1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Samaje Perine,Under,,9.5,8.5,7,6,point_down,0.0,-1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Chase Brown,Over,,28.5,27.5,6,5,point_down,0.0,-1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Chase Brown,Under,,28.5,27.5,6,5,point_down,0.0,-1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Joe Burrow,Over,,37.5,36.5,5,5,point_down,0.0,-1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Joe Burrow,Under,,37.5,36.5,5,5,point_down,0.0,-1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Noah Fant,Over,,21.5,20.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Noah Fant,Under,,21.5,20.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Joe Burrow,Over,,6.5,7.5,5,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Joe Burrow,Under,,6.5,7.5,5,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_attempts,Samaje Perine,Over,,6.5,7.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_attempts,Samaje Perine,Under,,6.5,7.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_receptions,Tee Higgins,Over,,5.5,4.5,3,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_receptions,Tee Higgins,Under,,5.5,4.5,3,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_attempts,Chase Brown,Over,,12.5,13.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_attempts,Chase Brown,Under,,12.5,13.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_completions,Joe Burrow,30+ Passing Completions,,,,6,5,lengthening,-0.0564,,28.2
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_attempts,Tyler Shough,Under,,4.5,4.5,8,7,shortening,0.0378,0.0,26.4
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_attempts,Tyler Shough,Over,,4.5,4.5,8,6,lengthening,-0.0413,0.0,24.8
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Travis Etienne Jr.,50+ Rushing Yards,,,,8,5,shortening,0.0411,,20.5
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_completions,Joe Burrow,Over,,25.5,25.5,19,5,lengthening,-0.0408,0.0,20.4
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Travis Etienne Jr.,Under,,59.5,59.5,5,5,lengthening,-0.04,0.0,20.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_completions,Joe Burrow,28+ Passing Completions,,,,4,3,lengthening,-0.0648,,19.5
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_receptions,Jack Endries,Over,,1.5,1.5,23,4,lengthening,-0.0478,0.0,19.1
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Travis Etienne Jr.,40+ Rushing Yards,,,,7,4,shortening,0.0464,,18.5
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_receptions,Samaje Perine,Under,,1.5,1.5,24,4,shortening,0.0451,0.0,18.1
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_receptions,Jack Endries,Under,,1.5,1.5,23,4,shortening,0.0446,0.0,17.8
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Travis Etienne Jr.,Under,,47.5,47.5,9,3,lengthening,-0.0595,0.0,17.8
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_receptions,Samaje Perine,Over,,1.5,1.5,25,4,lengthening,-0.0428,0.0,17.1
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_yds,Tyler Shough,Over,,224.5,224.5,6,4,lengthening,-0.0404,0.0,16.1
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_completions,Joe Burrow,24+ Passing Completions,,,,4,3,lengthening,-0.0526,,15.8
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Samaje Perine,25+ Rushing Yards,,,,8,4,shortening,0.0387,,15.5
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Travis Etienne Jr.,Under,,49.5,49.5,7,4,lengthening,-0.0377,0.0,15.1
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_receptions,Tee Higgins,4+ Receptions,,,,11,3,lengthening,-0.048,,14.4
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Devaughn Vele,30+ Receiving Yards,,,,8,5,lengthening,-0.0282,,14.1
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Travis Etienne Jr.,Over,,45.5,45.5,4,3,shortening,0.0465,0.0,13.9
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_receptions,Devaughn Vele,Over,,2.5,2.5,24,4,lengthening,-0.0343,0.0,13.7
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_completions,Joe Burrow,Under,,25.5,25.5,19,3,shortening,0.0457,0.0,13.7
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Travis Etienne Jr.,60+ Rushing Yards,,,,6,3,shortening,0.0446,,13.4
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_completions,Tyler Shough,Under,,22.5,22.5,18,3,shortening,0.0441,0.0,13.2
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Samaje Perine,30+ Rushing Yards,,,,8,3,shortening,0.0438,,13.2
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_yds,Tyler Shough,Under,,224.5,224.5,6,4,shortening,0.033,0.0,13.2
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_receptions,Devaughn Vele,4+ Receptions,,,,11,4,lengthening,-0.0323,,12.9
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Devaughn Vele,40+ Receiving Yards,,,,10,5,lengthening,-0.0248,,12.4
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_receptions,Devaughn Vele,5+ Receptions,,,,10,4,lengthening,-0.0308,,12.3
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_receptions,Samaje Perine,2+ Receptions,,,,8,3,lengthening,-0.0402,,12.1
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Travis Etienne Jr.,Under,,48.5,48.5,8,3,lengthening,-0.0399,0.0,12.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_completions,Joe Burrow,32+ Passing Completions,,,,4,3,lengthening,-0.0401,,12.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_receptions,Devaughn Vele,Under,,2.5,2.5,23,3,shortening,0.0389,0.0,11.7
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Samaje Perine,40+ Rushing Yards,,,,10,3,shortening,0.0391,,11.7
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Samaje Perine,20+ Rushing Yards,,,,8,3,shortening,0.0386,,11.6
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_receptions,Chris Olave,Under,,5.5,5.5,25,4,shortening,0.0287,0.0,11.5
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Travis Etienne Jr.,Over,,48.5,48.5,8,3,shortening,0.0377,0.0,11.3
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_receptions,Chris Olave,Over,,5.5,5.5,26,4,lengthening,-0.0277,0.0,11.1
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Travis Etienne Jr.,70+ Rushing Yards,,,,6,3,shortening,0.0367,,11.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Devaughn Vele,20+ Receiving Yards,,,,8,4,lengthening,-0.0273,,10.9
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_completions,Joe Burrow,22+ Passing Completions,,,,3,3,lengthening,-0.0364,,10.9
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_attempts,Chase Brown,Under,,11.5,11.5,17,5,lengthening,-0.0216,0.0,10.8
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_completions,Tyler Shough,Over,,22.5,22.5,19,3,lengthening,-0.035,0.0,10.5
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Tee Higgins,Under,,59.5,59.5,6,3,shortening,0.035,0.0,10.5
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_receptions,Samaje Perine,3+ Receptions,,,,9,3,lengthening,-0.0341,,10.2
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_receptions,Devaughn Vele,3+ Receptions,,,,10,3,lengthening,-0.0332,,10.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Ja'Marr Chase,Under,,92.5,92.5,10,3,lengthening,-0.0323,0.0,9.7
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_yds,Tyler Shough,Over,,199.5,199.5,6,3,lengthening,-0.0325,0.0,9.7
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Samaje Perine,20+ Receiving Yards,,,,7,3,lengthening,-0.0315,,9.4
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_attempts,Chase Brown,Over,,11.5,11.5,18,4,shortening,0.023,0.0,9.2
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_pass_completions,Joe Burrow,20+ Passing Completions,,,,4,3,lengthening,-0.0308,,9.2
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_attempts,Joe Burrow,Over,,2.5,2.5,6,4,shortening,0.0227,0.0,9.1
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Samaje Perine,50+ Rushing Yards,,,,11,3,shortening,0.0296,,8.9
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_yds,Travis Etienne Jr.,Over,,49.5,49.5,7,3,shortening,0.0288,0.0,8.6
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_receptions,Chase Brown,Over,,4.5,4.5,26,3,lengthening,-0.0284,0.0,8.5
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_attempts,Chase Brown,16+ Rushing Attempts,,,,4,3,shortening,0.0282,,8.4
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Devaughn Vele,25+ Receiving Yards,,,,7,3,lengthening,-0.0267,,8.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_attempts,Samaje Perine,10+ Rushing Attempts,,,,5,3,shortening,0.0259,,7.8
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_rush_attempts,Samaje Perine,Over,,7.5,7.5,21,3,shortening,0.0232,0.0,7.0
+2026-11-29T14:40:46Z,football_nfl,53186,2026-11-29T18:00:00Z,3.32,player_reception_yds,Tee Higgins,50+ Receiving Yards,,,,11,3,shortening,0.0234,,7.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Calvin Ridley,Over,,12.5,10.5,9,5,point_down,0.0,-1.8,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Calvin Ridley,Under,,12.5,10.5,9,5,point_down,0.0,-1.8,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Chimere Dike,Over,,31.5,29.5,13,10,point_down,0.0,-2.3,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Chimere Dike,Under,,31.5,29.5,13,10,point_down,0.0,-2.3,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Daniel Bellinger,Over,,7.5,6.5,15,11,point_down,0.0,-1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Daniel Bellinger,Under,,7.5,6.5,15,11,point_down,0.0,-1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Elic Ayomanor,Over,,25.5,27.5,14,14,point_up,0.0,1.57,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Elic Ayomanor,Under,,25.5,27.5,14,14,point_up,0.0,1.57,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Trevor Lawrence,Over,,29.5,30.5,8,8,point_up,0.0,1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Trevor Lawrence,Under,,29.5,30.5,8,8,point_up,0.0,1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Tony Pollard,Over,,17.5,15.5,7,4,point_down,0.0,-2.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Tony Pollard,Under,,17.5,15.5,7,4,point_down,0.0,-2.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Josh Cameron,Over,,41.0,42.5,10,6,point_up,0.0,1.17,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Josh Cameron,Under,,41.0,42.5,10,6,point_up,0.0,1.17,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_pass_yds,Cam Ward,Over,,213.5,214.5,5,5,point_up,0.0,3.4,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_pass_yds,Cam Ward,Under,,213.5,214.5,5,5,point_up,0.0,3.4,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Carnell Tate,Over,,51.5,54.0,7,6,point_up,0.0,2.5,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Carnell Tate,Under,,51.5,54.0,7,6,point_up,0.0,2.5,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Jakobi Meyers,Over,,68.5,66.5,13,11,point_down,0.0,-1.82,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Jakobi Meyers,Under,,68.5,66.5,13,11,point_down,0.0,-1.82,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_pass_yds,Cameron Ward,Over,,205.5,214.5,3,3,point_up,0.0,6.33,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_pass_yds,Cameron Ward,Under,,205.5,214.5,3,3,point_up,0.0,6.33,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Xavier Restrepo,Over,,5.5,3.5,5,5,point_down,0.0,-1.8,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Xavier Restrepo,Under,,5.5,3.5,5,5,point_down,0.0,-1.8,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Travis Hunter,Over,,13.5,12.5,9,9,point_down,0.0,-1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Travis Hunter,Under,,13.5,12.5,9,9,point_down,0.0,-1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,LeQuint Allen,Over,,4.5,5.5,5,5,point_up,0.0,1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,LeQuint Allen,Under,,4.5,5.5,5,5,point_up,0.0,1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Chimere Dike,Over,,3.5,2.5,5,5,point_down,0.0,-1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Chimere Dike,Under,,3.5,2.5,5,5,point_down,0.0,-1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Xavier Restrepo,Under,,0.5,0.5,21,4,shortening,0.1727,0.0,69.1
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Gunnar Helm,Over,,21.5,20.5,7,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Gunnar Helm,Under,,21.5,20.5,7,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Jakobi Meyers,Over,,5.5,4.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Jakobi Meyers,Under,,5.5,4.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Brenton Strange,Over,,41.5,40.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Brenton Strange,Under,,41.5,40.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_pass_completions,Cameron Ward,Over,,22.5,21.5,6,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_pass_completions,Cameron Ward,Under,,22.5,21.5,6,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Daniel Bellinger,Under,,7.5,7.5,6,4,shortening,0.117,0.0,46.8
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_pass_yds,Trevor Lawrence,Over,,261.5,262.5,6,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_pass_yds,Trevor Lawrence,Under,,261.5,262.5,6,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Nate Boerkircher,Over,,10.5,11.5,6,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Nate Boerkircher,Under,,10.5,11.5,6,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Brian Thomas,Over,,33.5,34.5,4,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Brian Thomas,Under,,33.5,34.5,4,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Gunnar Helm,Over,,2.5,3.5,6,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Gunnar Helm,Under,,2.5,3.5,6,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Elic Ayomanor,Under,,2.5,2.5,25,12,lengthening,-0.0356,0.0,42.8
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Elic Ayomanor,Over,,2.5,2.5,26,10,shortening,0.0346,0.0,34.6
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Chimere Dike,3+ Receptions,,,,10,8,lengthening,-0.0432,,34.5
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Chimere Dike,Over,,3.5,3.5,20,8,lengthening,-0.0327,0.0,26.2
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Daniel Bellinger,Under,,9.5,9.5,4,4,shortening,0.0639,0.0,25.6
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Daniel Bellinger,Over,,9.5,9.5,5,4,lengthening,-0.0599,0.0,24.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Chimere Dike,40+ Receiving Yards,,,,11,6,lengthening,-0.0383,,23.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Chimere Dike,5+ Receptions,,,,10,7,lengthening,-0.0322,,22.5
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Chimere Dike,4+ Receptions,,,,11,6,lengthening,-0.0373,,22.4
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Chimere Dike,50+ Receiving Yards,,,,11,7,lengthening,-0.0314,,22.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Chimere Dike,Over,,29.5,29.5,13,5,lengthening,-0.0439,0.0,21.9
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Chimere Dike,Under,,29.5,29.5,13,6,shortening,0.0363,0.0,21.8
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Xavier Restrepo,Over,,0.5,0.5,21,4,lengthening,-0.0545,0.0,21.8
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Elic Ayomanor,4+ Receptions,,,,11,6,shortening,0.0357,,21.4
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Chimere Dike,30+ Receiving Yards,,,,9,5,lengthening,-0.0424,,21.2
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Chimere Dike,Under,,3.5,3.5,19,6,shortening,0.0346,0.0,20.8
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Daniel Bellinger,10+ Receiving Yards,,,,6,5,lengthening,-0.0409,,20.5
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Elic Ayomanor,3+ Receptions,,,,8,5,shortening,0.0406,,20.3
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Elic Ayomanor,Under,,29.5,29.5,5,5,lengthening,-0.0392,0.0,19.6
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Chimere Dike,20+ Receiving Yards,,,,9,5,lengthening,-0.0378,,18.9
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Daniel Bellinger,20+ Receiving Yards,,,,6,5,lengthening,-0.0364,,18.2
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Elic Ayomanor,20+ Receiving Yards,,,,8,5,shortening,0.0355,,17.8
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Elic Ayomanor,Over,,26.5,26.5,12,4,shortening,0.044,0.0,17.6
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Chimere Dike,6+ Receptions,,,,11,7,lengthening,-0.025,,17.5
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Elic Ayomanor,Over,,29.5,29.5,6,5,shortening,0.0341,0.0,17.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Chimere Dike,Over,,2.5,2.5,14,5,lengthening,-0.0337,0.0,16.8
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Elic Ayomanor,2+ Receptions,,,,10,5,shortening,0.0336,,16.8
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Gunnar Helm,3+ Receptions,,,,9,5,lengthening,-0.0336,,16.8
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Chimere Dike,Under,,30.5,30.5,10,3,shortening,0.0554,0.0,16.6
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Chimere Dike,25+ Receiving Yards,,,,6,5,lengthening,-0.0332,,16.6
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Tony Pollard,Under,,3.5,3.5,21,4,shortening,0.0411,0.0,16.4
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Chimere Dike,60+ Receiving Yards,,,,9,5,lengthening,-0.0328,,16.4
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Daniel Bellinger,Under,,10.5,10.5,3,3,shortening,0.0514,0.0,15.4
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Tony Pollard,Over,,3.5,3.5,22,4,lengthening,-0.0383,0.0,15.3
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Chimere Dike,Over,,27.5,27.5,7,3,lengthening,-0.0499,0.0,15.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Calvin Ridley,Over,,10.5,10.5,8,3,lengthening,-0.0491,0.0,14.7
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Daniel Bellinger,Over,,6.5,6.5,15,4,lengthening,-0.0368,0.0,14.7
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Trevor Lawrence,30+ Passing Attempts,,,,4,4,shortening,0.0362,,14.5
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Elic Ayomanor,40+ Receiving Yards,,,,10,5,shortening,0.0288,,14.4
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Gunnar Helm,2+ Receptions,,,,10,5,lengthening,-0.0285,,14.3
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Jakobi Meyers,Under,,66.5,66.5,13,3,shortening,0.0462,0.0,13.9
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Gunnar Helm,4+ Receptions,,,,11,4,lengthening,-0.0347,,13.9
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Calvin Ridley,Over,,14.5,14.5,5,4,lengthening,-0.0337,0.0,13.5
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Elic Ayomanor,30+ Receiving Yards,,,,8,4,shortening,0.0332,,13.3
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Daniel Bellinger,Over,,7.5,7.5,6,3,lengthening,-0.0443,0.0,13.3
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Gunnar Helm,Over,,2.5,2.5,20,4,lengthening,-0.0322,0.0,12.9
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Chimere Dike,2+ Receptions,,,,10,5,lengthening,-0.0251,,12.6
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Elic Ayomanor,Over,,19.5,19.5,6,4,shortening,0.0316,0.0,12.6
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Calvin Ridley,Under,,14.5,14.5,4,4,shortening,0.0311,0.0,12.4
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Calvin Ridley,20+ Receiving Yards,,,,8,4,lengthening,-0.0307,,12.3
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Elic Ayomanor,Under,,19.5,19.5,5,4,lengthening,-0.0304,0.0,12.1
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Daniel Bellinger,15+ Receiving Yards,,,,3,3,lengthening,-0.04,,12.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Elic Ayomanor,25+ Receiving Yards,,,,7,3,shortening,0.0389,,11.7
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Chimere Dike,10+ Receiving Yards,,,,6,4,lengthening,-0.028,,11.2
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Elic Ayomanor,5+ Receptions,,,,10,4,shortening,0.0278,,11.1
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Gunnar Helm,5+ Receptions,,,,10,4,lengthening,-0.0276,,11.1
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Trevor Lawrence,32+ Passing Attempts,,,,3,3,shortening,0.037,,11.1
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Daniel Bellinger,Under,,14.5,14.5,3,3,shortening,0.0366,0.0,11.0
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Daniel Bellinger,30+ Receiving Yards,,,,6,3,lengthening,-0.0363,,10.9
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Trevor Lawrence,28+ Passing Attempts,,,,3,3,shortening,0.036,,10.8
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Gunnar Helm,Under,,2.5,2.5,20,3,shortening,0.0349,0.0,10.5
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Chimere Dike,70+ Receiving Yards,,,,9,4,lengthening,-0.0262,,10.5
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Chimere Dike,Under,,2.5,2.5,13,3,shortening,0.0348,0.0,10.4
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Elic Ayomanor,Under,,30.5,30.5,3,3,lengthening,-0.0347,0.0,10.4
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Jakobi Meyers,Over,,4.5,4.5,25,3,lengthening,-0.0344,0.0,10.3
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Calvin Ridley,10+ Receiving Yards,,,,7,3,lengthening,-0.0338,,10.2
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Elic Ayomanor,Over,,30.5,30.5,3,3,shortening,0.0337,0.0,10.1
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Elic Ayomanor,Under,,26.5,26.5,12,3,lengthening,-0.0331,0.0,9.9
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Daniel Bellinger,Under,,19.5,19.5,3,3,shortening,0.0327,0.0,9.8
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Calvin Ridley,Under,,1.5,1.5,24,3,lengthening,-0.0321,0.0,9.6
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Elic Ayomanor,10+ Receiving Yards,,,,6,3,shortening,0.0321,,9.6
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Calvin Ridley,Over,,1.5,1.5,24,3,shortening,0.0316,0.0,9.5
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Daniel Bellinger,Over,,10.5,10.5,3,3,lengthening,-0.0315,0.0,9.4
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Gunnar Helm,20+ Receiving Yards,,,,8,3,lengthening,-0.0304,,9.1
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Daniel Bellinger,25+ Receiving Yards,,,,6,3,lengthening,-0.0277,,8.3
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Chimere Dike,15+ Receiving Yards,,,,3,3,lengthening,-0.0275,,8.2
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Elic Ayomanor,50+ Receiving Yards,,,,10,3,shortening,0.0263,,7.9
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Josh Cameron,Under,,29.5,29.5,5,3,lengthening,-0.0257,0.0,7.7
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Trevor Lawrence,36+ Passing Attempts,,,,3,3,shortening,0.0255,,7.7
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Elic Ayomanor,Under,,39.5,39.5,5,3,lengthening,-0.0239,0.0,7.2
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_reception_yds,Jakobi Meyers,70+ Receiving Yards,,,,10,3,lengthening,-0.0237,,7.1
+2026-11-29T14:40:46Z,football_nfl,819065,2026-11-29T18:00:00Z,3.32,player_receptions,Elic Ayomanor,Under,,3.5,3.5,5,3,lengthening,-0.0234,0.0,7.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_receptions,Theo Johnson,Over,,0.5,0.5,23,19,lengthening,-0.089,0.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_receptions,Theo Johnson,Under,,0.5,0.5,23,19,shortening,0.0886,0.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_pass_yds,J.J. McCarthy,Over,,218.5,214.5,9,7,point_down,0.0,-1.71,100.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_pass_yds,J.J. McCarthy,Under,,218.5,214.5,9,7,point_down,0.0,-1.71,100.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Laquon Treadwell,Over,,21.0,19.0,8,6,point_down,0.0,-1.67,100.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Laquon Treadwell,Under,,21.0,19.0,8,6,point_down,0.0,-1.67,100.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Theo Johnson,Over,,6.5,1.0,14,14,point_down,0.0,-4.36,100.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Theo Johnson,Under,,6.5,1.0,14,14,point_down,0.0,-4.36,100.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Malachi Fields,Over,,29.5,27.5,4,4,point_down,0.0,-1.75,100.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Malachi Fields,Under,,29.5,27.5,4,4,point_down,0.0,-1.75,100.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Malik Nabers,Over,,65.5,67.5,10,8,point_up,0.0,1.75,100.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Malik Nabers,Under,,65.5,67.5,10,8,point_up,0.0,1.75,100.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Tyler Warren,Over,,27.5,29.5,7,6,point_up,0.0,1.67,100.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Tyler Warren,Under,,27.5,29.5,7,6,point_up,0.0,1.67,100.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_pass_yds,Anthony Richardson,Over,,160.5,161.5,6,5,point_up,0.0,1.2,90.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_pass_yds,Anthony Richardson,Under,,160.5,161.5,6,5,point_up,0.0,1.2,90.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Darnell Mooney,Over,,20.5,19.0,4,4,point_down,0.0,-1.5,90.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Darnell Mooney,Under,,20.5,19.0,4,4,point_down,0.0,-1.5,90.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Theo Johnson,Under,,6.5,6.5,7,4,shortening,0.2007,0.0,80.3
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Deion Burks,Over,,15.5,16.5,6,5,point_up,0.0,1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Deion Burks,Under,,15.5,16.5,6,5,point_up,0.0,1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Cam Skattebo,Over,,14.5,15.5,3,3,point_up,0.0,1.33,60.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Cam Skattebo,Under,,14.5,15.5,3,3,point_up,0.0,1.33,60.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Isaiah Likely,Over,,51.0,52.0,6,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Isaiah Likely,Under,,51.0,52.0,6,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Ashton Dulin,Over,,13.5,14.5,4,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Ashton Dulin,Under,,13.5,14.5,4,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Theo Johnson,Over,,9.5,9.5,6,4,lengthening,-0.1334,0.0,53.4
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Theo Johnson,Under,,9.5,9.5,5,4,shortening,0.13,0.0,52.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Theo Johnson,10+ Receiving Yards,,,,5,5,lengthening,-0.0955,,47.8
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Anthony Richardson,Over,,27.5,28.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Anthony Richardson,Under,,27.5,28.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Jonathan Taylor,Over,,13.5,14.5,5,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Jonathan Taylor,Under,,13.5,14.5,5,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_receptions,Theo Johnson,2+ Receptions,,,,7,6,lengthening,-0.0703,,42.2
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Theo Johnson,Under,,10.5,10.5,3,3,shortening,0.1256,0.0,37.7
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Theo Johnson,Under,,14.5,14.5,4,4,shortening,0.0872,0.0,34.9
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Theo Johnson,20+ Receiving Yards,,,,6,5,lengthening,-0.0688,,34.4
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_receptions,Theo Johnson,Under,,1.5,1.5,5,5,shortening,0.0632,0.0,31.6
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_receptions,Theo Johnson,Over,,1.5,1.5,6,5,lengthening,-0.063,0.0,31.5
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Theo Johnson,Over,,10.5,10.5,3,3,lengthening,-0.104,0.0,31.2
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Theo Johnson,Over,,6.5,6.5,7,3,lengthening,-0.1008,0.0,30.2
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Theo Johnson,25+ Receiving Yards,,,,6,5,lengthening,-0.0581,,29.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Theo Johnson,Under,,19.5,19.5,5,3,shortening,0.0929,0.0,27.9
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Theo Johnson,15+ Receiving Yards,,,,3,3,lengthening,-0.08,,24.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_field_goals_made,Spencer Shrader,Under,,1.5,1.5,17,6,lengthening,-0.0325,0.0,19.5
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_receptions,Theo Johnson,3+ Receptions,,,,6,5,lengthening,-0.0368,,18.4
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_field_goals_made,Dominic Zvada,Over,,1.5,1.5,17,6,lengthening,-0.03,0.0,18.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Theo Johnson,Under,,3.5,3.5,10,3,shortening,0.0589,0.0,17.7
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_field_goals_made,Dominic Zvada,Under,,1.5,1.5,17,5,shortening,0.0312,0.0,15.6
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_field_goals_made,Spencer Shrader,Over,,1.5,1.5,17,5,shortening,0.0255,0.0,12.7
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Malik Nabers,60+ Receiving Yards,,,,9,4,shortening,0.0224,,9.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_receptions,Darnell Mooney,Under,,1.5,1.5,24,3,shortening,0.0286,0.0,8.6
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_receptions,Malik Nabers,Over,,5.5,5.5,26,4,shortening,0.0214,0.0,8.6
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_receptions,Theo Johnson,Under,,2.5,2.5,4,3,shortening,0.0287,0.0,8.6
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Malachi Fields,Over,,14.5,14.5,4,3,lengthening,-0.0283,0.0,8.5
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Darnell Mooney,Under,,19.5,19.5,7,3,lengthening,-0.0271,0.0,8.1
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_receptions,Darnell Mooney,Over,,1.5,1.5,25,3,lengthening,-0.0267,0.0,8.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_receptions,Jonathan Taylor,Under,,2.5,2.5,25,3,shortening,0.0253,0.0,7.6
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Laquon Treadwell,Under,,19.5,19.5,12,3,lengthening,-0.0246,0.0,7.4
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_receptions,Isaiah Likely,Under,,4.5,4.5,24,3,shortening,0.0234,0.0,7.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Darnell Mooney,Under,,29.5,29.5,5,3,lengthening,-0.0234,0.0,7.0
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_receptions,Malik Nabers,Under,,4.5,4.5,5,3,lengthening,-0.0209,0.0,6.3
+2026-11-29T14:40:46Z,football_nfl,819030,2026-11-29T18:00:00Z,3.32,player_reception_yds,Malachi Fields,Over,,39.5,39.5,6,3,lengthening,-0.0203,0.0,6.1
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Isaiah Williams,Over,,1.5,1.5,21,16,lengthening,-0.0988,0.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Isaiah Williams,Under,,1.5,1.5,21,16,shortening,0.1029,0.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_pass_yds,Kyle McCord,Over,,170.5,172.5,14,7,point_up,0.0,2.43,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_pass_yds,Kyle McCord,Under,,170.5,172.5,14,7,point_up,0.0,2.43,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Breece Hall,Over,,20.5,19.5,14,13,point_down,0.0,-1.38,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Breece Hall,Under,,20.5,19.5,14,13,point_down,0.0,-1.38,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Isaiah Williams,Over,,11.5,8.5,10,10,point_down,0.0,-2.8,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Isaiah Williams,Under,,11.5,8.5,10,10,point_down,0.0,-2.8,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_rush_yds,Braelon Allen,Over,,46.5,44.5,10,8,point_down,0.0,-1.88,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_rush_yds,Braelon Allen,Under,,46.5,44.5,10,8,point_down,0.0,-1.88,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_rush_yds,Breece Hall,Over,,62.5,64.5,12,9,point_up,0.0,1.44,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_rush_yds,Breece Hall,Under,,62.5,64.5,12,9,point_up,0.0,1.44,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_rush_yds,Ollie Gordon II,Over,,69.0,70.5,7,6,point_up,0.0,1.33,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_rush_yds,Ollie Gordon II,Under,,69.0,70.5,7,6,point_up,0.0,1.33,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_pass_completions,Geno Smith,Over,,20.5,19.5,8,7,point_down,0.0,-1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_pass_completions,Geno Smith,Under,,20.5,19.5,7,7,point_down,0.0,-1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Adonai Mitchell,Over,,37.5,38.5,7,6,point_up,0.0,1.33,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Adonai Mitchell,Under,,37.5,38.5,7,6,point_up,0.0,1.33,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Caleb Douglas,Over,,44.0,42.5,10,6,point_down,0.0,-1.67,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Caleb Douglas,Under,,44.0,42.5,10,6,point_down,0.0,-1.67,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Garrett Wilson,Over,,56.5,58.5,8,7,point_up,0.0,1.71,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Garrett Wilson,Under,,56.5,58.5,8,7,point_up,0.0,1.71,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Malik Washington,Over,,26.5,27.5,4,4,point_up,0.0,2.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Malik Washington,Under,,26.5,27.5,4,4,point_up,0.0,2.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_pass_yds,Geno Smith,Over,,206.5,204.5,6,5,point_down,0.0,-2.2,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_pass_yds,Geno Smith,Under,,206.5,204.5,6,5,point_down,0.0,-2.2,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Garrett Wilson,Over,,4.5,5.5,7,7,point_up,0.0,1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Garrett Wilson,Under,,4.5,5.5,7,7,point_up,0.0,1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Will Kacmarek,Over,,0.5,1.5,6,6,point_up,0.0,1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Will Kacmarek,Under,,0.5,1.5,6,6,point_up,0.0,1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Breece Hall,Over,,2.5,2.5,21,18,lengthening,-0.044,0.0,79.1
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Breece Hall,Under,,2.5,2.5,20,18,shortening,0.0423,0.0,76.2
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Greg Dulcich,Over,,24.5,23.5,5,5,point_down,0.0,-1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Greg Dulcich,Under,,24.5,23.5,5,5,point_down,0.0,-1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Kenyon Sadiq,Over,,20.5,21.5,4,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Kenyon Sadiq,Under,,20.5,21.5,4,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Geno Smith,Over,,29.5,28.5,3,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Geno Smith,Under,,29.5,28.5,3,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_rush_yds,Ollie Gordon,Over,,68.5,67.5,4,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_rush_yds,Ollie Gordon,Under,,68.5,67.5,4,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Isaiah Williams,2+ Receptions,,,,4,4,lengthening,-0.0993,,39.7
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Isaiah Williams,Under,,10.5,10.5,6,4,shortening,0.0923,0.0,36.9
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Isaiah Williams,3+ Receptions,,,,5,5,lengthening,-0.0712,,35.6
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Isaiah Williams,Over,,9.5,9.5,7,5,lengthening,-0.0707,0.0,35.4
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Isaiah Williams,10+ Receiving Yards,,,,4,3,lengthening,-0.1167,,35.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Breece Hall,4+ Receptions,,,,11,9,lengthening,-0.0385,,34.7
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Isaiah Williams,25+ Receiving Yards,,,,5,4,lengthening,-0.0825,,33.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Isaiah Williams,Under,,9.5,9.5,6,5,shortening,0.0604,0.0,30.2
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Breece Hall,3+ Receptions,,,,9,7,lengthening,-0.0415,,29.1
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Isaiah Williams,20+ Receiving Yards,,,,5,3,lengthening,-0.0961,,28.8
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Breece Hall,2+ Receptions,,,,10,7,lengthening,-0.036,,25.2
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Breece Hall,Under,,3.5,3.5,10,5,shortening,0.0471,0.0,23.6
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Isaiah Williams,Under,,2.5,2.5,4,4,shortening,0.0586,0.0,23.4
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Malik Washington,Under,,3.5,3.5,24,6,lengthening,-0.0383,0.0,23.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Breece Hall,Over,,3.5,3.5,11,5,lengthening,-0.0446,0.0,22.3
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Isaiah Williams,30+ Receiving Yards,,,,5,3,lengthening,-0.0742,,22.3
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Isaiah Williams,Over,,14.5,14.5,5,4,lengthening,-0.0555,0.0,22.2
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Isaiah Williams,4+ Receptions,,,,6,6,lengthening,-0.0369,,22.1
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Breece Hall,20+ Receiving Yards,,,,9,6,lengthening,-0.0362,,21.7
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Isaiah Williams,Over,,10.5,10.5,6,3,lengthening,-0.0722,0.0,21.7
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Isaiah Williams,40+ Receiving Yards,,,,7,5,lengthening,-0.0413,,20.7
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Breece Hall,5+ Receptions,,,,9,7,lengthening,-0.028,,19.6
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Isaiah Williams,Over,,13.5,13.5,5,3,lengthening,-0.0651,0.0,19.5
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Isaiah Williams,Under,,14.5,14.5,4,3,shortening,0.0648,0.0,19.4
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Malik Washington,Over,,3.5,3.5,24,5,shortening,0.0385,0.0,19.3
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Breece Hall,10+ Receiving Yards,,,,8,6,lengthening,-0.0322,,19.3
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Breece Hall,25+ Receiving Yards,,,,6,5,lengthening,-0.0366,,18.3
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Isaiah Williams,Under,,19.5,19.5,4,3,shortening,0.0577,0.0,17.3
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Isaiah Williams,Over,,12.5,12.5,6,3,lengthening,-0.0575,0.0,17.3
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Breece Hall,30+ Receiving Yards,,,,8,5,lengthening,-0.032,,16.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_rush_yds,Kyle McCord,Over,,9.5,9.5,9,5,lengthening,-0.0316,0.0,15.8
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Breece Hall,Over,,18.5,18.5,9,3,lengthening,-0.0506,0.0,15.2
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Malik Washington,4+ Receptions,,,,9,4,shortening,0.0353,,14.1
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Breece Hall,Under,,20.5,20.5,11,3,shortening,0.0451,0.0,13.5
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_rush_yds,Kyle McCord,Under,,9.5,9.5,8,3,shortening,0.0437,0.0,13.1
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Breece Hall,40+ Receiving Yards,,,,10,4,lengthening,-0.028,,11.2
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Geno Smith,28+ Passing Attempts,,,,3,3,lengthening,-0.0372,,11.2
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Breece Hall,15+ Receiving Yards,,,,3,3,lengthening,-0.0366,,11.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Geno Smith,32+ Passing Attempts,,,,3,3,lengthening,-0.0341,,10.2
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Breece Hall,Over,,19.5,19.5,16,3,lengthening,-0.0316,0.0,9.5
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Malik Washington,Over,,2.5,2.5,8,4,shortening,0.0235,0.0,9.4
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Adonai Mitchell,Under,,39.5,39.5,11,3,lengthening,-0.0285,0.0,8.6
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Kenyon Sadiq,3+ Receptions,,,,10,3,shortening,0.0282,,8.5
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_pass_completions,Geno Smith,Over,,19.5,19.5,12,3,lengthening,-0.028,0.0,8.4
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Malik Washington,Under,,2.5,2.5,6,3,lengthening,-0.0265,0.0,8.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_rush_yds,Braelon Allen,Under,,29.5,29.5,5,3,shortening,0.0267,0.0,8.0
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Breece Hall,Over,,21.5,21.5,3,3,lengthening,-0.0261,0.0,7.8
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_reception_yds,Braelon Allen,Over,,9.5,9.5,5,3,lengthening,-0.0258,0.0,7.7
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Malik Washington,6+ Receptions,,,,11,3,shortening,0.0248,,7.4
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_rush_yds,Breece Hall,Under,,49.5,49.5,6,3,lengthening,-0.024,0.0,7.2
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Mason Taylor,Under,,2.5,2.5,24,3,lengthening,-0.0231,0.0,6.9
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Adonai Mitchell,Over,,2.5,2.5,24,3,shortening,0.0222,0.0,6.7
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_pass_completions,Kyle McCord,Over,,15.5,15.5,11,3,lengthening,-0.0222,0.0,6.7
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Adonai Mitchell,Under,,2.5,2.5,24,3,lengthening,-0.0222,0.0,6.6
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Mason Taylor,Over,,2.5,2.5,24,3,shortening,0.022,0.0,6.6
+2026-11-29T14:40:46Z,football_nfl,819064,2026-11-29T18:00:00Z,3.32,player_receptions,Kenyon Sadiq,Under,,2.5,2.5,21,3,lengthening,-0.0216,0.0,6.5
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_yds,C.J. Stroud,Over,,260.5,258.5,14,11,point_down,0.0,-2.27,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_yds,C.J. Stroud,Under,,260.5,258.5,14,11,point_down,0.0,-2.27,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,David Montgomery,Over,,7.5,6.5,8,7,point_down,0.0,-1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,David Montgomery,Under,,7.5,6.5,8,7,point_down,0.0,-1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Derrick Henry,Over,,10.5,11.5,7,7,point_up,0.0,1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Derrick Henry,Under,,10.5,11.5,7,7,point_up,0.0,1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Xavier Hutchinson,Over,,31.5,32.5,12,9,point_up,0.0,1.44,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Xavier Hutchinson,Under,,31.5,32.5,12,9,point_up,0.0,1.44,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Dalton Schultz,Over,,26.5,24.5,14,13,point_down,0.0,-1.69,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Dalton Schultz,Under,,26.5,24.5,14,13,point_down,0.0,-1.69,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_yds,Jacoby Brissett,Over,,235.5,232.5,12,8,point_down,0.0,-3.12,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_yds,Jacoby Brissett,Under,,235.5,232.5,12,8,point_down,0.0,-3.12,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Nico Collins,Over,,61.5,62.5,9,7,point_up,0.0,1.43,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Nico Collins,Under,,61.5,62.5,9,7,point_up,0.0,1.43,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Zay Flowers,Over,,74.5,69.5,7,7,point_down,0.0,-2.29,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Zay Flowers,Under,,74.5,69.5,7,7,point_down,0.0,-2.29,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Marvin Harrison Jr.,Over,,27.5,25.5,11,7,point_down,0.0,-1.43,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Marvin Harrison Jr.,Under,,27.5,25.5,11,7,point_down,0.0,-1.43,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_rush_reception_yds,David Montgomery,Over,,58.5,56.5,10,8,point_down,0.0,-1.62,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_rush_reception_yds,David Montgomery,Under,,58.5,56.5,10,8,point_down,0.0,-1.62,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_rush_reception_yds,Justice Hill,Over,,37.5,36.5,5,3,point_down,0.0,-2.33,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_rush_reception_yds,Justice Hill,Under,,37.5,36.5,5,3,point_down,0.0,-2.33,100.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Foster Moreau,Over,,3.5,2.5,6,6,point_down,0.0,-1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Foster Moreau,Under,,3.5,2.5,6,6,point_down,0.0,-1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_completions,Jacoby Brissett,Over,,21.5,22.5,6,6,point_up,0.0,1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_completions,Jacoby Brissett,Under,,21.5,22.5,6,6,point_up,0.0,1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Jacoby Brissett,Over,,35.5,34.5,5,5,point_down,0.0,-1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Jacoby Brissett,Under,,35.5,34.5,5,5,point_down,0.0,-1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_receptions,Justice Hill,Over,,2.5,3.5,4,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_receptions,Justice Hill,Under,,2.5,3.5,4,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_rush_reception_yds,Tank Dell,Over,,38.5,37.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_rush_reception_yds,Tank Dell,Under,,38.5,37.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_attempts,C.J. Stroud,Over,,32.5,31.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_attempts,C.J. Stroud,Under,,32.5,31.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Rashod Bateman,Over,,32.5,33.5,6,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Rashod Bateman,Under,,32.5,33.5,6,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Josh Cuevas,Over,,7.5,8.5,6,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Josh Cuevas,Under,,7.5,8.5,6,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Matthew Hibner,Over,,5.5,4.5,3,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Matthew Hibner,Under,,5.5,4.5,3,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_tds,C.J. Stroud,Over,,1.5,2.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_tds,C.J. Stroud,Under,,1.5,2.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_receptions,Derrick Henry,Over,,1.5,2.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_receptions,Derrick Henry,Under,,1.5,2.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_rush_reception_yds,Woody Marks,Over,,41.5,40.5,4,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_rush_reception_yds,Woody Marks,Under,,41.5,40.5,4,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_rush_reception_yds,Derrick Henry,Over,,67.5,66.5,5,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_rush_reception_yds,Derrick Henry,Under,,67.5,66.5,5,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Dalton Schultz,Under,,26.5,26.5,11,4,shortening,0.0741,0.0,29.6
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Dalton Schultz,Over,,26.5,26.5,11,4,lengthening,-0.0569,0.0,22.8
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Dalton Schultz,25+ Receiving Yards,,,,7,7,lengthening,-0.0321,,22.5
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Dalton Schultz,30+ Receiving Yards,,,,8,6,lengthening,-0.0346,,20.8
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Dalton Schultz,40+ Receiving Yards,,,,10,6,lengthening,-0.0328,,19.7
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Dalton Schultz,Over,,29.5,29.5,6,5,lengthening,-0.039,0.0,19.5
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Dalton Schultz,20+ Receiving Yards,,,,8,5,lengthening,-0.0371,,18.6
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Jacoby Brissett,36+ Passing Attempts,,,,3,3,lengthening,-0.0606,,18.2
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Dalton Schultz,Over,,25.5,25.5,10,4,lengthening,-0.0417,0.0,16.7
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_receptions,Marvin Harrison Jr.,Over,,2.5,2.5,24,5,lengthening,-0.0302,0.0,15.1
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_receptions,Marvin Harrison Jr.,Under,,2.5,2.5,23,4,shortening,0.0363,0.0,14.5
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Dalton Schultz,Over,,24.5,24.5,14,4,lengthening,-0.0353,0.0,14.1
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Dalton Schultz,Over,,23.5,23.5,4,3,lengthening,-0.043,0.0,12.9
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_completions,Jacoby Brissett,Under,,22.5,22.5,15,4,lengthening,-0.0318,0.0,12.7
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_attempts,C.J. Stroud,40+ Passing Attempts,,,,4,4,lengthening,-0.0293,,11.7
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_attempts,C.J. Stroud,30+ Passing Attempts,,,,4,4,lengthening,-0.0291,,11.6
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Ja'Kobi Lane,Over,,23.5,23.5,15,4,lengthening,-0.028,0.0,11.2
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Jacoby Brissett,38+ Passing Attempts,,,,3,3,lengthening,-0.0353,,10.6
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_attempts,C.J. Stroud,28+ Passing Attempts,,,,3,3,lengthening,-0.0345,,10.3
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_attempts,C.J. Stroud,Under,,32.5,32.5,15,3,shortening,0.034,0.0,10.2
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Dalton Schultz,Under,,24.5,24.5,14,4,shortening,0.0253,0.0,10.1
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Dalton Schultz,15+ Receiving Yards,,,,4,4,lengthening,-0.0254,,10.1
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Dalton Schultz,Over,,19.5,19.5,6,3,lengthening,-0.0335,0.0,10.1
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Dalton Schultz,50+ Receiving Yards,,,,10,4,lengthening,-0.0241,,9.6
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Jacoby Brissett,34+ Passing Attempts,,,,3,3,lengthening,-0.032,,9.6
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_receptions,Xavier Hutchinson,Under,,3.5,3.5,15,3,shortening,0.0311,0.0,9.3
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Jacoby Brissett,40+ Passing Attempts,,,,4,3,lengthening,-0.0306,,9.2
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_receptions,Josh Cuevas,Over,,1.5,1.5,21,3,lengthening,-0.0295,0.0,8.9
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_attempts,C.J. Stroud,34+ Passing Attempts,,,,3,3,lengthening,-0.0276,,8.3
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_receptions,Josh Cuevas,Under,,1.5,1.5,21,3,shortening,0.0256,0.0,7.7
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Dalton Schultz,60+ Receiving Yards,,,,8,3,lengthening,-0.0252,,7.6
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Jacoby Brissett,32+ Passing Attempts,,,,3,3,lengthening,-0.0253,,7.6
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_receptions,Marvin Harrison Jr.,Over,,1.5,1.5,8,3,lengthening,-0.024,0.0,7.2
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_rush_reception_yds,David Montgomery,50+ Rushing + Receiving Yards,,,,7,3,lengthening,-0.0238,,7.1
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Dalton Schultz,10+ Receiving Yards,,,,6,3,lengthening,-0.023,,6.9
+2026-11-29T14:40:46Z,football_nfl,819044,2026-11-29T18:00:00Z,3.32,player_reception_yds,Marvin Harrison Jr.,Under,,9.5,9.5,5,3,shortening,0.0224,0.0,6.7
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Kirk Cousins,Over,,34.5,33.5,10,10,point_down,0.0,-1.1,100.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Kirk Cousins,Under,,34.5,33.5,9,9,point_down,0.0,-1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Michael Penix,Over,,198.0,191.5,6,6,point_down,0.0,-6.33,100.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Michael Penix,Under,,198.0,191.5,6,6,point_down,0.0,-6.33,100.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_reception_yds,Justin Jefferson,Over,,85.5,86.5,13,8,point_up,0.0,1.75,100.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_reception_yds,Justin Jefferson,Under,,85.5,86.5,13,8,point_up,0.0,1.75,100.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Michael Penix Jr.,Over,,197.5,190.0,13,12,point_down,0.0,-7.42,100.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Michael Penix Jr.,Under,,197.5,190.0,13,12,point_down,0.0,-7.42,100.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_reception_yds,Drake London,Over,,69.5,71.5,12,6,point_up,0.0,1.83,100.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_reception_yds,Drake London,Under,,69.5,71.5,12,6,point_up,0.0,1.83,100.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Kirk Cousins,Over,,245.5,244.5,12,7,point_down,0.0,-3.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Kirk Cousins,Under,,245.5,244.5,12,7,point_down,0.0,-3.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_completions,Michael Penix Jr.,Over,,17.5,16.5,7,7,point_down,0.0,-1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_completions,Michael Penix Jr.,Under,,17.5,16.5,7,7,point_down,0.0,-1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_reception_yds,Beaux Collins,Over,,9.5,10.5,9,6,point_up,0.0,1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_reception_yds,Beaux Collins,Under,,9.5,10.5,9,6,point_up,0.0,1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_receptions,Bijan Robinson,Over,,3.5,2.5,7,6,point_down,0.0,-1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_receptions,Bijan Robinson,Under,,3.5,2.5,7,6,point_down,0.0,-1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_reception_yds,T.J. Hockenson,Over,,44.5,45.5,8,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_reception_yds,T.J. Hockenson,Under,,44.5,45.5,8,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_reception_yds,Bijan Robinson,Over,,22.5,21.5,6,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_reception_yds,Bijan Robinson,Under,,22.5,21.5,6,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_reception_yds,Kyle Pitts,Over,,30.5,29.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_reception_yds,Kyle Pitts,Under,,30.5,29.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_reception_yds,Aaron Jones,Over,,6.5,7.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_reception_yds,Aaron Jones,Under,,6.5,7.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_reception_yds,Jauan Jennings,Over,,24.5,25.5,4,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_reception_yds,Jauan Jennings,Under,,24.5,25.5,4,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_completions,Michael Penix,Over,,17.5,16.5,3,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_completions,Michael Penix,Under,,17.5,16.5,3,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Michael Penix Jr.,200+ Passing Yards,,,,10,7,lengthening,-0.0514,,35.9
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_completions,Michael Penix Jr.,Under,,17.5,17.5,8,6,shortening,0.0575,0.0,34.5
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Michael Penix Jr.,175+ Passing Yards,,,,8,6,lengthening,-0.0551,,33.1
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Michael Penix Jr.,150+ Passing Yards,,,,10,8,lengthening,-0.0407,,32.5
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_completions,Michael Penix Jr.,Over,,17.5,17.5,9,6,lengthening,-0.0475,0.0,28.5
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Michael Penix Jr.,250+ Passing Yards,,,,10,7,lengthening,-0.0364,,25.5
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Michael Penix Jr.,225+ Passing Yards,,,,8,6,lengthening,-0.0411,,24.7
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_receptions,Justin Jefferson,Over,,6.5,6.5,23,8,shortening,0.0254,0.0,20.3
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_receptions,Justin Jefferson,Under,,6.5,6.5,22,7,lengthening,-0.0282,0.0,19.7
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Michael Penix Jr.,Under,,199.5,199.5,7,5,shortening,0.0374,0.0,18.7
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Michael Penix Jr.,Over,,199.5,199.5,8,5,lengthening,-0.0364,0.0,18.2
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Michael Penix Jr.,Under,,200.5,200.5,4,3,shortening,0.0606,0.0,18.2
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Michael Penix Jr.,Under,,196.5,196.5,6,3,shortening,0.0594,0.0,17.8
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Michael Penix Jr.,Over,,174.5,174.5,6,4,lengthening,-0.044,0.0,17.6
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Michael Penix Jr.,Under,,197.5,197.5,6,3,shortening,0.0536,0.0,16.1
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_receptions,Beaux Collins,Over,,1.5,1.5,8,3,lengthening,-0.0489,0.0,14.7
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_receptions,Beaux Collins,Under,,1.5,1.5,7,3,shortening,0.0466,0.0,14.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Kirk Cousins,Over,,34.5,34.5,8,5,lengthening,-0.0273,0.0,13.6
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Michael Penix Jr.,275+ Passing Yards,,,,7,5,lengthening,-0.0271,,13.5
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_completions,Michael Penix Jr.,20+ Passing Completions,,,,4,3,lengthening,-0.0425,,12.8
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_receptions,Justin Jefferson,8+ Receptions,,,,11,4,shortening,0.0309,,12.4
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Kirk Cousins,30+ Passing Attempts,,,,4,3,lengthening,-0.0406,,12.2
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_receptions,Justin Jefferson,7+ Receptions,,,,8,4,shortening,0.0294,,11.8
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Kirk Cousins,36+ Passing Attempts,,,,3,3,lengthening,-0.0381,,11.4
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Kirk Cousins,32+ Passing Attempts,,,,3,3,lengthening,-0.0373,,11.2
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_receptions,Olamide Zaccheaus,Under,,1.5,1.5,25,3,shortening,0.0348,0.0,10.4
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Michael Penix Jr.,Over,,197.5,197.5,6,3,lengthening,-0.0339,0.0,10.2
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_receptions,Olamide Zaccheaus,Over,,1.5,1.5,25,3,lengthening,-0.0333,0.0,10.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_receptions,Justin Jefferson,6+ Receptions,,,,11,3,shortening,0.0334,,10.0
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Michael Penix Jr.,Over,,196.5,196.5,6,3,lengthening,-0.033,0.0,9.9
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Kirk Cousins,40+ Passing Attempts,,,,4,3,lengthening,-0.032,,9.6
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Kirk Cousins,42+ Passing Attempts,,,,3,3,lengthening,-0.0298,,8.9
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_yds,Kirk Cousins,250+ Passing Yards,,,,12,3,shortening,0.0283,,8.5
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_pass_attempts,Kirk Cousins,Under,,34.5,34.5,8,3,shortening,0.0271,0.0,8.1
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_receptions,Kyle Pitts,Over,,3.5,3.5,18,3,lengthening,-0.0248,0.0,7.4
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_reception_yds,T.J. Hockenson,Under,,43.5,43.5,10,3,lengthening,-0.0244,0.0,7.3
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_receptions,Justin Jefferson,9+ Receptions,,,,8,3,shortening,0.0245,,7.3
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_receptions,Aaron Jones,Over,,1.5,1.5,18,3,lengthening,-0.0239,0.0,7.2
+2026-11-29T14:40:46Z,football_nfl,819043,2026-11-29T18:00:00Z,3.32,player_receptions,Aaron Jones,Under,,1.5,1.5,17,3,shortening,0.0236,0.0,7.1
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,Over,,17.5,14.5,19,15,point_down,0.0,-2.27,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,Under,,17.5,14.5,19,15,point_down,0.0,-2.27,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Tre' Harris,Over,,23.5,25.5,8,8,point_up,0.0,2.25,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Tre' Harris,Under,,23.5,25.5,8,8,point_up,0.0,2.25,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Tommy DeVito,Over,,18.5,20.5,8,4,point_up,0.0,2.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Tommy DeVito,Under,,18.5,20.5,8,4,point_up,0.0,2.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_yds,DJ Uiagalelei,Over,,148.5,153.5,17,17,point_up,0.0,4.29,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_yds,DJ Uiagalelei,Under,,148.5,153.5,17,17,point_up,0.0,4.29,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_yds,Tommy DeVito,Over,,175.5,183.5,12,11,point_up,0.0,3.73,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_yds,Tommy DeVito,Under,,175.5,183.5,12,11,point_up,0.0,3.73,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,DeMario Douglas,Over,,25.5,26.5,10,9,point_up,0.0,1.67,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,DeMario Douglas,Under,,25.5,26.5,10,9,point_up,0.0,1.67,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Kyle Williams,Over,,11.5,10.5,11,11,point_down,0.0,-1.36,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Kyle Williams,Under,,11.5,10.5,11,11,point_down,0.0,-1.36,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Mack Hollins,Over,,28.5,30.5,15,11,point_up,0.0,2.18,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Mack Hollins,Under,,28.5,30.5,15,11,point_up,0.0,2.18,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Tre Harris,Over,,22.5,25.5,10,10,point_up,0.0,2.3,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Tre Harris,Under,,22.5,25.5,10,10,point_up,0.0,2.3,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Omarion Hampton,Over,,62.5,65.5,6,5,point_up,0.0,3.4,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Omarion Hampton,Under,,62.5,65.5,6,5,point_up,0.0,3.4,100.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Hunter Henry,Over,,24.5,25.5,8,6,point_up,0.0,1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Hunter Henry,Under,,24.5,25.5,8,6,point_up,0.0,1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Eli Raridon,Under,,1.5,1.5,21,20,shortening,0.0396,0.0,79.2
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Eli Raridon,Over,,1.5,1.5,22,19,lengthening,-0.0415,0.0,78.8
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Rhamondre Stevenson,Over,,50.5,51.5,8,5,point_up,0.0,1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Rhamondre Stevenson,Under,,50.5,51.5,8,5,point_up,0.0,1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_attempts,Tommy DeVito,Over,,26.5,27.5,5,5,point_up,0.0,1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_attempts,Tommy DeVito,Under,,26.5,27.5,5,5,point_up,0.0,1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Omarion Hampton,Over,,6.5,7.5,7,5,point_up,0.0,1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Omarion Hampton,Under,,6.5,7.5,7,5,point_up,0.0,1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Ladd McConkey,Over,,34.5,33.5,6,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Ladd McConkey,Under,,34.5,33.5,6,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Rhamondre Stevenson,Over,,13.5,14.5,4,3,point_up,0.0,1.33,60.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Rhamondre Stevenson,Under,,13.5,14.5,4,3,point_up,0.0,1.33,60.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,DJ Uiagalelei,Over,,11.5,12.5,5,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,DJ Uiagalelei,Under,,11.5,12.5,5,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Quentin Johnston,Over,,18.5,17.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Quentin Johnston,Under,,18.5,17.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Tre Harris,Under,,2.5,2.5,15,11,lengthening,-0.043,0.0,47.3
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Corey Kiner,Over,,28.5,29.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Corey Kiner,Under,,28.5,29.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Kimani Vidal,Over,,21.5,22.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Kimani Vidal,Under,,21.5,22.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Kyle Williams,Over,,0.5,0.5,19,13,lengthening,-0.0334,0.0,43.4
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Tre Harris,Over,,2.5,2.5,15,10,shortening,0.0409,0.0,40.9
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Kyle Williams,Under,,0.5,0.5,19,11,shortening,0.0336,0.0,37.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Tre Harris,20+ Receiving Yards,,,,8,7,shortening,0.05,,35.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Mack Hollins,Under,,2.5,2.5,25,9,lengthening,-0.0373,0.0,33.6
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Tre Harris,30+ Receiving Yards,,,,8,7,shortening,0.0479,,33.5
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Tre Harris,4+ Receptions,,,,9,7,shortening,0.042,,29.4
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,20+ Receiving Yards,,,,8,6,lengthening,-0.0479,,28.7
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Tre Harris,40+ Receiving Yards,,,,7,7,shortening,0.0407,,28.5
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Eli Raridon,2+ Receptions,,,,9,7,lengthening,-0.0397,,27.8
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Tre Harris,3+ Receptions,,,,7,6,shortening,0.0461,,27.7
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,10+ Receiving Yards,,,,7,6,lengthening,-0.045,,27.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Tre' Harris,Under,,2.5,2.5,10,7,lengthening,-0.0382,0.0,26.7
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Eli Raridon,3+ Receptions,,,,10,8,lengthening,-0.0333,,26.6
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Tre Harris,2+ Receptions,,,,9,6,shortening,0.0425,,25.5
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Mack Hollins,Over,,2.5,2.5,26,7,shortening,0.0362,0.0,25.4
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_yds,DJ Uiagalelei,150+ Passing Yards,,,,12,8,shortening,0.0311,,24.9
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Tre' Harris,Over,,2.5,2.5,10,6,shortening,0.0396,0.0,23.8
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,Over,,17.5,17.5,6,4,lengthening,-0.0596,0.0,23.8
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Tre Harris,50+ Receiving Yards,,,,8,7,shortening,0.0339,,23.8
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,Under,,16.5,16.5,5,3,shortening,0.0779,0.0,23.4
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,30+ Receiving Yards,,,,7,6,lengthening,-0.0373,,22.4
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,Under,,19.5,19.5,5,5,shortening,0.0448,0.0,22.4
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,Over,,19.5,19.5,6,5,lengthening,-0.0442,0.0,22.1
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Tre Harris,25+ Receiving Yards,,,,6,4,shortening,0.0525,,21.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Kimani Vidal,Under,,22.5,22.5,15,5,lengthening,-0.0407,0.0,20.3
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Mack Hollins,2+ Receptions,,,,10,5,shortening,0.0378,,18.9
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Eli Raridon,4+ Receptions,,,,11,7,lengthening,-0.0268,,18.8
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Mack Hollins,4+ Receptions,,,,11,4,shortening,0.0468,,18.7
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,40+ Receiving Yards,,,,9,6,lengthening,-0.0308,,18.5
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Tre Harris,60+ Receiving Yards,,,,7,7,shortening,0.0259,,18.1
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,Over,,14.5,14.5,16,3,lengthening,-0.0585,0.0,17.6
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,25+ Receiving Yards,,,,7,5,lengthening,-0.035,,17.5
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_yds,DJ Uiagalelei,175+ Passing Yards,,,,10,6,shortening,0.0282,,16.9
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Omarion Hampton,70+ Rushing Yards,,,,9,4,shortening,0.0414,,16.6
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Omarion Hampton,60+ Rushing Yards,,,,9,4,shortening,0.0407,,16.3
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,Over,,15.5,15.5,6,3,lengthening,-0.0544,0.0,16.3
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_yds,DJ Uiagalelei,Under,,149.5,149.5,9,4,lengthening,-0.0408,0.0,16.3
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Omarion Hampton,50+ Rushing Yards,,,,11,4,shortening,0.0403,,16.1
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Tre Harris,10+ Receiving Yards,,,,6,4,shortening,0.0402,,16.1
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Tre Harris,5+ Receptions,,,,8,5,shortening,0.0322,,16.1
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,Over,,16.5,16.5,5,3,lengthening,-0.0517,0.0,15.5
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,Over,,18.5,18.5,8,3,lengthening,-0.0502,0.0,15.1
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Omarion Hampton,Under,,79.5,79.5,5,4,lengthening,-0.0378,0.0,15.1
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,Under,,17.5,17.5,6,3,shortening,0.0483,0.0,14.5
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,Over,,9.5,9.5,6,4,lengthening,-0.0357,0.0,14.3
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Mack Hollins,30+ Receiving Yards,,,,8,3,shortening,0.0475,,14.2
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Mack Hollins,3+ Receptions,,,,8,4,shortening,0.035,,14.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Kyle Williams,Over,,19.5,19.5,6,4,lengthening,-0.0345,0.0,13.8
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Omarion Hampton,80+ Rushing Yards,,,,10,3,shortening,0.0432,,13.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,Under,,14.5,14.5,16,3,shortening,0.043,0.0,12.9
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Omarion Hampton,90+ Rushing Yards,,,,9,3,shortening,0.0418,,12.5
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Eli Raridon,Over,,2.5,2.5,9,4,lengthening,-0.0305,0.0,12.2
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_tds,Tommy DeVito,Over,,0.5,0.5,26,5,shortening,0.0236,0.0,11.8
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_tds,Tommy DeVito,Under,,0.5,0.5,26,5,lengthening,-0.0237,0.0,11.8
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,Over,,24.5,24.5,5,4,lengthening,-0.0295,0.0,11.8
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Mack Hollins,40+ Receiving Yards,,,,10,3,shortening,0.0391,,11.7
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Omarion Hampton,40+ Rushing Yards,,,,9,3,shortening,0.0384,,11.5
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Mack Hollins,20+ Receiving Yards,,,,8,3,shortening,0.037,,11.1
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Tre Harris,15+ Receiving Yards,,,,4,3,shortening,0.0354,,10.6
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_yds,DJ Uiagalelei,125+ Passing Yards,,,,6,3,shortening,0.0351,,10.5
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Kyle Williams,2+ Receptions,,,,7,3,lengthening,-0.0347,,10.4
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_yds,DJ Uiagalelei,200+ Passing Yards,,,,11,4,shortening,0.0255,,10.2
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Omarion Hampton,100+ Rushing Yards,,,,10,3,shortening,0.0338,,10.1
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Kimani Vidal,Over,,22.5,22.5,15,3,shortening,0.033,0.0,9.9
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_yds,DJ Uiagalelei,Over,,150.5,150.5,8,3,shortening,0.0323,0.0,9.7
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Kimani Vidal,Under,,9.5,9.5,21,4,lengthening,-0.0238,0.0,9.5
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Demario Douglas,30+ Receiving Yards,,,,8,3,shortening,0.0296,,8.9
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Mack Hollins,Under,,3.5,3.5,5,3,lengthening,-0.0286,0.0,8.6
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Tre' Harris,Under,,1.5,1.5,3,3,lengthening,-0.0278,0.0,8.3
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Ladd McConkey,Under,,3.5,3.5,25,3,lengthening,-0.0269,0.0,8.1
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,Under,,24.5,24.5,4,3,shortening,0.0272,0.0,8.1
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Tre' Harris,Over,,29.5,29.5,4,3,shortening,0.0271,0.0,8.1
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Rhamondre Stevenson,Under,,3.5,3.5,5,3,lengthening,-0.0259,0.0,7.8
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,DeMario Douglas,Over,,2.5,2.5,25,3,shortening,0.0254,0.0,7.6
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Corey Kiner,Under,,29.5,29.5,11,3,lengthening,-0.0253,0.0,7.6
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_yds,DJ Uiagalelei,Over,,149.5,149.5,10,3,shortening,0.0254,0.0,7.6
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,DeMario Douglas,3+ Receptions,,,,8,3,shortening,0.0251,,7.5
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,Mack Hollins,Under,,1.5,1.5,5,3,lengthening,-0.025,0.0,7.5
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_attempts,Tommy DeVito,30+ Passing Attempts,,,,4,3,shortening,0.0248,,7.4
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_yds,DJ Uiagalelei,Under,,151.5,151.5,5,3,lengthening,-0.0248,0.0,7.4
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_receptions,DeMario Douglas,Under,,2.5,2.5,24,3,lengthening,-0.0238,0.0,7.1
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Kimani Vidal,Under,,29.5,29.5,5,3,lengthening,-0.0238,0.0,7.1
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_completions,DJ Uiagalelei,Over,,15.5,15.5,6,3,shortening,0.0232,0.0,7.0
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_attempts,Tommy DeVito,32+ Passing Attempts,,,,3,3,shortening,0.023,,6.9
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Omarion Hampton,Over,,7.5,7.5,13,3,lengthening,-0.0224,0.0,6.7
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_tds,Tommy DeVito,1+ Passing Touchdowns,,,,7,3,shortening,0.0223,,6.7
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_pass_tds,Tommy DeVito,2+ Passing Touchdowns,,,,10,3,shortening,0.0221,,6.6
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Kimani Vidal,Over,,9.5,9.5,21,3,shortening,0.0215,0.0,6.5
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_reception_yds,Eli Raridon,50+ Receiving Yards,,,,10,3,lengthening,-0.0213,,6.4
+2026-11-29T14:40:46Z,football_nfl,819078,2026-11-29T21:05:00Z,6.4,player_rush_yds,Kimani Vidal,Over,,29.5,29.5,6,3,shortening,0.0212,0.0,6.4
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Antonio Williams,Over,,41.5,42.5,9,8,point_up,0.0,1.5,100.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Antonio Williams,Under,,41.5,42.5,9,8,point_up,0.0,1.5,100.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Zay Jones,Over,,11.5,13.5,5,5,point_up,0.0,1.8,100.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Zay Jones,Under,,11.5,13.5,5,5,point_up,0.0,1.8,100.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_pass_yds,Josh Johnson,Over,,172.5,176.5,17,15,point_up,0.0,4.2,100.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_pass_yds,Josh Johnson,Under,,172.5,176.5,17,15,point_up,0.0,4.2,100.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Austin Ekeler,Over,,22.5,20.5,12,9,point_down,0.0,-1.89,100.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Austin Ekeler,Under,,22.5,20.5,12,9,point_down,0.0,-1.89,100.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Simi Fehoko,Over,,20.5,19.5,7,6,point_down,0.0,-1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Simi Fehoko,Under,,20.5,19.5,7,6,point_down,0.0,-1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Tyler Allgeier,Over,,6.5,7.5,5,5,point_up,0.0,1.2,90.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Tyler Allgeier,Under,,6.5,7.5,5,5,point_up,0.0,1.2,90.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Josh Johnson,Over,,13.5,12.5,9,6,point_down,0.0,-1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Josh Johnson,Under,,13.5,12.5,9,6,point_down,0.0,-1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Jacory Croskey-Merritt,Over,,52.5,51.5,8,5,point_down,0.0,-1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Jacory Croskey-Merritt,Under,,52.5,51.5,8,5,point_down,0.0,-1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_pass_yds,Jayden Daniels,Over,,227.5,228.5,6,5,point_up,0.0,1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_pass_yds,Jayden Daniels,Under,,227.5,228.5,6,5,point_up,0.0,1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Austin Ekeler,Over,,8.5,9.5,4,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Austin Ekeler,Under,,8.5,9.5,4,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_receptions,Trey McBride,Over,,6.5,7.5,4,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_receptions,Trey McBride,Under,,6.5,7.5,4,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_pass_completions,Josh Johnson,Over,,18.5,19.5,4,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Harrison Wallace III,Over,,26.5,25.5,5,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Harrison Wallace III,Under,,26.5,25.5,5,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Chig Okonkwo,Over,,38.5,37.5,3,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Chig Okonkwo,Under,,38.5,37.5,3,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_receptions,Jacory Croskey-Merritt,Over,,1.5,0.5,3,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_receptions,Jacory Croskey-Merritt,Under,,1.5,0.5,3,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Tyler Allgeier,Over,,27.5,28.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Tyler Allgeier,Under,,27.5,28.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Rachaad White,Over,,9.5,10.5,4,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Rachaad White,Under,,9.5,10.5,4,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_pass_attempts,Josh Johnson,Over,,30.5,31.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_pass_attempts,Josh Johnson,Under,,30.5,31.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Chigoziem Okonkwo,Over,,38.5,37.5,3,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Chigoziem Okonkwo,Under,,38.5,37.5,3,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_pass_completions,Josh Johnson,Under,,18.5,19.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_pass_yds,Josh Johnson,Under,,174.5,174.5,4,3,lengthening,-0.0859,0.0,25.8
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_pass_yds,Josh Johnson,Under,,172.5,172.5,6,3,lengthening,-0.056,0.0,16.8
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_pass_yds,Josh Johnson,Under,,199.5,199.5,5,4,lengthening,-0.0412,0.0,16.5
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Austin Ekeler,20+ Rushing Yards,,,,8,4,lengthening,-0.0369,,14.8
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_pass_yds,Josh Johnson,Over,,174.5,174.5,4,3,shortening,0.047,0.0,14.1
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Austin Ekeler,Over,,19.5,19.5,10,4,lengthening,-0.0346,0.0,13.8
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_receptions,Bam Knight,Under,,1.5,1.5,10,5,shortening,0.0274,0.0,13.7
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_receptions,Bam Knight,Over,,1.5,1.5,10,5,lengthening,-0.0271,0.0,13.6
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_receptions,Zonovan Knight,Over,,1.5,1.5,14,5,lengthening,-0.0265,0.0,13.3
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_pass_yds,Josh Johnson,175+ Passing Yards,,,,9,3,shortening,0.0436,,13.1
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_receptions,Stefon Diggs,4+ Receptions,,,,11,3,shortening,0.0423,,12.7
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Austin Ekeler,Under,,21.5,21.5,14,3,shortening,0.0409,0.0,12.3
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_receptions,Zonovan Knight,Under,,1.5,1.5,13,5,shortening,0.0239,0.0,12.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Austin Ekeler,25+ Rushing Yards,,,,9,4,lengthening,-0.03,,12.0
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Austin Ekeler,30+ Rushing Yards,,,,8,4,lengthening,-0.0297,,11.9
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Austin Ekeler,Under,,19.5,19.5,9,4,shortening,0.028,0.0,11.2
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_pass_yds,Josh Johnson,Over,,199.5,199.5,6,4,shortening,0.028,0.0,11.2
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_receptions,Simi Fehoko,Over,,1.5,1.5,24,4,lengthening,-0.0277,0.0,11.1
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_pass_yds,Josh Johnson,150+ Passing Yards,,,,11,3,shortening,0.0343,,10.3
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Rachaad White,Over,,10.5,10.5,14,3,lengthening,-0.0324,0.0,9.7
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_pass_yds,Josh Johnson,200+ Passing Yards,,,,10,3,shortening,0.0321,,9.6
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_receptions,Tyler Allgeier,Under,,1.5,1.5,24,3,lengthening,-0.0318,0.0,9.5
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_receptions,Zay Jones,Under,,1.5,1.5,23,3,lengthening,-0.0295,0.0,8.9
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_receptions,Zay Jones,Over,,1.5,1.5,24,3,shortening,0.0294,0.0,8.8
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Antonio Williams,Under,,46.5,46.5,12,3,lengthening,-0.0278,0.0,8.3
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Austin Ekeler,Over,,21.5,21.5,14,3,lengthening,-0.0271,0.0,8.1
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Austin Ekeler,Over,,24.5,24.5,6,3,lengthening,-0.0262,0.0,7.9
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Tyler Allgeier,Under,,6.5,6.5,15,3,lengthening,-0.0261,0.0,7.8
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_pass_yds,Josh Johnson,Under,,149.5,149.5,6,3,lengthening,-0.0258,0.0,7.7
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_receptions,Stefon Diggs,Under,,4.5,4.5,20,3,lengthening,-0.0249,0.0,7.5
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Jayden Daniels,Under,,39.5,39.5,5,3,lengthening,-0.0248,0.0,7.5
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Austin Ekeler,40+ Rushing Yards,,,,9,3,lengthening,-0.0242,,7.3
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Austin Ekeler,Under,,23.5,23.5,8,3,shortening,0.0243,0.0,7.3
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Zonovan Knight,Over,,6.5,6.5,9,3,lengthening,-0.024,0.0,7.2
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Austin Ekeler,Under,,29.5,29.5,5,3,shortening,0.0238,0.0,7.2
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_pass_tds,Josh Johnson,Under,,0.5,0.5,26,3,lengthening,-0.0236,0.0,7.1
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_reception_yds,Trey McBride,Over,,61.5,61.5,12,3,lengthening,-0.0218,0.0,6.5
+2026-11-29T14:40:46Z,football_nfl,819067,2026-11-29T21:25:00Z,6.74,player_rush_yds,Rachaad White,Under,,10.5,10.5,14,3,shortening,0.0208,0.0,6.2
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_pass_yds,Mac Jones,Over,,213.0,207.5,10,10,point_down,0.0,-4.3,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_pass_yds,Mac Jones,Under,,213.0,207.5,10,10,point_down,0.0,-4.3,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Mike Evans,Over,,52.5,50.5,8,7,point_down,0.0,-2.43,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Mike Evans,Under,,52.5,50.5,8,7,point_down,0.0,-2.43,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Christian McCaffrey,Over,,55.5,53.5,10,9,point_down,0.0,-2.11,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Christian McCaffrey,Under,,55.5,53.5,10,9,point_down,0.0,-2.11,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Mac Jones,Over,,7.5,6.5,9,9,point_down,0.0,-1.11,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Mac Jones,Under,,7.5,6.5,9,9,point_down,0.0,-1.11,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Zach Charbonnet,Over,,55.5,52.5,21,20,point_down,0.0,-3.4,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Zach Charbonnet,Under,,55.5,52.5,21,20,point_down,0.0,-3.4,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Christian McCaffrey,Over,,31.5,30.5,9,8,point_down,0.0,-1.5,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Christian McCaffrey,Under,,31.5,30.5,9,8,point_down,0.0,-1.5,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Zach Charbonnet,Over,,15.5,14.5,7,7,point_down,0.0,-1.14,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Zach Charbonnet,Under,,15.5,14.5,7,7,point_down,0.0,-1.14,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_pass_yds,Sam Darnold,Over,,220.5,219.5,17,13,point_down,0.0,-1.69,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_pass_yds,Sam Darnold,Under,,220.5,219.5,17,13,point_down,0.0,-1.69,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,AJ Barner,Over,,23.5,21.5,9,8,point_down,0.0,-1.62,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,AJ Barner,Under,,23.5,21.5,9,8,point_down,0.0,-1.62,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Jaxon Smith-Njigba,Over,,97.0,95.0,9,8,point_down,0.0,-1.5,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Jaxon Smith-Njigba,Under,,97.0,95.0,9,8,point_down,0.0,-1.5,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Keenan Allen,Over,,26.5,25.0,9,8,point_down,0.0,-1.75,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Keenan Allen,Under,,26.5,25.0,9,8,point_down,0.0,-1.75,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Zach Charbonnet,Over,,9.5,8.5,12,8,point_down,0.0,-1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Zach Charbonnet,Under,,9.5,8.5,12,8,point_down,0.0,-1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Jadarian Price,Over,,25.5,26.5,12,9,point_up,0.0,1.56,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Jadarian Price,Under,,25.5,26.5,12,9,point_up,0.0,1.56,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Rashid Shaheed,Over,,17.0,18.5,7,6,point_up,0.0,1.5,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Rashid Shaheed,Under,,17.0,18.5,7,6,point_up,0.0,1.5,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Jadarian Price,Over,,9.5,8.5,7,7,point_down,0.0,-1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Jadarian Price,Under,,9.5,8.5,7,7,point_down,0.0,-1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Cooper Kupp,Over,,20.5,19.5,11,6,point_down,0.0,-1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Cooper Kupp,Under,,20.5,19.5,11,6,point_down,0.0,-1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,George Kittle,Over,,41.5,40.5,6,6,point_down,0.0,-1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,George Kittle,Under,,41.5,40.5,6,6,point_down,0.0,-1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Deebo Samuel,Over,,22.5,20.5,3,3,point_down,0.0,-2.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Deebo Samuel,Under,,22.5,20.5,3,3,point_down,0.0,-2.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Kyle Juszczyk,Over,,1.5,0.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Kyle Juszczyk,Under,,1.5,0.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Sam Darnold,Over,,2.5,1.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Sam Darnold,Under,,2.5,1.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Deebo Samuel,Over,,2.5,1.5,3,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Deebo Samuel,Under,,2.5,1.5,3,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_pass_completions,Mac Jones,Over,,19.5,18.5,3,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_pass_completions,Mac Jones,Under,,19.5,18.5,3,3,point_down,0.0,-1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Zach Charbonnet,50+ Rushing Yards,,,,12,9,lengthening,-0.0432,,38.9
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Zach Charbonnet,Over,,14.5,14.5,16,7,lengthening,-0.0494,0.0,34.6
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Kyle Juszczyk,Over,,1.5,1.5,8,5,lengthening,-0.0659,0.0,33.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Zach Charbonnet,60+ Rushing Yards,,,,10,7,lengthening,-0.0422,,29.6
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Zach Charbonnet,40+ Rushing Yards,,,,11,8,lengthening,-0.0364,,29.1
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Jadarian Price,Under,,7.5,7.5,19,7,lengthening,-0.04,0.0,28.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Zach Charbonnet,Over,,8.5,8.5,20,6,lengthening,-0.0437,0.0,26.2
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Zach Charbonnet,Over,,51.5,51.5,11,3,lengthening,-0.0758,0.0,22.7
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Zach Charbonnet,70+ Rushing Yards,,,,10,6,lengthening,-0.0357,,21.4
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Tory Horton,Over,,3.5,3.5,11,6,lengthening,-0.0356,0.0,21.3
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Zach Charbonnet,80+ Rushing Yards,,,,11,6,lengthening,-0.0348,,20.9
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Zach Charbonnet,Over,,59.5,59.5,8,5,lengthening,-0.0415,0.0,20.7
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Zach Charbonnet,Over,,54.5,54.5,8,4,lengthening,-0.0504,0.0,20.2
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_pass_tds,Mac Jones,Over,,1.5,1.5,28,5,lengthening,-0.04,0.0,20.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_receptions,Rashid Shaheed,Under,,1.5,1.5,25,6,lengthening,-0.0334,0.0,20.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Zach Charbonnet,Under,,14.5,14.5,15,6,shortening,0.0332,0.0,19.9
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_receptions,Mike Evans,Under,,3.5,3.5,19,5,shortening,0.0396,0.0,19.8
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Jadarian Price,Over,,7.5,7.5,20,5,shortening,0.0397,0.0,19.8
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_receptions,Rashid Shaheed,Over,,1.5,1.5,25,6,shortening,0.0328,0.0,19.7
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Zach Charbonnet,Under,,8.5,8.5,20,5,shortening,0.0383,0.0,19.2
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Zach Charbonnet,Over,,49.5,49.5,7,4,lengthening,-0.0481,0.0,19.2
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_pass_tds,Mac Jones,Under,,1.5,1.5,28,4,shortening,0.0463,0.0,18.5
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_receptions,Mike Evans,Over,,3.5,3.5,20,5,lengthening,-0.0367,0.0,18.3
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_pass_completions,Sam Darnold,Over,,19.5,19.5,21,5,lengthening,-0.0348,0.0,17.4
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Tory Horton,Under,,3.5,3.5,11,5,shortening,0.0339,0.0,17.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_receptions,Cooper Kupp,Under,,2.5,2.5,26,5,lengthening,-0.0333,0.0,16.6
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Zach Charbonnet,Under,,54.5,54.5,8,3,shortening,0.0547,0.0,16.4
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Jadarian Price,8+ Rushing Attempts,,,,4,3,shortening,0.0539,,16.2
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_receptions,Cooper Kupp,Over,,2.5,2.5,27,4,shortening,0.0404,0.0,16.1
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_receptions,Christian McCaffrey,Over,,3.5,3.5,16,4,lengthening,-0.0383,0.0,15.3
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Jadarian Price,Under,,25.5,25.5,10,3,lengthening,-0.051,0.0,15.3
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Zach Charbonnet,18+ Rushing Attempts,,,,5,4,lengthening,-0.0375,,15.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_receptions,Jadarian Price,Over,,1.5,1.5,24,5,lengthening,-0.0287,0.0,14.4
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_receptions,Christian McCaffrey,Under,,3.5,3.5,15,3,shortening,0.047,0.0,14.1
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Zach Charbonnet,90+ Rushing Yards,,,,10,5,lengthening,-0.028,,14.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Zach Charbonnet,Under,,49.5,49.5,6,3,shortening,0.0462,0.0,13.9
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_pass_completions,Sam Darnold,Under,,19.5,19.5,21,4,shortening,0.0344,0.0,13.8
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_receptions,AJ Barner,Over,,2.5,2.5,26,4,lengthening,-0.0345,0.0,13.8
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Tory Horton,Over,,4.5,4.5,11,3,lengthening,-0.046,0.0,13.8
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Zach Charbonnet,30+ Rushing Yards,,,,7,4,lengthening,-0.0335,,13.4
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Jadarian Price,10+ Rushing Attempts,,,,5,3,shortening,0.0422,,12.7
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Jadarian Price,12+ Rushing Attempts,,,,5,4,shortening,0.0318,,12.7
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Zach Charbonnet,10+ Receiving Yards,,,,7,4,lengthening,-0.0313,,12.5
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Tory Horton,Under,,4.5,4.5,11,3,shortening,0.0417,0.0,12.5
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Zach Charbonnet,12+ Rushing Attempts,,,,3,3,lengthening,-0.0413,,12.4
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Zach Charbonnet,20+ Receiving Yards,,,,8,4,lengthening,-0.0307,,12.3
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Christian McCaffrey,50+ Rushing Yards,,,,11,3,lengthening,-0.0395,,11.9
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Zach Charbonnet,Under,,55.5,55.5,10,3,shortening,0.0389,0.0,11.7
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_receptions,Keenan Allen,Over,,2.5,2.5,27,3,lengthening,-0.0385,0.0,11.5
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_receptions,Keenan Allen,Under,,2.5,2.5,26,3,shortening,0.0383,0.0,11.5
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Zach Charbonnet,15+ Rushing Attempts,,,,4,3,lengthening,-0.0371,,11.1
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_receptions,Jaxon Smith-Njigba,Over,,7.5,7.5,28,4,lengthening,-0.0275,0.0,11.0
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Zach Charbonnet,16+ Rushing Attempts,,,,4,3,lengthening,-0.0365,,10.9
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Zach Charbonnet,Over,,55.5,55.5,10,3,lengthening,-0.0359,0.0,10.8
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Zach Charbonnet,Over,,69.5,69.5,7,3,lengthening,-0.036,0.0,10.8
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Zach Charbonnet,14+ Rushing Attempts,,,,4,3,lengthening,-0.0361,,10.8
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_receptions,Jaxon Smith-Njigba,Under,,7.5,7.5,27,4,shortening,0.0257,0.0,10.3
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_receptions,Kyle Juszczyk,Over,,0.5,0.5,20,4,lengthening,-0.0258,0.0,10.3
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_receptions,AJ Barner,Under,,2.5,2.5,25,3,shortening,0.0337,0.0,10.1
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Christian McCaffrey,40+ Rushing Yards,,,,10,3,lengthening,-0.0338,,10.1
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Deebo Samuel,Over,,8.5,8.5,8,4,lengthening,-0.0252,0.0,10.1
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Christian McCaffrey,Over,,13.5,13.5,6,3,lengthening,-0.0323,0.0,9.7
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_receptions,Jadarian Price,Under,,1.5,1.5,23,4,shortening,0.024,0.0,9.6
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Jadarian Price,Under,,9.5,9.5,11,3,shortening,0.0318,0.0,9.5
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Kyle Juszczyk,Over,,0.5,0.5,14,3,lengthening,-0.0314,0.0,9.4
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Christian McCaffrey,Under,,13.5,13.5,5,3,shortening,0.031,0.0,9.3
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Jadarian Price,Over,,9.5,9.5,12,3,lengthening,-0.0306,0.0,9.2
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Zach Charbonnet,25+ Receiving Yards,,,,6,3,lengthening,-0.0302,,9.1
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_receptions,Rashid Shaheed,Under,,2.5,2.5,5,3,lengthening,-0.0283,0.0,8.5
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Mike Evans,Over,,39.5,39.5,6,3,lengthening,-0.0278,0.0,8.3
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Jaxon Smith-Njigba,80+ Receiving Yards,,,,10,3,lengthening,-0.0273,,8.2
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Jadarian Price,30+ Rushing Yards,,,,8,3,shortening,0.0265,,7.9
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Zach Charbonnet,25+ Rushing Yards,,,,8,3,lengthening,-0.0262,,7.9
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Keenan Allen,Over,,24.5,24.5,12,3,lengthening,-0.0259,0.0,7.8
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Deebo Samuel,Under,,8.5,8.5,8,3,shortening,0.0249,0.0,7.5
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,AJ Barner,Under,,19.5,19.5,6,3,shortening,0.0251,0.0,7.5
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_yds,Jadarian Price,Under,,29.5,29.5,6,3,lengthening,-0.0248,0.0,7.5
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,AJ Barner,Over,,19.5,19.5,7,3,lengthening,-0.0238,0.0,7.1
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_reception_yds,Rashid Shaheed,Under,,19.5,19.5,5,3,lengthening,-0.0225,0.0,6.8
+2026-11-29T14:40:46Z,football_nfl,819066,2026-11-29T21:25:00Z,6.74,player_rush_attempts,Mac Jones,Under,,2.5,2.5,4,3,shortening,0.0214,0.0,6.4
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Tre Tucker,Over,,31.0,32.5,11,10,point_up,0.0,1.4,100.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Tre Tucker,Under,,31.0,32.5,11,10,point_up,0.0,1.4,100.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_yds,Deshaun Watson,Over,,210.5,208.5,11,9,point_down,0.0,-1.67,100.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_yds,Deshaun Watson,Under,,210.5,208.5,11,9,point_down,0.0,-1.67,100.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_yds,Fernando Mendoza,Over,,192.5,188.5,15,11,point_down,0.0,-3.18,100.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_yds,Fernando Mendoza,Under,,192.5,188.5,15,11,point_down,0.0,-3.18,100.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Dylan Sampson,Over,,23.5,25.5,11,11,point_up,0.0,2.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Dylan Sampson,Under,,23.5,25.5,11,11,point_up,0.0,2.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,Over,,20.5,27.5,11,11,point_up,0.0,8.64,100.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,Under,,20.5,27.5,11,11,point_up,0.0,8.64,100.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Jerry Jeudy,Over,,1.5,2.5,10,10,point_up,0.0,1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Jerry Jeudy,Under,,1.5,2.5,10,10,point_up,0.0,1.0,100.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_rush_yds,Ashton Jeanty,Over,,42.5,45.5,5,5,point_up,0.0,1.8,100.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_rush_yds,Ashton Jeanty,Under,,42.5,45.5,5,5,point_up,0.0,1.8,100.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_rush_yds,Dylan Sampson,Over,,18.5,17.5,5,5,point_down,0.0,-1.8,100.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_rush_yds,Dylan Sampson,Under,,18.5,17.5,5,5,point_down,0.0,-1.8,100.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jalen Nailor,Over,,14.0,17.0,4,4,point_up,0.0,2.75,100.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jalen Nailor,Under,,14.0,17.0,4,4,point_up,0.0,2.75,100.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_rush_yds,Quinshon Judkins,Over,,60.5,59.5,7,6,point_down,0.0,-1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_rush_yds,Quinshon Judkins,Under,,60.5,59.5,7,6,point_down,0.0,-1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_rush_yds,Fernando Mendoza,Over,,15.5,16.5,9,6,point_up,0.0,1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_rush_yds,Fernando Mendoza,Under,,15.5,16.5,9,6,point_up,0.0,1.0,90.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,25+ Receiving Yards,,,,6,6,shortening,0.1475,,88.5
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Jerry Jeudy,4+ Receptions,,,,11,6,shortening,0.1321,,79.2
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Jerry Jeudy,2+ Receptions,,,,10,5,shortening,0.1581,,79.1
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_attempts,Fernando Mendoza,Over,,31.5,30.5,5,5,point_down,0.0,-1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_attempts,Fernando Mendoza,Under,,31.5,30.5,5,5,point_down,0.0,-1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Dylan Sampson,Over,,2.5,3.5,8,5,point_up,0.0,1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Dylan Sampson,Under,,2.5,3.5,8,5,point_up,0.0,1.0,75.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Jerry Jeudy,3+ Receptions,,,,10,4,shortening,0.1811,,72.5
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,40+ Receiving Yards,,,,10,6,shortening,0.1195,,71.7
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,20+ Receiving Yards,,,,8,4,shortening,0.1717,,68.7
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,50+ Receiving Yards,,,,10,7,shortening,0.0968,,67.8
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,30+ Receiving Yards,,,,8,5,shortening,0.1285,,64.3
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Quinshon Judkins,Over,,7.5,6.5,5,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Quinshon Judkins,Under,,7.5,6.5,5,4,point_down,0.0,-1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_rush_yds,Deshaun Watson,Over,,23.5,24.5,4,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_rush_yds,Deshaun Watson,Under,,23.5,24.5,4,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,KC Concepcion,Over,,49.5,50.5,6,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,KC Concepcion,Under,,49.5,50.5,6,4,point_up,0.0,1.0,60.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Jerry Jeudy,Under,,3.5,3.5,5,4,lengthening,-0.1407,0.0,56.3
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,10+ Receiving Yards,,,,7,4,shortening,0.125,,50.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Jerry Jeudy,5+ Receptions,,,,8,6,shortening,0.0814,,48.8
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_rush_yds,Mike Washington Jr.,Over,,30.5,31.5,6,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_rush_yds,Mike Washington Jr.,Under,,30.5,31.5,6,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_completions,Deshaun Watson,Over,,17.5,18.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_completions,Deshaun Watson,Under,,17.5,18.5,3,3,point_up,0.0,1.0,45.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,60+ Receiving Yards,,,,8,5,shortening,0.0867,,43.4
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,Under,,29.5,29.5,8,5,lengthening,-0.0855,0.0,42.8
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,15+ Receiving Yards,,,,3,3,shortening,0.1398,,42.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,Under,,24.5,24.5,5,5,lengthening,-0.0832,0.0,41.6
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Jerry Jeudy,Under,,1.5,1.5,12,4,lengthening,-0.0977,0.0,39.1
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Jerry Jeudy,Under,,4.5,4.5,5,5,lengthening,-0.0779,0.0,39.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,Under,,14.5,14.5,5,5,lengthening,-0.0731,0.0,36.5
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,Over,,19.5,19.5,9,5,shortening,0.0705,0.0,35.2
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Jerry Jeudy,Over,,1.5,1.5,14,4,shortening,0.0858,0.0,34.3
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,Under,,19.5,19.5,8,5,lengthening,-0.0674,0.0,33.7
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,Over,,24.5,24.5,6,5,shortening,0.066,0.0,33.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,Over,,29.5,29.5,9,5,shortening,0.0635,0.0,31.8
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,70+ Receiving Yards,,,,8,5,shortening,0.062,,31.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,Under,,16.5,16.5,5,3,lengthening,-0.1014,0.0,30.4
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Dylan Sampson,4+ Receptions,,,,11,6,shortening,0.0393,,23.6
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Jerry Jeudy,Under,,2.5,2.5,16,4,lengthening,-0.0544,0.0,21.7
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Jack Bech,Over,,2.5,2.5,10,6,shortening,0.0341,0.0,20.5
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Dylan Sampson,3+ Receptions,,,,9,4,shortening,0.0513,,20.5
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Dylan Sampson,5+ Receptions,,,,10,5,shortening,0.0387,,19.3
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,80+ Receiving Yards,,,,8,4,shortening,0.0441,,17.6
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Jerry Jeudy,6+ Receptions,,,,9,4,shortening,0.044,,17.6
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Jack Bech,Under,,2.5,2.5,9,5,lengthening,-0.0344,0.0,17.2
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_yds,Deshaun Watson,Over,,199.5,199.5,7,3,lengthening,-0.0547,0.0,16.4
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Jerry Jeudy,Over,,14.5,14.5,6,3,shortening,0.0548,0.0,16.4
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_rush_yds,Deshaun Watson,Under,,14.5,14.5,5,4,lengthening,-0.0348,0.0,13.9
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_attempts,Fernando Mendoza,30+ Passing Attempts,,,,4,3,lengthening,-0.0454,,13.6
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,KC Concepcion,Over,,4.5,4.5,16,4,lengthening,-0.0321,0.0,12.8
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Dylan Sampson,2+ Receptions,,,,10,4,shortening,0.0317,,12.7
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Brock Bowers,Under,,4.5,4.5,23,4,shortening,0.0315,0.0,12.6
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Brock Bowers,Over,,4.5,4.5,24,4,lengthening,-0.031,0.0,12.4
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Jalen Nailor,Under,,1.5,1.5,24,4,lengthening,-0.0299,0.0,11.9
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Dylan Sampson,Under,,4.5,4.5,4,4,lengthening,-0.0291,0.0,11.6
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_rush_yds,Ashton Jeanty,Under,,59.5,59.5,5,4,lengthening,-0.0284,0.0,11.4
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_attempts,Fernando Mendoza,34+ Passing Attempts,,,,3,3,lengthening,-0.0375,,11.2
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,KC Concepcion,4+ Receptions,,,,10,4,lengthening,-0.0278,,11.1
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_tds,Deshaun Watson,Under,,1.5,1.5,28,4,lengthening,-0.0268,0.0,10.7
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_tds,Deshaun Watson,Over,,1.5,1.5,28,4,shortening,0.0264,0.0,10.6
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_yds,Fernando Mendoza,Over,,205.5,205.5,4,3,lengthening,-0.0349,0.0,10.5
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Dylan Sampson,Under,,24.5,24.5,8,3,lengthening,-0.0337,0.0,10.1
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_attempts,Fernando Mendoza,28+ Passing Attempts,,,,3,3,lengthening,-0.0337,,10.1
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Jerry Jeudy,Over,,2.5,2.5,16,3,lengthening,-0.0333,0.0,10.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_attempts,Fernando Mendoza,36+ Passing Attempts,,,,3,3,lengthening,-0.0328,,9.8
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,KC Concepcion,5+ Receptions,,,,8,3,lengthening,-0.0321,,9.6
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Jalen Nailor,Over,,1.5,1.5,24,3,shortening,0.0314,0.0,9.4
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,KC Concepcion,Under,,4.5,4.5,15,3,shortening,0.0304,0.0,9.1
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Tre Tucker,Under,,2.5,2.5,27,3,lengthening,-0.0293,0.0,8.8
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Harold Fannin Jr.,Under,,5.5,5.5,5,3,lengthening,-0.0293,0.0,8.8
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_attempts,Fernando Mendoza,26+ Passing Attempts,,,,3,3,lengthening,-0.029,,8.7
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_yds,Fernando Mendoza,Over,,199.5,199.5,9,3,lengthening,-0.0261,0.0,7.8
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_attempts,Fernando Mendoza,40+ Passing Attempts,,,,4,3,lengthening,-0.0256,,7.7
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,KC Concepcion,7+ Receptions,,,,9,3,lengthening,-0.0251,,7.5
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_completions,Fernando Mendoza,Over,,16.5,16.5,18,3,lengthening,-0.0248,0.0,7.4
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Dylan Sampson,Under,,5.5,5.5,4,3,lengthening,-0.0248,0.0,7.4
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Dylan Sampson,Over,,2.5,2.5,22,3,shortening,0.0238,0.0,7.1
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_rush_yds,Quinshon Judkins,Under,,60.5,60.5,15,3,shortening,0.0234,0.0,7.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,Dylan Sampson,Under,,2.5,2.5,21,3,lengthening,-0.0234,0.0,7.0
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_reception_yds,Ashton Jeanty,Over,,30.5,30.5,6,3,lengthening,-0.0228,0.0,6.8
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_pass_attempts,Fernando Mendoza,Under,,30.5,30.5,19,3,shortening,0.0225,0.0,6.7
+2026-11-29T14:40:46Z,football_nfl,819029,2026-11-30T01:20:00Z,10.65,player_receptions,KC Concepcion,3+ Receptions,,,,8,3,lengthening,-0.022,,6.6
