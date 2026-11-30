@@ -1397,23 +1397,14 @@
   "53187|player_rush_yds|Kenneth Gainwell|22.5|Under|pinnacle": "-115|0.5108|-4.5"
  },
  "parlay_board_last": {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "events": [
-   "53186",
-   "819065",
-   "819030",
-   "819064",
-   "819044",
-   "819043",
-   "819078",
-   "819067",
-   "819066",
-   "819029"
+   "53187"
   ],
   "rows": 8,
-  "ts": "2026-11-29T14:42:52Z"
+  "ts": "2026-11-30T15:57:38Z"
  },
- "parlay_gameday_msg_date": "2026-11-29",
+ "parlay_gameday_msg_date": "2026-11-30",
  "parlay_summary_week": "2026-W46",
  "sgp_attempted": {
   "draftkings|23215|23215/player_pass_tds/Lamar Jackson/1.5/Under|23215/player_receptions/Javonte Williams/2.5/Under": "2026-09-25T16:11:03Z",
@@ -3212,8 +3203,8 @@
   "fanduel|88481|88481/player_rush_reception_yds/Emmett Johnson/25.5/Over|88481/player_rush_yds/Patrick Mahomes/9.5/Under": "2026-11-12T22:58:54Z"
  },
  "sgp_roster_cache": {
-  "downloaded_at": "2026-11-29T14:42:52Z",
-  "rows": 3379,
+  "downloaded_at": "2026-11-30T15:57:38Z",
+  "rows": 3380,
   "season": 2026,
   "source": "https://github.com/nflverse/nflverse-data/releases/download/weekly_rosters/roster_weekly_2026.csv"
  },
