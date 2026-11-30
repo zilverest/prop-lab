@@ -1586,3 +1586,1037 @@ ts,sport,event_id,commence_time,home,away,market,player,point,side,book,price,ev
 2026-11-30T15:57:15Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,79.5,Under,kalshi,-186,-1.0,0.6439,kalshi,4,9.3
 2026-11-30T15:57:15Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,79.5,Under,hardrock,-210,-4.95,0.6439,kalshi,4,9.3
 2026-11-30T15:57:15Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,79.5,Over,hardrock,150,-10.97,0.3561,kalshi,4,9.3
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Bucky Irving,0.5,Over,pinnacle,-140,-4.62,0.5564,pinnacle,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Bucky Irving,0.5,Under,pinnacle,115,-4.62,0.4436,pinnacle,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Bucky Irving,0.5,Under,underdog,-104,-12.98,0.4436,pinnacle,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Chuba Hubbard,0.5,Under,underdog,-114,-1.88,0.5227,pinnacle,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Chuba Hubbard,0.5,Over,underdog,-108,-8.07,0.4773,pinnacle,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_attempts,Bryce Young,33.5,Over,draftkings,-114,-5.33,0.5043,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_attempts,Bryce Young,33.5,Under,fanatics,-110,-5.37,0.4957,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_attempts,Bryce Young,33.5,Over,bovada,-115,-5.71,0.5043,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_attempts,Bryce Young,33.5,Under,draftkings,-111,-5.78,0.4957,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_attempts,Bryce Young,33.5,Under,bovada,-115,-7.33,0.4957,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_attempts,Bryce Young,33.5,Over,fanatics,-120,-7.54,0.5043,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_completions,Baker Mayfield,18.5,Under,fanatics,105,-3.04,0.473,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_completions,Baker Mayfield,18.5,Under,draftkings,101,-4.93,0.473,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_completions,Baker Mayfield,18.5,Under,bovada,100,-5.4,0.473,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_completions,Baker Mayfield,18.5,Over,draftkings,-129,-6.45,0.527,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_completions,Baker Mayfield,18.5,Over,bovada,-130,-6.76,0.527,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_completions,Baker Mayfield,18.5,Over,fanatics,-140,-9.66,0.527,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Baker Mayfield,0.5,Under,fanatics,-105,0.58,0.5152,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Baker Mayfield,0.5,Over,draftkings,102,-2.07,0.4848,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Baker Mayfield,0.5,Under,draftkings,-131,-9.15,0.5152,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Baker Mayfield,0.5,Over,fanatics,-135,-15.61,0.4848,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Bryce Young,0.5,Under,fanatics,-115,-6.52,0.5,pinnacle,13,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Bryce Young,0.5,Over,fanatics,-125,-10.0,0.5,pinnacle,13,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_tds,Baker Mayfield,1.5,Under,fanduel,-154,-5.04,0.5758,pinnacle,15,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_tds,Baker Mayfield,1.5,Over,fanduel,118,-7.52,0.4242,pinnacle,15,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,207.5,Over,hardrock,-110,-4.55,0.5,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,207.5,Over,draftkings,-112,-5.36,0.5,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,207.5,Under,draftkings,-112,-5.36,0.5,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,207.5,Over,bovada,-115,-6.52,0.5,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,207.5,Under,bovada,-115,-6.52,0.5,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,207.5,Under,hardrock,-125,-10.0,0.5,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Bryce Young,235.5,Over,hardrock,-120,-7.94,0.5022,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Jalen Coker,19.5,Over,hardrock,-120,-4.61,0.5203,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Jalen Coker,19.5,Over,underdog,-121,-4.97,0.5203,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Jalen Coker,19.5,Under,underdog,-103,-5.46,0.4797,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Jalen Coker,19.5,Under,draftkings,-104,-5.91,0.4797,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Jalen Coker,19.5,Over,draftkings,-124,-6.01,0.5203,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Jalen Coker,19.5,Over,bovada,-125,-6.35,0.5203,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Jalen Coker,19.5,Under,bovada,-105,-6.35,0.4797,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Jalen Coker,19.5,Under,hardrock,-110,-8.42,0.4797,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tez Johnson,9.5,Over,underdog,-112,-3.44,0.5101,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tez Johnson,9.5,Under,draftkings,-109,-6.07,0.4899,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tez Johnson,9.5,Over,draftkings,-119,-6.12,0.5101,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tez Johnson,9.5,Under,underdog,-110,-6.48,0.4899,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tez Johnson,9.5,Over,bovada,-120,-6.48,0.5101,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tez Johnson,9.5,Under,bovada,-110,-6.48,0.4899,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,17.5,Over,hardrock,-110,-4.55,0.5,bovada,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,17.5,Under,draftkings,-111,-4.95,0.5,bovada,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,17.5,Over,draftkings,-113,-5.75,0.5,bovada,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,17.5,Over,bovada,-115,-6.52,0.5,bovada,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,17.5,Under,bovada,-115,-6.52,0.5,bovada,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,17.5,Under,hardrock,-125,-10.0,0.5,bovada,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Cade Otton,25.5,Over,hardrock,-110,-2.61,0.5101,bovada,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Cade Otton,25.5,Over,fanatics,-110,-2.61,0.5101,bovada,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Cade Otton,25.5,Over,draftkings,-115,-4.63,0.5101,bovada,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Cade Otton,25.5,Under,draftkings,-109,-6.07,0.4899,bovada,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Cade Otton,25.5,Over,bovada,-120,-6.48,0.5101,bovada,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Cade Otton,25.5,Under,bovada,-110,-6.48,0.4899,bovada,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Cade Otton,25.5,Under,hardrock,-120,-10.19,0.4899,bovada,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Cade Otton,25.5,Under,fanatics,-120,-10.19,0.4899,bovada,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Chris Godwin,24.5,Under,draftkings,-115,-4.63,0.5101,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Chris Godwin,24.5,Over,draftkings,-110,-6.48,0.4899,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Chuba Hubbard,18.5,Under,draftkings,-107,-3.27,0.5,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Chuba Hubbard,18.5,Over,underdog,-108,-3.7,0.5,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Chuba Hubbard,18.5,Under,underdog,-114,-6.14,0.5,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Chuba Hubbard,18.5,Over,draftkings,-117,-7.26,0.5,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Emeka Egbuka,38.5,Over,hardrock,-125,-10.0,0.5,pinnacle,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Emeka Egbuka,40.5,Over,hardrock,-110,-4.55,0.5,bovada,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Emeka Egbuka,40.5,Under,draftkings,-110,-4.55,0.5,bovada,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Emeka Egbuka,40.5,Over,fanatics,-110,-4.55,0.5,bovada,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Emeka Egbuka,40.5,Over,draftkings,-114,-6.14,0.5,bovada,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Emeka Egbuka,40.5,Under,fanatics,-120,-8.33,0.5,bovada,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Emeka Egbuka,40.5,Under,hardrock,-125,-10.0,0.5,bovada,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Jalen Coker,39.5,Under,bovada,120,0.34,0.4561,kalshi,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Jalen Coker,39.5,Over,bovada,-160,-11.62,0.5439,kalshi,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Jalen Coker,44.5,Under,draftkings,-110,-4.55,0.5,pinnacle,13,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Jalen Coker,44.5,Under,bovada,-110,-4.55,0.5,pinnacle,13,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Jalen Coker,44.5,Over,draftkings,-115,-6.52,0.5,pinnacle,13,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Jalen Coker,44.5,Over,bovada,-120,-8.33,0.5,pinnacle,13,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Jalen Coker,59.5,Over,hardrock,155,-16.72,0.3266,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,John Metchie III,7.5,Under,draftkings,-105,-3.23,0.4957,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,John Metchie III,7.5,Under,fanduel,-106,-3.67,0.4957,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,John Metchie III,7.5,Over,underdog,-112,-4.54,0.5043,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,John Metchie III,7.5,Over,pinnacle,-112,-4.54,0.5043,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,John Metchie III,7.5,Under,pinnacle,-108,-4.54,0.4957,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,John Metchie III,7.5,Under,bovada,-110,-5.37,0.4957,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,John Metchie III,7.5,Over,hardrock,-115,-5.71,0.5043,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,John Metchie III,7.5,Under,underdog,-112,-6.18,0.4957,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,John Metchie III,7.5,Under,hardrock,-115,-7.33,0.4957,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,John Metchie III,7.5,Over,fanduel,-120,-7.54,0.5043,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,John Metchie III,7.5,Over,draftkings,-120,-7.54,0.5043,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,John Metchie III,7.5,Over,bovada,-120,-7.54,0.5043,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Kenneth Gainwell,16.5,Under,draftkings,-110,-4.55,0.5,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Kenneth Gainwell,16.5,Over,draftkings,-114,-6.14,0.5,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Mitchell Evans,10.5,Over,fanatics,-115,-6.12,0.5022,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Mitchell Evans,10.5,Under,fanatics,-115,-6.93,0.4978,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Ted Hurst,23.5,Over,draftkings,-111,-4.54,0.5022,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Ted Hurst,23.5,Over,bovada,-115,-6.12,0.5022,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Ted Hurst,23.5,Under,draftkings,-113,-6.16,0.4978,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Ted Hurst,23.5,Under,bovada,-115,-6.93,0.4978,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,55.5,Under,hardrock,-110,-6.61,0.4892,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,21.5,Under,draftkings,-110,-2.89,0.5087,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,21.5,Under,bovada,-115,-4.9,0.5087,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,21.5,Over,draftkings,-114,-7.77,0.4913,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,21.5,Over,bovada,-115,-8.14,0.4913,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,3.5,Over,kalshi,178,-0.62,0.3575,pinnacle,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,3.5,Under,kalshi,-186,-1.2,0.6425,pinnacle,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,3.5,Under,fanduel,-192,-2.28,0.6425,pinnacle,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,3.5,Under,fanatics,-195,-2.8,0.6425,pinnacle,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,3.5,Under,hardrock,-200,-3.62,0.6425,pinnacle,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,3.5,Over,pinnacle,167,-4.56,0.3575,pinnacle,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,3.5,Under,pinnacle,-206,-4.56,0.6425,pinnacle,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,3.5,Over,hardrock,145,-12.42,0.3575,pinnacle,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,3.5,Over,fanduel,142,-13.49,0.3575,pinnacle,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,3.5,Over,fanatics,140,-14.21,0.3575,pinnacle,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Chris Godwin,2.5,Over,fanduel,-122,2.51,0.5633,bovada,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Chris Godwin,2.5,Over,draftkings,-145,-4.82,0.5633,bovada,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Chris Godwin,2.5,Over,bovada,-150,-6.11,0.5633,bovada,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Chris Godwin,2.5,Under,bovada,115,-6.11,0.4367,bovada,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Chris Godwin,2.5,Under,draftkings,113,-6.99,0.4367,bovada,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Chris Godwin,2.5,Under,fanduel,-108,-15.9,0.4367,bovada,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Darren Waller,2.5,Under,hardrock,-120,-2.99,0.5291,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Darren Waller,2.5,Under,fanatics,-120,-2.99,0.5291,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Darren Waller,2.5,Over,hardrock,-110,-10.11,0.4709,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Darren Waller,2.5,Over,fanatics,-110,-10.11,0.4709,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Emeka Egbuka,3.5,Under,draftkings,-102,-0.12,0.5043,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Emeka Egbuka,3.5,Under,bovada,-105,-1.54,0.5043,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Emeka Egbuka,3.5,Under,fanatics,-105,-1.54,0.5043,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Emeka Egbuka,3.5,Under,hardrock,-110,-3.72,0.5043,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Emeka Egbuka,3.5,Over,fanduel,-112,-6.18,0.4957,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Emeka Egbuka,3.5,Under,fanduel,-118,-6.83,0.5043,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Emeka Egbuka,3.5,Over,hardrock,-120,-9.13,0.4957,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Emeka Egbuka,3.5,Over,draftkings,-125,-10.78,0.4957,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Emeka Egbuka,3.5,Over,bovada,-125,-10.78,0.4957,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Emeka Egbuka,3.5,Over,fanatics,-125,-10.78,0.4957,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Jalen Coker,3.5,Under,fanduel,-106,-4.51,0.4913,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Jalen Coker,3.5,Over,fanduel,-125,-8.44,0.5087,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,John Metchie III,1.5,Over,kalshi,178,4.09,0.3744,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,John Metchie III,1.5,Over,fanduel,158,-3.4,0.3744,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,John Metchie III,1.5,Under,kalshi,-186,-3.81,0.6256,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,John Metchie III,1.5,Over,draftkings,156,-4.14,0.3744,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,John Metchie III,1.5,Over,bovada,155,-4.52,0.3744,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,John Metchie III,1.5,Over,fanatics,155,-4.52,0.3744,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,John Metchie III,1.5,Over,pinnacle,155,-4.52,0.3744,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,John Metchie III,1.5,Under,pinnacle,-190,-4.52,0.6256,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,John Metchie III,1.5,Under,draftkings,-201,-6.32,0.6256,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,John Metchie III,1.5,Over,hardrock,150,-6.39,0.3744,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,John Metchie III,1.5,Under,hardrock,-210,-7.65,0.6256,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,John Metchie III,1.5,Under,bovada,-210,-7.65,0.6256,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,John Metchie III,1.5,Under,fanduel,-215,-8.35,0.6256,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,John Metchie III,1.5,Under,fanatics,-220,-9.01,0.6256,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Kenneth Gainwell,2.5,Under,draftkings,-128,0.1,0.562,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Kenneth Gainwell,2.5,Under,bovada,-130,-0.58,0.562,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Kenneth Gainwell,2.5,Over,draftkings,100,-12.39,0.438,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Kenneth Gainwell,2.5,Over,bovada,100,-12.39,0.438,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Mitchell Evans,1.5,Under,kalshi,-156,0.69,0.6136,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Mitchell Evans,1.5,Under,draftkings,-159,-0.05,0.6136,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Mitchell Evans,1.5,Under,bovada,-165,-1.46,0.6136,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Mitchell Evans,1.5,Under,fanatics,-185,-5.48,0.6136,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Mitchell Evans,1.5,Over,fanatics,135,-9.19,0.3864,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Mitchell Evans,1.5,Over,bovada,125,-13.06,0.3864,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Mitchell Evans,1.5,Over,draftkings,124,-13.44,0.3864,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst,2.5,Under,draftkings,-195,-5.45,0.625,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst,2.5,Over,draftkings,151,-5.88,0.375,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst,2.5,Over,bovada,150,-6.25,0.375,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst,2.5,Under,bovada,-200,-6.25,0.625,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tetairoa McMillan,4.5,Over,fanatics,-115,-4.09,0.513,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tetairoa McMillan,4.5,Under,fanduel,-108,-6.21,0.487,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tetairoa McMillan,4.5,Over,fanduel,-122,-6.65,0.513,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tetairoa McMillan,4.5,Under,fanatics,-115,-8.95,0.487,pinnacle,16,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tez Johnson,1.5,Under,draftkings,-227,-2.28,0.6784,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tez Johnson,1.5,Under,bovada,-230,-2.67,0.6784,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tez Johnson,1.5,Under,fanduel,-235,-3.3,0.6784,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tez Johnson,1.5,Under,fanatics,-245,-4.47,0.6784,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tez Johnson,1.5,Over,draftkings,175,-11.55,0.3216,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tez Johnson,1.5,Over,hardrock,175,-11.55,0.3216,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tez Johnson,1.5,Over,fanduel,172,-12.52,0.3216,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tez Johnson,1.5,Over,bovada,170,-13.16,0.3216,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tez Johnson,1.5,Over,fanatics,170,-13.16,0.3216,pinnacle,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tommy Tremble,2.5,Under,draftkings,-146,-4.28,0.5681,pinnacle,15,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tommy Tremble,2.5,Over,draftkings,114,-7.57,0.4319,pinnacle,15,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Baker Mayfield,3.5,Over,fanatics,100,-2.8,0.486,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Baker Mayfield,3.5,Over,pinnacle,-104,-4.67,0.486,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Baker Mayfield,3.5,Under,pinnacle,-117,-4.67,0.514,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Baker Mayfield,3.5,Over,draftkings,-105,-5.11,0.486,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Baker Mayfield,3.5,Over,hardrock,-105,-5.11,0.486,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Baker Mayfield,3.5,Over,bovada,-105,-5.11,0.486,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Baker Mayfield,3.5,Under,draftkings,-121,-6.12,0.514,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Baker Mayfield,3.5,Under,hardrock,-125,-7.48,0.514,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Baker Mayfield,3.5,Under,bovada,-125,-7.48,0.514,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Baker Mayfield,3.5,Under,fanatics,-135,-10.53,0.514,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Kenneth Gainwell,5.5,Under,draftkings,-104,-1.07,0.5043,pinnacle,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Kenneth Gainwell,5.5,Under,bovada,-105,-1.54,0.5043,pinnacle,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Kenneth Gainwell,5.5,Over,pinnacle,-108,-4.54,0.4957,pinnacle,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Kenneth Gainwell,5.5,Under,pinnacle,-112,-4.54,0.5043,pinnacle,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Kenneth Gainwell,5.5,Over,draftkings,-123,-10.13,0.4957,pinnacle,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Kenneth Gainwell,5.5,Over,bovada,-125,-10.78,0.4957,pinnacle,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_longest,Bryce Young,3.5,Over,underdog,-120,-4.61,0.5203,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_longest,Bryce Young,3.5,Over,draftkings,-123,-5.67,0.5203,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_longest,Bryce Young,3.5,Under,underdog,-104,-5.91,0.4797,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_longest,Bryce Young,3.5,Over,bovada,-125,-6.35,0.5203,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_longest,Bryce Young,3.5,Under,bovada,-105,-6.35,0.4797,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_longest,Bryce Young,3.5,Under,draftkings,-106,-6.78,0.4797,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_longest,Bucky Irving,15.5,Under,hardrock,-105,-4.36,0.4899,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_longest,Bucky Irving,15.5,Over,hardrock,-125,-8.18,0.5101,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Baker Mayfield,9.5,Under,hardrock,170,-6.48,0.3464,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Bucky Irving,79.5,Under,hardrock,100,-4.92,0.4754,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Bucky Irving,83.5,Over,draftkings,-112,-5.36,0.5,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Bucky Irving,83.5,Under,draftkings,-112,-5.36,0.5,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Bucky Irving,83.5,Over,hardrock,-115,-6.52,0.5,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Bucky Irving,83.5,Under,hardrock,-115,-6.52,0.5,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Bucky Irving,83.5,Over,bovada,-115,-6.52,0.5,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Bucky Irving,83.5,Under,bovada,-115,-6.52,0.5,bovada,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,59.5,Over,hardrock,-175,-9.7,0.5747,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,66.5,Over,pinnacle,-109,-4.54,0.4978,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,66.5,Under,pinnacle,-111,-4.54,0.5022,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,66.5,Under,underdog,-112,-4.95,0.5022,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,66.5,Under,fanduel,-113,-5.34,0.5022,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,66.5,Under,draftkings,-113,-5.34,0.5022,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,66.5,Over,draftkings,-111,-5.37,0.4978,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,66.5,Over,underdog,-112,-5.77,0.4978,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,66.5,Under,hardrock,-115,-6.12,0.5022,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,66.5,Under,bovada,-115,-6.12,0.5022,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,66.5,Over,fanduel,-113,-6.16,0.4978,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,66.5,Over,bovada,-115,-6.93,0.4978,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,66.5,Over,hardrock,-120,-8.73,0.4978,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Bucky Irving,,Yes,hardrock,-150,-5.93,0.5644,kalshi,3,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Chuba Hubbard,,No,kalshi,-108,-0.93,0.5144,kalshi,3,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Chuba Hubbard,,Yes,kalshi,104,-0.93,0.4856,kalshi,3,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Chuba Hubbard,,Yes,hardrock,-105,-5.19,0.4856,kalshi,3,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Chuba Hubbard,,No,hardrock,-130,-8.99,0.5144,kalshi,3,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Emeka Egbuka,,Yes,hardrock,190,-8.05,0.3171,kalshi,3,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Tetairoa McMillan,,Yes,hardrock,185,-6.92,0.3266,kalshi,3,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_rush_yds,Baker Mayfield,227.5,Over,draftkings,-112,-5.36,0.5,bovada,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_rush_yds,Baker Mayfield,227.5,Under,draftkings,-114,-6.14,0.5,bovada,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_rush_yds,Baker Mayfield,227.5,Over,bovada,-115,-6.52,0.5,bovada,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_rush_yds,Baker Mayfield,227.5,Under,bovada,-115,-6.52,0.5,bovada,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_tds,Bryce Young,1.5,Under,fanatics,-145,-2.03,0.5798,pinnacle,14,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_tds,Bryce Young,1.5,Under,fanduel,-156,-4.85,0.5798,pinnacle,14,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_tds,Bryce Young,1.5,Over,fanduel,122,-6.72,0.4202,pinnacle,14,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_tds,Bryce Young,1.5,Over,fanatics,110,-11.76,0.4202,pinnacle,14,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,174.5,Over,kalshi,-203,-1.0,0.6633,kalshi,3,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,174.5,Under,kalshi,194,-1.0,0.3367,kalshi,3,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Bryce Young,224.5,Over,kalshi,-133,-1.12,0.5644,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Bryce Young,224.5,Under,kalshi,127,-1.12,0.4356,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Bryce Young,224.5,Over,hardrock,-155,-7.15,0.5644,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Bryce Young,224.5,Under,hardrock,110,-8.53,0.4356,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Bucky Irving,9.5,Over,draftkings,-109,-6.07,0.4899,bovada,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Bucky Irving,9.5,Under,draftkings,-119,-6.12,0.5101,bovada,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Bucky Irving,9.5,Over,bovada,-110,-6.48,0.4899,bovada,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Bucky Irving,9.5,Under,bovada,-120,-6.48,0.5101,bovada,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Kenneth Gainwell,9.5,Over,draftkings,-124,-6.01,0.5203,bovada,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Kenneth Gainwell,9.5,Under,draftkings,-105,-6.35,0.4797,bovada,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Kenneth Gainwell,9.5,Over,bovada,-125,-6.35,0.5203,bovada,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Kenneth Gainwell,9.5,Under,bovada,-105,-6.35,0.4797,bovada,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Mitchell Evans,8.5,Under,underdog,-117,-3.5,0.5203,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Mitchell Evans,8.5,Under,hardrock,-120,-4.61,0.5203,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Mitchell Evans,8.5,Under,draftkings,-123,-5.67,0.5203,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Mitchell Evans,8.5,Over,draftkings,-105,-6.35,0.4797,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Mitchell Evans,8.5,Over,bovada,-105,-6.35,0.4797,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Mitchell Evans,8.5,Under,bovada,-125,-6.35,0.5203,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Mitchell Evans,8.5,Over,underdog,-106,-6.78,0.4797,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Mitchell Evans,8.5,Over,hardrock,-110,-8.42,0.4797,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Ted Hurst,15.5,Under,underdog,-120,-4.61,0.5203,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Ted Hurst,15.5,Under,draftkings,-122,-5.32,0.5203,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Ted Hurst,15.5,Over,underdog,-103,-5.46,0.4797,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Ted Hurst,15.5,Over,bovada,-105,-6.35,0.4797,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Ted Hurst,15.5,Under,bovada,-125,-6.35,0.5203,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Ted Hurst,15.5,Over,draftkings,-107,-7.2,0.4797,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tetairoa McMillan,20.5,Under,hardrock,-110,-2.61,0.5101,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tetairoa McMillan,20.5,Under,underdog,-115,-4.63,0.5101,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tetairoa McMillan,20.5,Over,underdog,-107,-5.23,0.4899,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tetairoa McMillan,20.5,Over,draftkings,-108,-5.65,0.4899,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tetairoa McMillan,20.5,Under,draftkings,-120,-6.48,0.5101,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tetairoa McMillan,20.5,Over,bovada,-110,-6.48,0.4899,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tetairoa McMillan,20.5,Under,bovada,-120,-6.48,0.5101,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tetairoa McMillan,20.5,Over,hardrock,-120,-10.19,0.4899,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tommy Tremble,12.5,Under,underdog,-109,-4.13,0.5,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tommy Tremble,12.5,Under,draftkings,-112,-5.36,0.5,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tommy Tremble,12.5,Over,underdog,-113,-5.75,0.5,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tommy Tremble,12.5,Over,hardrock,-115,-6.52,0.5,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tommy Tremble,12.5,Under,hardrock,-115,-6.52,0.5,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tommy Tremble,12.5,Over,bovada,-115,-6.52,0.5,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tommy Tremble,12.5,Under,bovada,-115,-6.52,0.5,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tommy Tremble,12.5,Over,draftkings,-116,-6.9,0.5,bovada,6,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,9.5,Over,kalshi,-223,-2.0,0.6766,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,9.5,Under,kalshi,203,-2.0,0.3234,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,9.5,Over,hardrock,-230,-2.93,0.6766,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,9.5,Under,hardrock,165,-14.29,0.3234,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,14.5,Over,kalshi,-122,-1.03,0.5439,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,14.5,Under,kalshi,117,-1.03,0.4561,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,14.5,Under,hardrock,105,-6.5,0.4561,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,14.5,Over,hardrock,-145,-8.1,0.5439,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,16.5,Under,hardrock,-110,-4.55,0.5,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,16.5,Over,hardrock,-120,-8.33,0.5,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Cade Otton,14.5,Over,kalshi,-233,-1.98,0.6858,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Cade Otton,14.5,Under,kalshi,212,-1.98,0.3142,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Cade Otton,14.5,Over,hardrock,-275,-6.48,0.6858,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Cade Otton,14.5,Under,hardrock,195,-7.32,0.3142,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Cade Otton,24.5,Over,hardrock,-120,-7.54,0.5043,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Chuba Hubbard,9.5,Under,hardrock,220,-2.85,0.3036,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Chuba Hubbard,19.5,Over,kalshi,113,-0.86,0.4655,kalshi,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Chuba Hubbard,19.5,Under,kalshi,-117,-0.86,0.5345,kalshi,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Chuba Hubbard,19.5,Under,hardrock,-130,-5.43,0.5345,kalshi,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Chuba Hubbard,19.5,Over,hardrock,-110,-11.14,0.4655,kalshi,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Chuba Hubbard,24.5,Over,kalshi,170,-1.05,0.3665,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Chuba Hubbard,24.5,Under,kalshi,-178,-1.05,0.6335,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Chuba Hubbard,24.5,Under,hardrock,-195,-4.16,0.6335,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Chuba Hubbard,24.5,Over,hardrock,140,-12.05,0.3665,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Darren Waller,19.5,Over,kalshi,-178,-1.05,0.6335,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Darren Waller,19.5,Under,kalshi,170,-1.05,0.3665,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Darren Waller,19.5,Over,hardrock,-210,-6.48,0.6335,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Darren Waller,19.5,Under,hardrock,145,-10.22,0.3665,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Darren Waller,28.5,Under,draftkings,-111,-4.54,0.5022,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Darren Waller,28.5,Over,pinnacle,-109,-4.54,0.4978,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Darren Waller,28.5,Under,pinnacle,-111,-4.54,0.5022,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Darren Waller,28.5,Under,underdog,-112,-4.95,0.5022,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Darren Waller,28.5,Under,fanduel,-113,-5.34,0.5022,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Darren Waller,28.5,Over,underdog,-112,-5.77,0.4978,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Darren Waller,28.5,Under,hardrock,-115,-6.12,0.5022,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Darren Waller,28.5,Under,bovada,-115,-6.12,0.5022,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Darren Waller,28.5,Over,fanduel,-113,-6.16,0.4978,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Darren Waller,28.5,Over,draftkings,-113,-6.16,0.4978,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Darren Waller,28.5,Over,hardrock,-115,-6.93,0.4978,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Darren Waller,28.5,Over,bovada,-115,-6.93,0.4978,pinnacle,11,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Darren Waller,39.5,Under,hardrock,-220,-2.05,0.6734,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Emeka Egbuka,24.5,Under,hardrock,200,-7.98,0.3067,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Emeka Egbuka,29.5,Under,hardrock,150,-5.87,0.3765,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Emeka Egbuka,29.5,Over,hardrock,-210,-7.96,0.6235,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Emeka Egbuka,35.5,Over,hardrock,-145,-4.82,0.5633,bovada,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Emeka Egbuka,35.5,Under,hardrock,105,-10.48,0.4367,bovada,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Emeka Egbuka,39.5,Over,kalshi,108,-1.12,0.4754,kalshi,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Emeka Egbuka,39.5,Under,kalshi,-113,-1.12,0.5246,kalshi,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Emeka Egbuka,39.5,Under,hardrock,-115,-1.92,0.5246,kalshi,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Emeka Egbuka,39.5,Over,hardrock,-115,-11.12,0.4754,kalshi,7,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Emeka Egbuka,49.5,Under,hardrock,-195,-2.59,0.6439,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Emeka Egbuka,49.5,Over,hardrock,140,-14.53,0.3561,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Jalen Coker,49.5,Over,kalshi,133,-0.89,0.4253,kalshi,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Jalen Coker,49.5,Under,kalshi,-138,-0.89,0.5747,kalshi,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Jalen Coker,49.5,Under,bovada,-145,-2.9,0.5747,kalshi,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Jalen Coker,49.5,Under,hardrock,-150,-4.22,0.5747,kalshi,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Jalen Coker,49.5,Over,bovada,110,-10.68,0.4253,kalshi,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Jalen Coker,49.5,Over,hardrock,105,-12.8,0.4253,kalshi,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Ted Hurst III,24.5,Under,hardrock,-120,-7.44,0.5049,kalshi,3,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tez Johnson,9.5,Over,kalshi,-113,-2.03,0.5198,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tez Johnson,9.5,Under,kalshi,104,-2.03,0.4802,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tez Johnson,9.5,Under,hardrock,-105,-6.24,0.4802,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tez Johnson,9.5,Over,hardrock,-135,-9.52,0.5198,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tez Johnson,10.5,Under,draftkings,-110,-4.55,0.5,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tez Johnson,10.5,Under,fanatics,-110,-4.55,0.5,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tez Johnson,10.5,Over,draftkings,-114,-6.14,0.5,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tez Johnson,10.5,Over,fanatics,-120,-8.33,0.5,pinnacle,9,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tez Johnson,14.5,Over,kalshi,138,-1.02,0.4159,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tez Johnson,14.5,Under,kalshi,-144,-1.02,0.5841,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tez Johnson,14.5,Under,hardrock,-170,-7.23,0.5841,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tez Johnson,14.5,Over,hardrock,120,-8.51,0.4159,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tez Johnson,19.5,Over,kalshi,186,-2.93,0.3394,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tez Johnson,19.5,Under,kalshi,-213,-2.93,0.6606,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tez Johnson,19.5,Over,hardrock,175,-6.66,0.3394,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tez Johnson,19.5,Under,hardrock,-250,-7.52,0.6606,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,19.5,Over,kalshi,-117,-2.85,0.5238,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,19.5,Under,kalshi,104,-2.85,0.4762,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,19.5,Under,hardrock,100,-4.76,0.4762,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,19.5,Over,hardrock,-140,-10.21,0.5238,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,24.5,Over,kalshi,127,-2.0,0.4317,kalshi,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,24.5,Under,kalshi,-138,-2.0,0.5683,kalshi,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,24.5,Under,hardrock,-145,-3.98,0.5683,kalshi,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,24.5,Over,hardrock,105,-11.49,0.4317,kalshi,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,29.5,Over,kalshi,178,-1.92,0.3528,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,29.5,Under,kalshi,-194,-1.92,0.6472,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,29.5,Under,hardrock,-195,-2.09,0.6472,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,29.5,Over,hardrock,140,-15.33,0.3528,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,2.5,Under,draftkings,121,-1.43,0.446,kalshi,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,2.5,Under,bovada,120,-1.87,0.446,kalshi,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,2.5,Over,draftkings,-155,-8.86,0.554,kalshi,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,2.5,Over,bovada,-160,-9.98,0.554,kalshi,12,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Emeka Egbuka,2.5,Under,hardrock,200,-4.88,0.3171,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Emeka Egbuka,2.5,Over,hardrock,-300,-8.94,0.6829,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Emeka Egbuka,4.5,Over,kalshi,212,-1.98,0.3142,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Emeka Egbuka,4.5,Under,kalshi,-233,-1.98,0.6858,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Emeka Egbuka,4.5,Under,hardrock,-250,-3.98,0.6858,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Emeka Egbuka,4.5,Over,hardrock,170,-15.18,0.3142,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Jalen Coker,2.5,Under,hardrock,195,-9.51,0.3067,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Jalen Coker,4.5,Over,kalshi,212,-1.08,0.3171,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Jalen Coker,4.5,Under,kalshi,-223,-1.08,0.6829,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Jalen Coker,4.5,Under,hardrock,-240,-3.25,0.6829,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Jalen Coker,4.5,Over,hardrock,170,-14.4,0.3171,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Kenny Gainwell,2.5,Under,fanatics,-135,-2.03,0.5628,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Kenny Gainwell,2.5,Over,kalshi,122,-2.94,0.4372,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Kenny Gainwell,2.5,Under,kalshi,-138,-2.94,0.5628,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Kenny Gainwell,2.5,Under,hardrock,-140,-3.52,0.5628,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Kenny Gainwell,2.5,Over,hardrock,110,-8.19,0.4372,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Kenny Gainwell,2.5,Over,fanatics,100,-12.56,0.4372,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst III,1.5,Over,fanduel,-172,-4.53,0.6037,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst III,1.5,Under,hardrock,135,-6.87,0.3963,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst III,1.5,Over,hardrock,-185,-7.0,0.6037,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst III,1.5,Under,fanduel,128,-9.65,0.3963,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst III,2.5,Over,kalshi,170,-1.05,0.3665,kalshi,3,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst III,2.5,Under,kalshi,-178,-1.05,0.6335,kalshi,3,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst III,2.5,Over,fanatics,160,-4.72,0.3665,kalshi,3,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst III,2.5,Under,hardrock,-200,-4.97,0.6335,kalshi,3,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst III,2.5,Under,fanatics,-230,-9.1,0.6335,kalshi,3,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst III,2.5,Over,hardrock,145,-10.22,0.3665,kalshi,3,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tetairoa McMillan,3.5,Under,hardrock,175,-4.75,0.3464,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tetairoa McMillan,3.5,Over,hardrock,-250,-8.49,0.6536,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Bucky Irving,18.5,Under,underdog,100,-1.73,0.4913,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Bucky Irving,18.5,Over,underdog,-122,-7.44,0.5087,pinnacle,8,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Chuba Hubbard,16.5,Over,pinnacle,-107,-4.53,0.4935,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Chuba Hubbard,16.5,Under,pinnacle,-113,-4.53,0.5065,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Chuba Hubbard,16.5,Under,underdog,-114,-4.92,0.5065,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Chuba Hubbard,16.5,Over,underdog,-108,-4.95,0.4935,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Chuba Hubbard,16.5,Under,hardrock,-115,-5.31,0.5065,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Chuba Hubbard,16.5,Under,fanatics,-115,-5.31,0.5065,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Chuba Hubbard,16.5,Under,draftkings,-116,-5.69,0.5065,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Chuba Hubbard,16.5,Over,draftkings,-110,-5.79,0.4935,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Chuba Hubbard,16.5,Over,bovada,-110,-5.79,0.4935,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Chuba Hubbard,16.5,Under,bovada,-120,-7.14,0.5065,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Chuba Hubbard,16.5,Over,hardrock,-115,-7.74,0.4935,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Chuba Hubbard,16.5,Over,fanatics,-115,-7.74,0.4935,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_reception_yds,Bucky Irving,106.5,Under,draftkings,-115,-4.63,0.5101,bovada,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_reception_yds,Bucky Irving,106.5,Over,bovada,-110,-6.48,0.4899,bovada,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_reception_yds,Bucky Irving,106.5,Under,bovada,-120,-6.48,0.5101,bovada,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_reception_yds,Bucky Irving,106.5,Over,draftkings,-111,-6.88,0.4899,bovada,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_reception_yds,Kenneth Gainwell,43.5,Under,draftkings,-116,-5.01,0.5101,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_reception_yds,Kenneth Gainwell,43.5,Over,draftkings,-110,-6.48,0.4899,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_reception_yds,Kenneth Gainwell,43.5,Over,bovada,-110,-6.48,0.4899,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_reception_yds,Kenneth Gainwell,43.5,Under,bovada,-120,-6.48,0.5101,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Baker Mayfield,15.5,Under,fanatics,-110,-4.55,0.5,pinnacle,13,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Baker Mayfield,15.5,Over,fanatics,-120,-8.33,0.5,pinnacle,13,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Baker Mayfield,16.5,Over,hardrock,-105,-4.36,0.4899,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Baker Mayfield,16.5,Under,draftkings,-117,-5.39,0.5101,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Baker Mayfield,16.5,Over,draftkings,-108,-5.65,0.4899,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Baker Mayfield,16.5,Over,bovada,-110,-6.48,0.4899,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Baker Mayfield,16.5,Under,bovada,-120,-6.48,0.5101,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Baker Mayfield,16.5,Under,hardrock,-135,-11.2,0.5101,bovada,5,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Baker Mayfield,19.5,Under,hardrock,-175,-5.13,0.6037,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Bucky Irving,89.5,Over,hardrock,105,-12.8,0.4253,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,69.5,Over,hardrock,-105,-12.92,0.446,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,79.5,Over,kalshi,186,-0.94,0.3464,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,79.5,Under,kalshi,-194,-0.94,0.6536,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,79.5,Under,hardrock,-210,-3.51,0.6536,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,79.5,Over,hardrock,150,-13.41,0.3464,kalshi,4,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Kenneth Gainwell,22.5,Under,fanduel,-113,-0.09,0.53,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Kenneth Gainwell,22.5,Under,draftkings,-113,-0.09,0.53,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Kenneth Gainwell,22.5,Under,bovada,-115,-0.91,0.53,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Kenneth Gainwell,22.5,Over,pinnacle,103,-4.6,0.47,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Kenneth Gainwell,22.5,Under,pinnacle,-125,-4.6,0.53,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Kenneth Gainwell,22.5,Over,draftkings,-111,-10.66,0.47,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Kenneth Gainwell,22.5,Over,fanduel,-113,-11.41,0.47,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Kenneth Gainwell,22.5,Over,bovada,-115,-12.14,0.47,pinnacle,10,7.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_anytime_td,Emmett Johnson,,No,hardrock,-115,8.24,0.579,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_anytime_td,Emmett Johnson,,No,kalshi,-144,-1.9,0.579,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_anytime_td,Emmett Johnson,,Yes,kalshi,133,-1.9,0.421,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_anytime_td,Emmett Johnson,,Yes,hardrock,-115,-21.28,0.421,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Matthew Stafford,1.5,Over,fanduel,182,1.38,0.3595,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Matthew Stafford,1.5,Over,fanatics,175,-1.14,0.3595,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Matthew Stafford,1.5,Over,kalshi,170,-2.93,0.3595,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Matthew Stafford,1.5,Under,kalshi,-194,-2.93,0.6405,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Matthew Stafford,1.5,Over,hardrock,165,-4.73,0.3595,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Matthew Stafford,1.5,Under,draftkings,-207,-5.01,0.6405,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Matthew Stafford,1.5,Under,bovada,-210,-5.45,0.6405,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Matthew Stafford,1.5,Over,draftkings,161,-6.17,0.3595,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Matthew Stafford,1.5,Under,hardrock,-230,-8.1,0.6405,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Matthew Stafford,1.5,Over,bovada,155,-8.33,0.3595,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Matthew Stafford,1.5,Under,fanatics,-235,-8.69,0.6405,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Matthew Stafford,1.5,Under,fanduel,-250,-10.33,0.6405,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,199.5,Under,hardrock,105,0.46,0.49,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,199.5,Over,kalshi,-113,-3.88,0.51,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,199.5,Under,kalshi,-104,-3.88,0.49,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,199.5,Over,hardrock,-145,-13.84,0.51,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Patrick Mahomes,249.5,Under,hardrock,-120,0.6,0.5487,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Patrick Mahomes,249.5,Over,kalshi,113,-3.87,0.4513,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Patrick Mahomes,249.5,Under,kalshi,-133,-3.87,0.5487,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Patrick Mahomes,249.5,Over,hardrock,-115,-15.63,0.4513,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,18.5,Under,fanduel,-114,-4.24,0.5101,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,18.5,Under,hardrock,-115,-4.63,0.5101,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,18.5,Under,draftkings,-115,-4.63,0.5101,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,18.5,Over,draftkings,-109,-6.07,0.4899,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,18.5,Over,bovada,-110,-6.48,0.4899,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,18.5,Under,bovada,-120,-6.48,0.5101,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,18.5,Over,fanduel,-114,-8.04,0.4899,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,18.5,Over,hardrock,-115,-8.41,0.4899,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Travis Kelce,49.5,Under,hardrock,-115,0.55,0.5378,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Travis Kelce,49.5,Over,kalshi,108,-3.87,0.4622,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Travis Kelce,49.5,Under,kalshi,-127,-3.87,0.5378,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Travis Kelce,49.5,Over,hardrock,-120,-15.27,0.4622,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Travis Kelce,59.5,Under,hardrock,-180,0.18,0.644,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Travis Kelce,59.5,Over,kalshi,170,-3.88,0.356,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Travis Kelce,59.5,Under,kalshi,-203,-3.88,0.644,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Travis Kelce,59.5,Over,hardrock,130,-18.12,0.356,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,CJ Daniels,1.5,Over,fanduel,-102,5.08,0.5306,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,CJ Daniels,1.5,Over,hardrock,-110,1.3,0.5306,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,CJ Daniels,1.5,Over,fanatics,-115,-0.8,0.5306,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,CJ Daniels,1.5,Over,draftkings,-122,-3.45,0.5306,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,CJ Daniels,1.5,Over,bovada,-130,-6.12,0.5306,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,CJ Daniels,1.5,Under,bovada,100,-6.12,0.4694,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,CJ Daniels,1.5,Under,draftkings,-105,-8.36,0.4694,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,CJ Daniels,1.5,Under,fanatics,-115,-12.24,0.4694,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,CJ Daniels,1.5,Under,hardrock,-120,-13.95,0.4694,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,CJ Daniels,1.5,Under,fanduel,-130,-16.95,0.4694,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Josh Downs,3.5,Under,fanduel,-148,-2.22,0.5835,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Josh Downs,3.5,Under,fanatics,-150,-2.75,0.5835,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Josh Downs,3.5,Under,draftkings,-152,-3.26,0.5835,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Josh Downs,3.5,Under,hardrock,-155,-4.01,0.5835,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Josh Downs,3.5,Over,bovada,125,-6.29,0.4165,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Josh Downs,3.5,Under,bovada,-165,-6.29,0.5835,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Josh Downs,3.5,Over,hardrock,120,-8.37,0.4165,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Josh Downs,3.5,Over,draftkings,119,-8.79,0.4165,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Josh Downs,3.5,Over,fanduel,112,-11.7,0.4165,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Josh Downs,3.5,Over,fanatics,110,-12.53,0.4165,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Konata Mumpfield,4.5,Under,fanduel,-140,-3.43,0.5633,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Konata Mumpfield,4.5,Under,hardrock,-140,-3.43,0.5633,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Konata Mumpfield,4.5,Over,draftkings,118,-4.8,0.4367,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Konata Mumpfield,4.5,Under,draftkings,-150,-6.11,0.5633,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Konata Mumpfield,4.5,Over,bovada,115,-6.11,0.4367,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Konata Mumpfield,4.5,Under,bovada,-150,-6.11,0.5633,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Konata Mumpfield,4.5,Under,fanatics,-150,-6.11,0.5633,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Konata Mumpfield,4.5,Over,hardrock,110,-8.3,0.4367,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Konata Mumpfield,4.5,Over,fanatics,110,-8.3,0.4367,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Konata Mumpfield,4.5,Over,fanduel,106,-10.04,0.4367,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Kyren Williams,3.5,Over,fanatics,110,-1.43,0.4694,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Kyren Williams,3.5,Over,fanduel,106,-3.31,0.4694,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Kyren Williams,3.5,Over,hardrock,105,-3.78,0.4694,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Kyren Williams,3.5,Over,draftkings,105,-3.78,0.4694,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Kyren Williams,3.5,Over,bovada,100,-6.12,0.4694,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Kyren Williams,3.5,Under,bovada,-130,-6.12,0.5306,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Kyren Williams,3.5,Under,draftkings,-133,-7.04,0.5306,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Kyren Williams,3.5,Under,hardrock,-135,-7.63,0.5306,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Kyren Williams,3.5,Under,fanduel,-140,-9.04,0.5306,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Kyren Williams,3.5,Under,fanatics,-150,-11.56,0.5306,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Noah Gray,1.5,Over,hardrock,-145,-2.82,0.5752,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Noah Gray,1.5,Over,fanduel,-148,-3.62,0.5752,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Noah Gray,1.5,Over,fanatics,-150,-4.14,0.5752,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Noah Gray,1.5,Over,draftkings,-153,-4.89,0.5752,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Noah Gray,1.5,Over,bovada,-160,-6.54,0.5752,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Noah Gray,1.5,Under,bovada,120,-6.54,0.4248,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Noah Gray,1.5,Under,draftkings,119,-6.96,0.4248,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Noah Gray,1.5,Under,hardrock,115,-8.66,0.4248,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Noah Gray,1.5,Under,fanduel,112,-9.93,0.4248,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Noah Gray,1.5,Under,fanatics,110,-10.78,0.4248,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Rashee Rice,4.5,Under,fanduel,-148,-5.61,0.5633,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Rashee Rice,4.5,Under,draftkings,-148,-5.61,0.5633,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Rashee Rice,4.5,Over,draftkings,116,-5.68,0.4367,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Rashee Rice,4.5,Over,hardrock,115,-6.11,0.4367,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Rashee Rice,4.5,Under,hardrock,-150,-6.11,0.5633,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Rashee Rice,4.5,Over,bovada,115,-6.11,0.4367,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Rashee Rice,4.5,Under,bovada,-150,-6.11,0.5633,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Rashee Rice,4.5,Over,fanatics,115,-6.11,0.4367,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Rashee Rice,4.5,Under,fanatics,-155,-7.32,0.5633,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Rashee Rice,4.5,Over,fanduel,112,-7.42,0.4367,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Xavier Worthy,2.5,Under,fanduel,-154,-2.44,0.5915,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Xavier Worthy,2.5,Under,hardrock,-160,-3.88,0.5915,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Xavier Worthy,2.5,Under,fanatics,-165,-5.0,0.5915,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Xavier Worthy,2.5,Under,draftkings,-166,-5.21,0.5915,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Xavier Worthy,2.5,Over,draftkings,130,-6.05,0.4085,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Xavier Worthy,2.5,Over,bovada,130,-6.05,0.4085,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Xavier Worthy,2.5,Under,bovada,-170,-6.05,0.5915,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Xavier Worthy,2.5,Over,hardrock,120,-10.14,0.4085,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Xavier Worthy,2.5,Over,fanatics,120,-10.14,0.4085,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Xavier Worthy,2.5,Over,fanduel,116,-11.77,0.4085,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Matthew Stafford,0.5,Over,fanduel,136,3.06,0.4367,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Matthew Stafford,0.5,Over,hardrock,130,0.44,0.4367,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Matthew Stafford,0.5,Over,draftkings,119,-4.37,0.4367,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Matthew Stafford,0.5,Under,draftkings,-149,-5.86,0.5633,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Matthew Stafford,0.5,Over,bovada,115,-6.11,0.4367,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Matthew Stafford,0.5,Under,bovada,-150,-6.11,0.5633,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Matthew Stafford,0.5,Under,hardrock,-170,-10.53,0.5633,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Matthew Stafford,0.5,Under,fanduel,-178,-12.02,0.5633,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,9.5,Under,hardrock,-105,1.28,0.5188,kalshi,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,9.5,Under,underdog,-106,0.82,0.5188,kalshi,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,9.5,Over,kalshi,-104,-5.6,0.4812,kalshi,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,9.5,Under,kalshi,-122,-5.6,0.5188,kalshi,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,9.5,Over,underdog,-117,-10.74,0.4812,kalshi,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,9.5,Over,hardrock,-135,-16.23,0.4812,kalshi,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,10.5,Under,draftkings,-110,-4.55,0.5,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,10.5,Over,fanduel,-114,-6.14,0.5,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,10.5,Under,fanduel,-114,-6.14,0.5,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,10.5,Over,draftkings,-114,-6.14,0.5,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,10.5,Over,hardrock,-115,-6.52,0.5,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,10.5,Under,hardrock,-115,-6.52,0.5,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,10.5,Over,bovada,-115,-6.52,0.5,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,10.5,Under,bovada,-115,-6.52,0.5,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,10.5,Over,fanatics,-115,-6.52,0.5,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,10.5,Under,fanatics,-115,-6.52,0.5,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_anytime_td,Blake Corum,,No,kalshi,-104,-0.97,0.5049,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_anytime_td,Blake Corum,,Yes,kalshi,-100,-0.97,0.4951,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_anytime_td,Blake Corum,,Yes,hardrock,-110,-5.47,0.4951,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_anytime_td,Blake Corum,,No,hardrock,-125,-9.13,0.5049,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_anytime_td,Kyren Williams,,No,kalshi,-156,-0.93,0.6037,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_anytime_td,Kyren Williams,,Yes,kalshi,150,-0.93,0.3963,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_anytime_td,Kyren Williams,,No,hardrock,-175,-5.13,0.6037,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_anytime_td,Kyren Williams,,Yes,hardrock,125,-10.84,0.3963,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_attempts,Matthew Stafford,31.5,Over,underdog,-109,-4.13,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_attempts,Matthew Stafford,31.5,Over,draftkings,-112,-5.36,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_attempts,Matthew Stafford,31.5,Under,underdog,-113,-5.75,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_attempts,Matthew Stafford,31.5,Under,draftkings,-114,-6.14,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_attempts,Matthew Stafford,31.5,Over,bovada,-115,-6.52,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_attempts,Matthew Stafford,31.5,Under,bovada,-115,-6.52,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_attempts,Matthew Stafford,31.5,Over,fanatics,-115,-6.52,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_attempts,Matthew Stafford,31.5,Under,fanatics,-115,-6.52,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_attempts,Patrick Mahomes,33.5,Under,underdog,-118,-3.88,0.5203,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_attempts,Patrick Mahomes,33.5,Over,draftkings,-102,-5.0,0.4797,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_attempts,Patrick Mahomes,33.5,Over,underdog,-104,-5.91,0.4797,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_attempts,Patrick Mahomes,33.5,Over,bovada,-105,-6.35,0.4797,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_attempts,Patrick Mahomes,33.5,Under,bovada,-125,-6.35,0.5203,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_attempts,Patrick Mahomes,33.5,Over,fanatics,-105,-6.35,0.4797,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_attempts,Patrick Mahomes,33.5,Under,fanatics,-125,-6.35,0.5203,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_attempts,Patrick Mahomes,33.5,Under,draftkings,-126,-6.68,0.5203,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_completions,Matthew Stafford,20.5,Over,draftkings,-101,-4.54,0.4797,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_completions,Matthew Stafford,20.5,Under,fanatics,-120,-4.61,0.5203,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_completions,Matthew Stafford,20.5,Over,bovada,-105,-6.35,0.4797,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_completions,Matthew Stafford,20.5,Under,bovada,-125,-6.35,0.5203,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_completions,Matthew Stafford,20.5,Under,draftkings,-126,-6.68,0.5203,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_completions,Matthew Stafford,20.5,Over,fanatics,-110,-8.42,0.4797,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_completions,Patrick Mahomes,21.5,Under,fanatics,-110,-4.55,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_completions,Patrick Mahomes,21.5,Over,draftkings,-112,-5.36,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_completions,Patrick Mahomes,21.5,Under,draftkings,-114,-6.14,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_completions,Patrick Mahomes,21.5,Over,bovada,-115,-6.52,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_completions,Patrick Mahomes,21.5,Under,bovada,-115,-6.52,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_completions,Patrick Mahomes,21.5,Over,fanatics,-120,-8.33,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_interceptions,Matthew Stafford,0.5,Over,underdog,-108,-1.75,0.5101,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_interceptions,Matthew Stafford,0.5,Under,draftkings,-106,-4.8,0.4899,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_interceptions,Matthew Stafford,0.5,Over,draftkings,-120,-6.48,0.5101,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_interceptions,Matthew Stafford,0.5,Over,hardrock,-120,-6.48,0.5101,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_interceptions,Matthew Stafford,0.5,Under,hardrock,-110,-6.48,0.4899,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_interceptions,Matthew Stafford,0.5,Over,bovada,-120,-6.48,0.5101,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_interceptions,Matthew Stafford,0.5,Under,bovada,-110,-6.48,0.4899,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_interceptions,Matthew Stafford,0.5,Under,underdog,-114,-8.04,0.4899,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_interceptions,Patrick Mahomes,0.5,Under,draftkings,-140,-3.43,0.5633,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_interceptions,Patrick Mahomes,0.5,Under,hardrock,-140,-3.43,0.5633,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_interceptions,Patrick Mahomes,0.5,Over,bovada,115,-6.11,0.4367,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_interceptions,Patrick Mahomes,0.5,Under,bovada,-150,-6.11,0.5633,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_interceptions,Patrick Mahomes,0.5,Over,draftkings,110,-8.3,0.4367,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_interceptions,Patrick Mahomes,0.5,Over,hardrock,110,-8.3,0.4367,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_rush_yds,Patrick Mahomes,256.5,Under,underdog,-110,-4.55,0.5,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_rush_yds,Patrick Mahomes,256.5,Over,underdog,-112,-5.36,0.5,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_rush_yds,Patrick Mahomes,256.5,Under,draftkings,-112,-5.36,0.5,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_rush_yds,Patrick Mahomes,256.5,Over,draftkings,-114,-6.14,0.5,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_rush_yds,Patrick Mahomes,256.5,Over,bovada,-115,-6.52,0.5,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_rush_yds,Patrick Mahomes,256.5,Under,bovada,-115,-6.52,0.5,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Patrick Mahomes,1.5,Over,kalshi,104,-0.93,0.4856,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Patrick Mahomes,1.5,Under,kalshi,-108,-0.93,0.5144,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Patrick Mahomes,1.5,Over,fanduel,102,-1.91,0.4856,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Patrick Mahomes,1.5,Over,hardrock,100,-2.88,0.4856,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Patrick Mahomes,1.5,Over,draftkings,-103,-4.29,0.4856,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Patrick Mahomes,1.5,Over,bovada,-105,-5.19,0.4856,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Patrick Mahomes,1.5,Under,fanatics,-120,-5.7,0.5144,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Patrick Mahomes,1.5,Under,draftkings,-124,-7.08,0.5144,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Patrick Mahomes,1.5,Over,fanatics,-110,-7.29,0.4856,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Patrick Mahomes,1.5,Under,bovada,-125,-7.41,0.5144,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Patrick Mahomes,1.5,Under,hardrock,-130,-8.99,0.5144,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_tds,Patrick Mahomes,1.5,Under,fanduel,-136,-10.74,0.5144,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,174.5,Over,kalshi,-213,-2.02,0.6667,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,174.5,Under,kalshi,194,-2.02,0.3333,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,203.5,Under,hardrock,-105,-2.38,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,203.5,Over,draftkings,-112,-5.36,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,203.5,Under,draftkings,-112,-5.36,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,203.5,Over,bovada,-115,-6.52,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,203.5,Under,bovada,-115,-6.52,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,203.5,Over,hardrock,-130,-11.54,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,224.5,Over,kalshi,156,-3.0,0.3789,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,224.5,Under,kalshi,-178,-3.0,0.6211,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Patrick Mahomes,224.5,Over,kalshi,-170,-3.8,0.6057,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Patrick Mahomes,224.5,Under,kalshi,144,-3.8,0.3943,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Patrick Mahomes,241.5,Under,hardrock,100,0.0,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Patrick Mahomes,241.5,Under,draftkings,-111,-4.95,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Patrick Mahomes,241.5,Over,draftkings,-113,-5.75,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Patrick Mahomes,241.5,Over,bovada,-115,-6.52,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Patrick Mahomes,241.5,Under,bovada,-115,-6.52,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Patrick Mahomes,241.5,Over,hardrock,-135,-12.96,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Patrick Mahomes,274.5,Over,kalshi,194,-4.79,0.3239,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Patrick Mahomes,274.5,Under,kalshi,-245,-4.79,0.6761,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Blake Corum,9.5,Over,underdog,-104,-1.92,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Blake Corum,9.5,Over,hardrock,-105,-2.38,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Blake Corum,9.5,Over,draftkings,-113,-5.75,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Blake Corum,9.5,Under,draftkings,-115,-6.52,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Blake Corum,9.5,Over,bovada,-115,-6.52,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Blake Corum,9.5,Under,bovada,-115,-6.52,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Blake Corum,9.5,Under,underdog,-120,-8.33,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Blake Corum,9.5,Under,hardrock,-125,-10.0,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,CJ Daniels,11.5,Over,draftkings,-108,-5.65,0.4899,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,CJ Daniels,11.5,Under,draftkings,-120,-6.48,0.5101,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,CJ Daniels,11.5,Over,hardrock,-110,-6.48,0.4899,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,CJ Daniels,11.5,Under,hardrock,-120,-6.48,0.5101,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,CJ Daniels,11.5,Over,bovada,-110,-6.48,0.4899,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,CJ Daniels,11.5,Under,bovada,-120,-6.48,0.5101,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Josh Downs,17.5,Over,underdog,-105,-0.4,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Josh Downs,17.5,Over,hardrock,-115,-4.63,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Josh Downs,17.5,Over,draftkings,-117,-5.39,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Josh Downs,17.5,Over,bovada,-120,-6.48,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Josh Downs,17.5,Under,bovada,-110,-6.48,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Josh Downs,17.5,Under,draftkings,-111,-6.88,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Josh Downs,17.5,Under,hardrock,-115,-8.41,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Josh Downs,17.5,Under,underdog,-118,-9.5,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Konata Mumpfield,20.5,Under,underdog,-115,-4.63,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Konata Mumpfield,20.5,Over,underdog,-107,-5.23,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Konata Mumpfield,20.5,Under,draftkings,-118,-5.76,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Konata Mumpfield,20.5,Over,draftkings,-109,-6.07,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Konata Mumpfield,20.5,Over,hardrock,-110,-6.48,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Konata Mumpfield,20.5,Under,hardrock,-120,-6.48,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Konata Mumpfield,20.5,Over,bovada,-110,-6.48,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Konata Mumpfield,20.5,Under,bovada,-120,-6.48,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Kyren Williams,10.5,Over,draftkings,101,-5.65,0.4694,bovada,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Kyren Williams,10.5,Under,draftkings,-130,-6.12,0.5306,bovada,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Kyren Williams,10.5,Over,bovada,100,-6.12,0.4694,bovada,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Kyren Williams,10.5,Under,bovada,-130,-6.12,0.5306,bovada,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Noah Gray,10.5,Under,underdog,-113,-3.84,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Noah Gray,10.5,Over,draftkings,-108,-5.65,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Noah Gray,10.5,Over,underdog,-109,-6.07,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Noah Gray,10.5,Under,draftkings,-120,-6.48,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Noah Gray,10.5,Over,hardrock,-110,-6.48,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Noah Gray,10.5,Under,hardrock,-120,-6.48,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Noah Gray,10.5,Over,bovada,-110,-6.48,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Noah Gray,10.5,Under,bovada,-120,-6.48,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Rashee Rice,19.5,Over,underdog,-102,-2.98,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Rashee Rice,19.5,Under,hardrock,-115,-4.63,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Rashee Rice,19.5,Over,draftkings,-109,-6.07,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Rashee Rice,19.5,Under,draftkings,-119,-6.12,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Rashee Rice,19.5,Over,bovada,-110,-6.48,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Rashee Rice,19.5,Under,bovada,-120,-6.48,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Rashee Rice,19.5,Under,underdog,-121,-6.83,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Rashee Rice,19.5,Over,hardrock,-115,-8.41,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Travis Kelce,20.5,Under,underdog,-113,-3.84,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Travis Kelce,20.5,Under,hardrock,-115,-4.63,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Travis Kelce,20.5,Over,draftkings,-108,-5.65,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Travis Kelce,20.5,Over,underdog,-109,-6.07,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Travis Kelce,20.5,Under,draftkings,-120,-6.48,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Travis Kelce,20.5,Over,bovada,-110,-6.48,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Travis Kelce,20.5,Under,bovada,-120,-6.48,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Travis Kelce,20.5,Over,hardrock,-115,-8.41,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Xavier Worthy,12.5,Over,underdog,-115,-4.63,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Xavier Worthy,12.5,Under,underdog,-107,-5.23,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Xavier Worthy,12.5,Under,draftkings,-109,-6.07,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Xavier Worthy,12.5,Over,draftkings,-119,-6.12,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Xavier Worthy,12.5,Over,hardrock,-120,-6.48,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Xavier Worthy,12.5,Under,hardrock,-110,-6.48,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Xavier Worthy,12.5,Over,bovada,-120,-6.48,0.5101,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_longest,Xavier Worthy,12.5,Under,bovada,-110,-6.48,0.4899,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,9.5,Over,kalshi,-194,-3.85,0.6344,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,9.5,Under,kalshi,163,-3.85,0.3656,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,9.5,Over,hardrock,-210,-6.35,0.6344,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,9.5,Under,hardrock,150,-8.61,0.3656,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,14.5,Over,kalshi,-108,-2.82,0.5046,kalshi,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,14.5,Under,kalshi,-104,-2.82,0.4954,kalshi,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,14.5,Under,draftkings,-107,-4.16,0.4954,kalshi,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,14.5,Under,hardrock,-110,-5.42,0.4954,kalshi,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,14.5,Under,bovada,-110,-5.42,0.4954,kalshi,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,14.5,Over,draftkings,-117,-6.42,0.5046,kalshi,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,14.5,Over,bovada,-120,-7.49,0.5046,kalshi,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,14.5,Over,hardrock,-125,-9.18,0.5046,kalshi,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,19.5,Over,kalshi,138,-3.84,0.404,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,19.5,Under,kalshi,-163,-3.84,0.596,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,19.5,Under,hardrock,-180,-7.29,0.596,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,19.5,Over,hardrock,125,-9.09,0.404,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,24.5,Over,kalshi,203,-3.86,0.3173,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,24.5,Under,kalshi,-245,-3.86,0.6827,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,24.5,Under,hardrock,-275,-6.9,0.6827,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Blake Corum,24.5,Over,hardrock,185,-9.57,0.3173,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,9.5,Over,kalshi,-163,-3.84,0.596,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,9.5,Under,kalshi,138,-3.84,0.404,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,9.5,Under,hardrock,135,-5.05,0.404,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,9.5,Over,hardrock,-185,-8.19,0.596,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,14.5,Under,draftkings,-112,-3.47,0.51,kalshi,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,14.5,Over,kalshi,-104,-3.88,0.49,kalshi,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,14.5,Under,kalshi,-113,-3.88,0.51,kalshi,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,14.5,Under,fanduel,-114,-4.27,0.51,kalshi,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,14.5,Under,hardrock,-115,-4.66,0.51,kalshi,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,14.5,Under,bovada,-115,-4.66,0.51,kalshi,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,14.5,Over,draftkings,-112,-7.24,0.49,kalshi,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,14.5,Over,fanduel,-114,-8.01,0.49,kalshi,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,14.5,Over,hardrock,-115,-8.38,0.49,kalshi,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,14.5,Over,bovada,-115,-8.38,0.49,kalshi,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,19.5,Over,kalshi,150,-2.88,0.3885,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,19.5,Under,kalshi,-170,-2.88,0.6115,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,19.5,Under,hardrock,-175,-3.91,0.6115,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,19.5,Over,hardrock,125,-12.59,0.3885,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,24.5,Under,hardrock,-250,-4.01,0.6857,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,24.5,Over,kalshi,203,-4.75,0.3143,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,24.5,Under,kalshi,-257,-4.75,0.6857,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,CJ Daniels,24.5,Over,hardrock,175,-13.56,0.3143,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,19.5,Under,hardrock,210,-3.46,0.3114,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,19.5,Over,kalshi,-270,-5.64,0.6886,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,19.5,Under,kalshi,203,-5.64,0.3114,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,19.5,Over,hardrock,-325,-9.96,0.6886,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,24.5,Under,hardrock,155,-2.89,0.3808,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,24.5,Over,kalshi,-186,-4.79,0.6192,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,24.5,Under,kalshi,150,-4.79,0.3808,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,24.5,Over,hardrock,-220,-9.94,0.6192,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,29.5,Under,hardrock,115,-4.74,0.4431,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,29.5,Over,kalshi,-144,-5.63,0.5569,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,29.5,Under,kalshi,113,-5.63,0.4431,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,29.5,Over,hardrock,-160,-9.5,0.5569,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,35.5,Over,hardrock,-110,-4.55,0.5,bovada,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,35.5,Over,draftkings,-110,-4.55,0.5,bovada,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,35.5,Over,underdog,-112,-5.36,0.5,bovada,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,35.5,Under,underdog,-112,-5.36,0.5,bovada,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,35.5,Over,fanduel,-114,-6.14,0.5,bovada,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,35.5,Under,fanduel,-114,-6.14,0.5,bovada,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,35.5,Under,draftkings,-114,-6.14,0.5,bovada,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,35.5,Over,bovada,-115,-6.52,0.5,bovada,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,35.5,Under,bovada,-115,-6.52,0.5,bovada,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,35.5,Over,fanatics,-115,-6.52,0.5,bovada,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,35.5,Under,fanatics,-115,-6.52,0.5,bovada,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,35.5,Under,hardrock,-120,-8.33,0.5,bovada,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,39.5,Over,kalshi,133,-0.89,0.4253,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,39.5,Under,kalshi,-138,-0.89,0.5747,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,39.5,Under,hardrock,-150,-4.22,0.5747,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Josh Downs,39.5,Over,hardrock,110,-10.68,0.4253,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Konata Mumpfield,39.5,Over,kalshi,-178,-3.87,0.6155,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Konata Mumpfield,39.5,Under,kalshi,150,-3.87,0.3845,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Konata Mumpfield,39.5,Over,hardrock,-195,-6.89,0.6155,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Konata Mumpfield,39.5,Under,hardrock,135,-9.64,0.3845,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Konata Mumpfield,47.5,Over,draftkings,-111,-3.03,0.5101,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Konata Mumpfield,47.5,Under,hardrock,-105,-4.36,0.4899,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Konata Mumpfield,47.5,Over,bovada,-120,-6.48,0.5101,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Konata Mumpfield,47.5,Under,bovada,-110,-6.48,0.4899,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Konata Mumpfield,47.5,Under,draftkings,-113,-7.66,0.4899,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Konata Mumpfield,47.5,Over,hardrock,-130,-9.75,0.5101,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Konata Mumpfield,49.5,Under,hardrock,-115,-4.76,0.5094,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Konata Mumpfield,49.5,Over,kalshi,-108,-5.52,0.4906,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Konata Mumpfield,49.5,Under,kalshi,-117,-5.52,0.5094,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Konata Mumpfield,49.5,Over,hardrock,-115,-8.28,0.4906,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Konata Mumpfield,59.5,Under,hardrock,-185,-4.61,0.6192,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Konata Mumpfield,59.5,Over,kalshi,150,-4.79,0.3808,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Konata Mumpfield,59.5,Under,kalshi,-186,-4.79,0.6192,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Konata Mumpfield,59.5,Over,hardrock,130,-12.41,0.3808,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,14.5,Over,kalshi,-144,-1.9,0.579,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,14.5,Under,kalshi,133,-1.9,0.421,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,14.5,Over,hardrock,-160,-5.92,0.579,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,14.5,Under,hardrock,115,-9.48,0.421,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,19.5,Over,kalshi,108,-2.94,0.4666,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,19.5,Under,kalshi,-122,-2.94,0.5334,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,19.5,Under,hardrock,-130,-5.63,0.5334,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,19.5,Over,hardrock,-105,-8.9,0.4666,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,24.5,Over,kalshi,170,-2.03,0.3629,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,24.5,Under,kalshi,-186,-2.03,0.6371,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,24.5,Under,hardrock,-190,-2.75,0.6371,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Kyren Williams,24.5,Over,hardrock,135,-14.73,0.3629,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,9.5,Over,kalshi,-170,-3.8,0.6057,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,9.5,Under,kalshi,144,-3.8,0.3943,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,9.5,Over,hardrock,-180,-5.78,0.6057,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,9.5,Under,hardrock,130,-9.32,0.3943,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,14.5,Over,draftkings,-111,-0.28,0.5246,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,14.5,Over,underdog,-112,-0.7,0.5246,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,14.5,Over,kalshi,-113,-1.12,0.5246,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,14.5,Under,kalshi,108,-1.12,0.4754,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,14.5,Over,fanduel,-114,-1.52,0.5246,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,14.5,Over,hardrock,-115,-1.92,0.5246,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,14.5,Over,bovada,-115,-1.92,0.5246,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,14.5,Under,underdog,-112,-10.01,0.4754,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,14.5,Under,draftkings,-113,-10.39,0.4754,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,14.5,Under,fanduel,-114,-10.76,0.4754,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,14.5,Under,hardrock,-115,-11.12,0.4754,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,14.5,Under,bovada,-115,-11.12,0.4754,kalshi,9,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,19.5,Under,hardrock,-170,-1.99,0.6171,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,19.5,Over,kalshi,156,-1.99,0.3829,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,19.5,Under,kalshi,-170,-1.99,0.6171,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Noah Gray,19.5,Over,hardrock,125,-13.85,0.3829,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,39.5,Over,kalshi,-150,-3.9,0.5766,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,39.5,Under,kalshi,127,-3.9,0.4234,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,39.5,Over,hardrock,-165,-7.39,0.5766,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,39.5,Under,hardrock,115,-8.98,0.4234,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,45.5,Over,underdog,-108,-3.7,0.5,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,45.5,Under,draftkings,-111,-4.95,0.5,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,45.5,Over,draftkings,-113,-5.75,0.5,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,45.5,Under,underdog,-114,-6.14,0.5,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,45.5,Under,hardrock,-115,-6.52,0.5,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,45.5,Over,bovada,-115,-6.52,0.5,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,45.5,Under,bovada,-115,-6.52,0.5,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,45.5,Over,fanatics,-115,-6.52,0.5,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,45.5,Under,fanatics,-115,-6.52,0.5,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,45.5,Over,hardrock,-120,-8.33,0.5,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,49.5,Under,hardrock,-135,-3.01,0.5572,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,49.5,Over,kalshi,117,-3.91,0.4428,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,49.5,Under,kalshi,-138,-3.91,0.5572,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,49.5,Over,hardrock,100,-11.44,0.4428,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,59.5,Under,hardrock,-210,-2.01,0.6638,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,59.5,Over,kalshi,186,-3.85,0.3362,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,59.5,Under,kalshi,-223,-3.85,0.6638,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Rashee Rice,59.5,Over,hardrock,150,-15.95,0.3362,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Travis Kelce,39.5,Under,hardrock,140,-2.05,0.4081,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Travis Kelce,39.5,Over,kalshi,-156,-2.87,0.5919,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Travis Kelce,39.5,Under,kalshi,138,-2.87,0.4081,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Travis Kelce,39.5,Over,hardrock,-195,-10.46,0.5919,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Travis Kelce,46.5,Under,hardrock,100,0.0,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Travis Kelce,46.5,Over,draftkings,-111,-4.95,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Travis Kelce,46.5,Under,draftkings,-113,-5.75,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Travis Kelce,46.5,Over,bovada,-115,-6.52,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Travis Kelce,46.5,Under,bovada,-115,-6.52,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Travis Kelce,46.5,Over,hardrock,-140,-14.29,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,9.5,Over,kalshi,-156,-3.71,0.5868,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,9.5,Under,kalshi,133,-3.71,0.4132,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,9.5,Under,hardrock,130,-4.95,0.4132,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,9.5,Over,hardrock,-180,-8.73,0.5868,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,14.5,Under,draftkings,-113,-3.98,0.5094,kalshi,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,14.5,Under,fanduel,-114,-4.37,0.5094,kalshi,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,14.5,Under,hardrock,-115,-4.76,0.5094,kalshi,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,14.5,Over,kalshi,-108,-5.52,0.4906,kalshi,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,14.5,Under,kalshi,-117,-5.52,0.5094,kalshi,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,14.5,Over,draftkings,-111,-6.75,0.4906,kalshi,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,14.5,Over,fanduel,-114,-7.91,0.4906,kalshi,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,14.5,Over,hardrock,-115,-8.28,0.4906,kalshi,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,19.5,Under,hardrock,-170,-2.96,0.611,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,19.5,Over,kalshi,138,-7.41,0.389,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,19.5,Under,kalshi,-194,-7.41,0.611,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,19.5,Over,hardrock,120,-14.41,0.389,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,24.5,Under,hardrock,-230,-2.05,0.6827,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,24.5,Over,kalshi,203,-3.86,0.3173,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,24.5,Under,kalshi,-245,-3.86,0.6827,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Tutu Atwell,24.5,Over,hardrock,165,-15.92,0.3173,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,14.5,Over,hardrock,-175,-3.28,0.6155,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,14.5,Over,kalshi,-178,-3.87,0.6155,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,14.5,Under,kalshi,150,-3.87,0.3845,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,14.5,Under,hardrock,125,-13.49,0.3845,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,19.5,Over,kalshi,-108,-1.89,0.5094,kalshi,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,19.5,Under,kalshi,-100,-1.89,0.4906,kalshi,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,19.5,Over,fanduel,-114,-4.37,0.5094,kalshi,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,19.5,Over,hardrock,-120,-6.6,0.5094,kalshi,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,19.5,Under,fanduel,-114,-7.91,0.4906,kalshi,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,19.5,Under,hardrock,-115,-8.29,0.4906,kalshi,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,21.5,Over,hardrock,-105,-2.38,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,21.5,Over,underdog,-112,-5.36,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,21.5,Under,underdog,-112,-5.36,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,21.5,Over,draftkings,-112,-5.36,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,21.5,Under,draftkings,-112,-5.36,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,21.5,Over,bovada,-115,-6.52,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,21.5,Under,bovada,-115,-6.52,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,21.5,Under,hardrock,-130,-11.54,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,24.5,Over,kalshi,133,-1.9,0.421,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,24.5,Under,kalshi,-144,-1.9,0.579,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,24.5,Under,hardrock,-155,-4.75,0.579,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,24.5,Over,hardrock,110,-11.58,0.421,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,29.5,Over,kalshi,186,-0.94,0.3464,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,29.5,Under,kalshi,-194,-0.94,0.6536,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,29.5,Under,hardrock,-210,-3.51,0.6536,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_reception_yds,Xavier Worthy,29.5,Over,hardrock,145,-15.14,0.3464,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Blake Corum,2.5,Over,hardrock,125,-4.41,0.4248,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Blake Corum,2.5,Over,draftkings,124,-4.84,0.4248,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Blake Corum,2.5,Under,draftkings,-158,-6.08,0.5752,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Blake Corum,2.5,Over,fanduel,120,-6.54,0.4248,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Blake Corum,2.5,Under,fanduel,-160,-6.54,0.5752,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Blake Corum,2.5,Over,bovada,120,-6.54,0.4248,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Blake Corum,2.5,Under,bovada,-160,-6.54,0.5752,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Blake Corum,2.5,Over,fanatics,120,-6.54,0.4248,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Blake Corum,2.5,Under,hardrock,-165,-7.63,0.5752,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Blake Corum,2.5,Under,fanatics,-165,-7.63,0.5752,bovada,8,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Travis Kelce,4.5,Under,draftkings,-134,-3.23,0.5541,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Travis Kelce,4.5,Over,fanduel,116,-3.69,0.4459,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Travis Kelce,4.5,Over,hardrock,115,-4.14,0.4459,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Travis Kelce,4.5,Under,fanatics,-140,-5.0,0.5541,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Travis Kelce,4.5,Over,bovada,110,-6.37,0.4459,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Travis Kelce,4.5,Under,bovada,-145,-6.37,0.5541,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Travis Kelce,4.5,Under,hardrock,-150,-7.64,0.5541,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Travis Kelce,4.5,Under,fanduel,-154,-8.6,0.5541,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Travis Kelce,4.5,Over,draftkings,105,-8.6,0.4459,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_receptions,Travis Kelce,4.5,Over,fanatics,105,-8.6,0.4459,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Blake Corum,16.5,Over,underdog,-110,-2.61,0.5101,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Blake Corum,16.5,Under,fanatics,-105,-4.36,0.4899,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Blake Corum,16.5,Over,hardrock,-115,-4.63,0.5101,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Blake Corum,16.5,Over,draftkings,-117,-5.39,0.5101,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Blake Corum,16.5,Under,draftkings,-109,-6.07,0.4899,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Blake Corum,16.5,Over,bovada,-120,-6.48,0.5101,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Blake Corum,16.5,Under,bovada,-110,-6.48,0.4899,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Blake Corum,16.5,Under,underdog,-112,-7.27,0.4899,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Blake Corum,16.5,Over,fanatics,-125,-8.18,0.5101,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Blake Corum,16.5,Under,hardrock,-115,-8.41,0.4899,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Kyren Williams,10.5,Over,underdog,-117,-3.5,0.5203,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Kyren Williams,10.5,Over,hardrock,-120,-4.61,0.5203,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Kyren Williams,10.5,Over,draftkings,-122,-5.32,0.5203,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Kyren Williams,10.5,Under,draftkings,-104,-5.91,0.4797,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Kyren Williams,10.5,Over,bovada,-125,-6.35,0.5203,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Kyren Williams,10.5,Under,bovada,-105,-6.35,0.4797,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Kyren Williams,10.5,Over,fanatics,-125,-6.35,0.5203,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Kyren Williams,10.5,Under,fanatics,-105,-6.35,0.4797,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Kyren Williams,10.5,Under,underdog,-106,-6.78,0.4797,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_attempts,Kyren Williams,10.5,Under,hardrock,-110,-8.42,0.4797,bovada,7,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_reception_yds,Blake Corum,93.5,Over,underdog,-112,-5.36,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_reception_yds,Blake Corum,93.5,Under,underdog,-112,-5.36,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_reception_yds,Blake Corum,93.5,Under,draftkings,-112,-5.36,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_reception_yds,Blake Corum,93.5,Over,draftkings,-114,-6.14,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_reception_yds,Blake Corum,93.5,Over,hardrock,-115,-6.52,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_reception_yds,Blake Corum,93.5,Under,hardrock,-115,-6.52,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_reception_yds,Blake Corum,93.5,Over,bovada,-115,-6.52,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_reception_yds,Blake Corum,93.5,Under,bovada,-115,-6.52,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_reception_yds,Kyren Williams,63.5,Over,draftkings,-115,-4.63,0.5101,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_reception_yds,Kyren Williams,63.5,Over,bovada,-120,-6.48,0.5101,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_reception_yds,Kyren Williams,63.5,Under,bovada,-110,-6.48,0.4899,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_reception_yds,Kyren Williams,63.5,Under,draftkings,-111,-6.88,0.4899,bovada,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,59.5,Over,kalshi,-194,-1.92,0.6472,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,59.5,Under,kalshi,178,-1.92,0.3528,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,59.5,Over,hardrock,-220,-5.86,0.6472,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,59.5,Under,hardrock,155,-10.03,0.3528,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,69.5,Over,kalshi,-122,-2.94,0.5334,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,69.5,Under,kalshi,108,-2.94,0.4666,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,69.5,Under,hardrock,100,-6.68,0.4666,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,69.5,Over,hardrock,-140,-8.56,0.5334,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,74.5,Over,draftkings,-110,-4.55,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,74.5,Under,draftkings,-114,-6.14,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,74.5,Over,hardrock,-115,-6.52,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,74.5,Over,bovada,-115,-6.52,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,74.5,Under,bovada,-115,-6.52,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,74.5,Under,hardrock,-125,-10.0,0.5,bovada,5,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,79.5,Over,kalshi,127,-2.98,0.4274,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,79.5,Under,kalshi,-144,-2.98,0.5726,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,79.5,Under,hardrock,-150,-4.57,0.5726,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,79.5,Over,hardrock,110,-10.24,0.4274,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,89.5,Over,kalshi,186,-2.93,0.3394,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Blake Corum,89.5,Under,kalshi,-213,-2.93,0.6606,kalshi,3,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,29.5,Over,hardrock,-250,-5.77,0.6731,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,29.5,Over,kalshi,-257,-6.5,0.6731,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,29.5,Under,kalshi,186,-6.5,0.3269,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,29.5,Under,hardrock,175,-10.1,0.3269,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,39.5,Over,kalshi,-104,-1.92,0.5,kalshi,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,39.5,Under,kalshi,-104,-1.92,0.5,kalshi,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,39.5,Under,hardrock,-110,-4.55,0.5,kalshi,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,39.5,Over,fanduel,-114,-6.14,0.5,kalshi,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,39.5,Under,fanduel,-114,-6.14,0.5,kalshi,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,39.5,Over,hardrock,-125,-10.0,0.5,kalshi,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,41.5,Over,hardrock,-110,-4.55,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,41.5,Over,underdog,-112,-5.36,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,41.5,Under,underdog,-112,-5.36,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,41.5,Over,draftkings,-112,-5.36,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,41.5,Under,draftkings,-112,-5.36,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,41.5,Over,bovada,-115,-6.52,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,41.5,Under,bovada,-115,-6.52,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,41.5,Under,hardrock,-125,-10.0,0.5,bovada,6,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,49.5,Over,kalshi,170,-2.93,0.3595,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,49.5,Under,kalshi,-194,-2.93,0.6405,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,49.5,Under,hardrock,-200,-3.93,0.6405,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Kyren Williams,49.5,Over,hardrock,145,-11.92,0.3595,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,14.5,Under,hardrock,-195,-1.98,0.6479,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,14.5,Over,kalshi,163,-7.4,0.3521,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,14.5,Under,kalshi,-233,-7.4,0.6479,kalshi,4,79.6
+2026-11-30T17:37:11Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_rush_yds,Patrick Mahomes,14.5,Over,hardrock,140,-15.5,0.3521,kalshi,4,79.6

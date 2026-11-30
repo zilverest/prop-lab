@@ -24625,3 +24625,96 @@ ts,sport,event_id,commence_time,hours_to_kick,market,player,side,team,open_point
 2026-11-30T15:57:15Z,football_nfl,53187,2026-12-01T01:15:00Z,9.3,player_pass_attempts,Baker Mayfield,Over,,28.5,28.5,6,3,shortening,0.0223,0.0,6.7
 2026-11-30T15:57:15Z,football_nfl,53187,2026-12-01T01:15:00Z,9.3,player_reception_yds,Darren Waller,20+ Receiving Yards,,,,8,3,shortening,0.0218,,6.5
 2026-11-30T15:57:15Z,football_nfl,53187,2026-12-01T01:15:00Z,9.3,player_pass_tds,Baker Mayfield,Under,,2.5,2.5,5,3,shortening,0.0208,0.0,6.3
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Emeka Egbuka,Over,,38.5,40.5,18,15,point_up,0.0,2.2,100.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Emeka Egbuka,Under,,38.5,40.5,18,15,point_up,0.0,2.2,100.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Cade Otton,Over,,28.5,25.5,8,7,point_down,0.0,-2.14,100.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Cade Otton,Under,,28.5,25.5,8,7,point_down,0.0,-2.14,100.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Darren Waller,Over,,25.5,27.5,6,5,point_up,0.0,2.6,100.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Darren Waller,Under,,25.5,27.5,6,5,point_up,0.0,2.6,100.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_yds,Bryce Young,Over,,228.5,231.5,7,6,point_up,0.0,2.5,100.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_yds,Bryce Young,Under,,228.5,231.5,7,6,point_up,0.0,2.5,100.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_yds,Baker Mayfield,Over,,201.5,204.5,7,7,point_up,0.0,4.29,100.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_yds,Baker Mayfield,Under,,201.5,204.5,7,7,point_up,0.0,4.29,100.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Chris Godwin,Over,,22.5,24.5,8,8,point_up,0.0,2.0,100.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Chris Godwin,Under,,22.5,24.5,8,8,point_up,0.0,2.0,100.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Ted Hurst,Over,,29.5,26.5,4,3,point_down,0.0,-3.0,100.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Ted Hurst,Under,,29.5,26.5,4,3,point_down,0.0,-3.0,100.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Tetairoa McMillan,Over,,56.5,55.5,9,8,point_down,0.0,-1.0,100.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Tetairoa McMillan,Under,,56.5,55.5,9,8,point_down,0.0,-1.0,100.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Tez Johnson,Over,,11.5,10.5,9,9,point_down,0.0,-1.33,100.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Tez Johnson,Under,,11.5,10.5,9,9,point_down,0.0,-1.33,100.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Kenneth Gainwell,Over,,14.5,16.5,4,3,point_up,0.0,2.0,90.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Kenneth Gainwell,Under,,14.5,16.5,4,3,point_up,0.0,2.0,90.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Mitchell Evans,Over,,10.5,9.5,10,6,point_down,0.0,-1.0,90.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Mitchell Evans,Under,,10.5,9.5,10,6,point_down,0.0,-1.0,90.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_completions,Bryce Young,Over,,20.5,21.5,5,4,point_up,0.0,1.0,60.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_completions,Bryce Young,Under,,20.5,21.5,5,4,point_up,0.0,1.0,60.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Bucky Irving,Over,,16.5,17.5,7,4,point_up,0.0,1.0,60.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Bucky Irving,Under,,16.5,17.5,7,4,point_up,0.0,1.0,60.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Tommy Tremble,Over,,19.5,20.5,8,4,point_up,0.0,1.0,60.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Tommy Tremble,Under,,19.5,20.5,8,4,point_up,0.0,1.0,60.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Ted Hurst,Over,,2.5,1.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Ted Hurst,Under,,2.5,1.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Tez Johnson,Over,,1.5,0.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Tez Johnson,Under,,1.5,0.5,4,4,point_down,0.0,-1.0,60.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_tds,Bryce Young,Over,,1.5,1.5,28,14,lengthening,-0.0345,0.0,48.2
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_tds,Baker Mayfield,Over,,1.5,1.5,28,14,lengthening,-0.0328,0.0,45.9
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Tez Johnson,Over,,1.5,1.5,20,13,lengthening,-0.0352,0.0,45.7
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_attempts,Baker Mayfield,Over,,28.5,29.5,5,3,point_up,0.0,1.0,45.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_attempts,Baker Mayfield,Under,,28.5,29.5,5,3,point_up,0.0,1.0,45.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Jalen Coker,Over,,43.5,42.5,4,3,point_down,0.0,-1.0,45.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Jalen Coker,Under,,43.5,42.5,4,3,point_down,0.0,-1.0,45.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_tds,Bryce Young,Under,,1.5,1.5,28,13,shortening,0.0314,0.0,40.9
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Chris Godwin,Under,,2.5,2.5,18,9,lengthening,-0.0388,0.0,35.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_tds,Baker Mayfield,Under,,1.5,1.5,28,10,shortening,0.0342,0.0,34.2
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Tez Johnson,Under,,1.5,1.5,19,10,shortening,0.0303,0.0,30.3
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,John Metchie III,Over,,1.5,1.5,23,9,lengthening,-0.0316,0.0,28.5
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Chris Godwin,Over,,2.5,2.5,19,7,shortening,0.0402,0.0,28.2
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,John Metchie III,Under,,1.5,1.5,22,8,shortening,0.034,0.0,27.2
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Tez Johnson,2+ Receptions,,,,9,7,lengthening,-0.0308,,21.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Emeka Egbuka,Under,,3.5,3.5,27,7,lengthening,-0.0275,0.0,19.3
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Ted Hurst,Over,,2.5,2.5,10,7,lengthening,-0.0251,0.0,17.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Emeka Egbuka,30+ Receiving Yards,,,,9,5,shortening,0.0342,,17.1
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Emeka Egbuka,Over,,3.5,3.5,28,6,shortening,0.0279,0.0,16.7
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_tds,Baker Mayfield,2+ Passing Touchdowns,,,,8,4,lengthening,-0.0412,,16.5
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Bucky Irving,Over,,2.5,2.5,24,6,lengthening,-0.0254,0.0,15.3
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Tez Johnson,Over,,9.5,9.5,6,3,lengthening,-0.0464,0.0,13.9
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Tez Johnson,Over,,14.5,14.5,7,5,lengthening,-0.0274,0.0,13.7
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,John Metchie III,Over,,0.5,0.5,4,3,lengthening,-0.0442,0.0,13.3
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Ted Hurst,Under,,2.5,2.5,9,6,shortening,0.0217,0.0,13.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_completions,Bryce Young,Over,,20.5,20.5,18,5,lengthening,-0.0252,0.0,12.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Bucky Irving,Under,,2.5,2.5,23,4,shortening,0.0309,0.0,12.4
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Tez Johnson,10+ Receiving Yards,,,,7,3,lengthening,-0.041,,12.3
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Tez Johnson,1+ Receptions,,,,5,3,lengthening,-0.0406,,12.2
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Tez Johnson,20+ Receiving Yards,,,,8,3,lengthening,-0.04,,12.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Mitchell Evans,Under,,1.5,1.5,24,4,lengthening,-0.0298,0.0,11.9
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Emeka Egbuka,40+ Receiving Yards,,,,11,4,shortening,0.0296,,11.8
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_completions,Bryce Young,Under,,20.5,20.5,17,5,shortening,0.0235,0.0,11.8
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_tds,Baker Mayfield,3+ Passing Touchdowns,,,,11,4,lengthening,-0.0293,,11.7
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Emeka Egbuka,20+ Receiving Yards,,,,8,3,shortening,0.0391,,11.7
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Chris Godwin,4+ Receptions,,,,9,3,shortening,0.0358,,10.7
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Tez Johnson,Under,,9.5,9.5,5,4,shortening,0.0261,0.0,10.4
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Mitchell Evans,Over,,0.5,0.5,4,3,lengthening,-0.0336,0.0,10.1
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_tds,Bryce Young,2+ Passing Touchdowns,,,,8,4,lengthening,-0.0241,,9.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Tez Johnson,Under,,11.5,11.5,12,4,shortening,0.0236,0.0,9.4
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Tetairoa McMillan,Over,,3.5,3.5,6,4,lengthening,-0.0235,0.0,9.4
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Chuba Hubbard,Under,,5.5,5.5,4,3,lengthening,-0.0311,0.0,9.3
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Mitchell Evans,Over,,1.5,1.5,25,3,shortening,0.0306,0.0,9.2
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Tez Johnson,Under,,24.5,24.5,5,3,shortening,0.03,0.0,9.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Emeka Egbuka,4+ Receptions,,,,9,3,shortening,0.0298,,8.9
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Jalen Coker,Over,,1.5,1.5,5,3,lengthening,-0.029,0.0,8.7
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Emeka Egbuka,5+ Receptions,,,,10,3,shortening,0.0287,,8.6
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Tez Johnson,Over,,11.5,11.5,12,3,lengthening,-0.0279,0.0,8.4
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Ted Hurst,2+ Receptions,,,,7,3,lengthening,-0.0278,,8.4
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Emeka Egbuka,6+ Receptions,,,,11,3,shortening,0.0265,,8.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_tds,Baker Mayfield,1+ Passing Touchdowns,,,,11,3,lengthening,-0.0264,,7.9
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Emeka Egbuka,60+ Receiving Yards,,,,10,3,shortening,0.0261,,7.8
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Tommy Tremble,Under,,4.5,4.5,5,3,lengthening,-0.0246,0.0,7.4
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Chuba Hubbard,Over,,2.5,2.5,26,3,lengthening,-0.0241,0.0,7.2
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Tommy Tremble,Over,,2.5,2.5,28,3,lengthening,-0.0238,0.0,7.1
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Tez Johnson,Over,,15.5,15.5,5,3,lengthening,-0.0232,0.0,7.0
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_receptions,Kenneth Gainwell,Under,,2.5,2.5,17,3,lengthening,-0.0231,0.0,6.9
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_yds,Baker Mayfield,Over,,174.5,174.5,5,3,lengthening,-0.0226,0.0,6.8
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,John Metchie III,Under,,7.5,7.5,17,3,lengthening,-0.0224,0.0,6.7
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_pass_completions,Bryce Young,22+ Passing Completions,,,,4,3,lengthening,-0.0222,,6.7
+2026-11-30T17:37:11Z,football_nfl,53187,2026-12-01T01:15:00Z,7.63,player_reception_yds,Chuba Hubbard,Over,,19.5,19.5,9,3,lengthening,-0.0213,0.0,6.4
