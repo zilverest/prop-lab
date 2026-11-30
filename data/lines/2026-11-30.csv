@@ -533,3 +533,207 @@ ts,sport,event_id,commence_time,home,away,market,player,point,side,book,price,ev
 2026-11-30T04:24:28Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,79.5,Under,kalshi,-194,-0.94,0.6536,kalshi,4,20.8
 2026-11-30T04:24:28Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,79.5,Under,hardrock,-210,-3.51,0.6536,kalshi,4,20.8
 2026-11-30T04:24:28Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,79.5,Over,hardrock,150,-13.41,0.3464,kalshi,4,20.8
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Bucky Irving,0.5,Over,pinnacle,-133,-5.33,0.5404,pinnacle,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Bucky Irving,0.5,Under,pinnacle,106,-5.33,0.4596,pinnacle,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Bucky Irving,0.5,Under,underdog,-104,-9.85,0.4596,pinnacle,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Chuba Hubbard,0.5,Under,underdog,-112,-1.58,0.5199,pinnacle,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Chuba Hubbard,0.5,Over,pinnacle,-103,-5.39,0.4801,pinnacle,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Chuba Hubbard,0.5,Under,pinnacle,-122,-5.39,0.5199,pinnacle,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Chuba Hubbard,0.5,Over,underdog,-110,-8.35,0.4801,pinnacle,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_attempts,Baker Mayfield,29.5,Under,fanatics,-120,-4.85,0.519,pinnacle,9,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_attempts,Baker Mayfield,29.5,Over,fanatics,-110,-8.18,0.481,pinnacle,9,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_completions,Bryce Young,20.5,Under,draftkings,101,0.08,0.4979,pinnacle,9,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_completions,Bryce Young,20.5,Under,fanatics,100,-0.42,0.4979,pinnacle,9,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_completions,Bryce Young,20.5,Over,draftkings,-128,-10.56,0.5021,pinnacle,9,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_completions,Bryce Young,20.5,Over,fanatics,-135,-12.6,0.5021,pinnacle,9,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Baker Mayfield,0.5,Under,fanatics,-125,-7.27,0.5152,pinnacle,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Baker Mayfield,0.5,Over,fanatics,-115,-9.36,0.4848,pinnacle,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Bryce Young,0.5,Under,draftkings,-107,-0.75,0.513,pinnacle,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Bryce Young,0.5,Under,underdog,-109,-1.63,0.513,pinnacle,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Bryce Young,0.5,Under,bovada,-110,-2.06,0.513,pinnacle,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Bryce Young,0.5,Under,hardrock,-115,-4.09,0.513,pinnacle,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Bryce Young,0.5,Over,pinnacle,-104,-4.47,0.487,pinnacle,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Bryce Young,0.5,Under,pinnacle,-116,-4.47,0.513,pinnacle,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Bryce Young,0.5,Over,fanatics,-105,-4.92,0.487,pinnacle,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Bryce Young,0.5,Over,underdog,-113,-8.2,0.487,pinnacle,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Bryce Young,0.5,Over,hardrock,-115,-8.95,0.487,pinnacle,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Bryce Young,0.5,Under,fanatics,-135,-10.7,0.513,pinnacle,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Bryce Young,0.5,Over,draftkings,-120,-10.72,0.487,pinnacle,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_interceptions,Bryce Young,0.5,Over,bovada,-120,-10.72,0.487,pinnacle,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_tds,Baker Mayfield,1.5,Under,fanduel,-130,-3.07,0.5479,pinnacle,13,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_tds,Baker Mayfield,1.5,Under,fanatics,-130,-3.07,0.5479,pinnacle,13,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_tds,Baker Mayfield,1.5,Over,fanduel,100,-9.58,0.4521,pinnacle,13,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_tds,Baker Mayfield,1.5,Over,fanatics,100,-9.58,0.4521,pinnacle,13,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_tds,Bryce Young,1.5,Over,fanduel,114,-1.22,0.4616,pinnacle,12,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_tds,Bryce Young,1.5,Over,draftkings,108,-3.99,0.4616,pinnacle,12,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_tds,Bryce Young,1.5,Under,fanatics,-130,-4.74,0.5384,pinnacle,12,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_tds,Bryce Young,1.5,Under,draftkings,-137,-6.86,0.5384,pinnacle,12,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_tds,Bryce Young,1.5,Over,fanatics,100,-7.68,0.4616,pinnacle,12,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_tds,Bryce Young,1.5,Under,fanduel,-148,-9.78,0.5384,pinnacle,12,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,204.5,Over,draftkings,-111,-4.95,0.5,bovada,6,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,204.5,Under,draftkings,-113,-5.75,0.5,bovada,6,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,204.5,Over,hardrock,-115,-6.52,0.5,bovada,6,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,204.5,Over,bovada,-115,-6.52,0.5,bovada,6,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,204.5,Under,bovada,-115,-6.52,0.5,bovada,6,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,204.5,Under,hardrock,-120,-8.33,0.5,bovada,6,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,John Metchie III,10.5,Under,fanatics,-155,-6.0,0.5714,pinnacle,5,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,John Metchie III,10.5,Over,fanatics,115,-7.84,0.4286,pinnacle,5,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Mitchell Evans,10.5,Over,draftkings,-107,-3.27,0.5,pinnacle,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Mitchell Evans,10.5,Under,draftkings,-117,-7.26,0.5,pinnacle,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,55.5,Over,fanatics,-105,1.1,0.5178,pinnacle,7,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,55.5,Over,fanduel,-113,-2.39,0.5178,pinnacle,7,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,55.5,Over,hardrock,-120,-5.06,0.5178,pinnacle,7,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,55.5,Over,bovada,-120,-5.06,0.5178,pinnacle,7,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,55.5,Over,pinnacle,-121,-5.42,0.5178,pinnacle,7,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,55.5,Under,pinnacle,-104,-5.42,0.4822,pinnacle,7,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,55.5,Under,bovada,-110,-7.95,0.4822,pinnacle,7,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,55.5,Under,fanduel,-113,-9.11,0.4822,pinnacle,7,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,55.5,Under,hardrock,-115,-9.86,0.4822,pinnacle,7,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,55.5,Under,fanatics,-125,-13.21,0.4822,pinnacle,7,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,22.5,Under,draftkings,-116,-5.01,0.5101,bovada,5,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,22.5,Over,draftkings,-108,-5.65,0.4899,bovada,5,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,22.5,Over,hardrock,-110,-6.48,0.4899,bovada,5,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,22.5,Over,bovada,-110,-6.48,0.4899,bovada,5,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,22.5,Under,bovada,-120,-6.48,0.5101,bovada,5,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tommy Tremble,22.5,Under,hardrock,-125,-8.18,0.5101,bovada,5,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,3.5,Over,fanatics,145,-5.42,0.386,pinnacle,7,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,3.5,Under,fanatics,-205,-8.66,0.614,pinnacle,7,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Emeka Egbuka,3.5,Over,fanatics,100,-0.84,0.4958,pinnacle,14,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Emeka Egbuka,3.5,Under,fanatics,-135,-12.23,0.5042,pinnacle,14,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Jalen Coker,3.5,Under,kalshi,-104,-3.58,0.4916,pinnacle,14,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Jalen Coker,3.5,Under,fanatics,-105,-4.03,0.4916,pinnacle,14,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Jalen Coker,3.5,Over,fanatics,-125,-8.48,0.5084,pinnacle,14,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,John Metchie III,1.5,Over,fanatics,140,-3.34,0.4028,pinnacle,12,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,John Metchie III,1.5,Under,fanatics,-195,-9.65,0.5972,pinnacle,12,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Kenneth Gainwell,2.5,Over,fanduel,110,-3.91,0.4576,pinnacle,9,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Kenneth Gainwell,2.5,Under,draftkings,-132,-4.67,0.5424,pinnacle,9,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Kenneth Gainwell,2.5,Over,pinnacle,107,-5.28,0.4576,pinnacle,9,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Kenneth Gainwell,2.5,Under,pinnacle,-134,-5.28,0.5424,pinnacle,9,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Kenneth Gainwell,2.5,Under,bovada,-135,-5.58,0.5424,pinnacle,9,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Kenneth Gainwell,2.5,Over,bovada,105,-6.2,0.4576,pinnacle,9,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Kenneth Gainwell,2.5,Over,draftkings,104,-6.65,0.4576,pinnacle,9,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Kenneth Gainwell,2.5,Under,fanduel,-146,-8.61,0.5424,pinnacle,9,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Mitchell Evans,1.5,Under,draftkings,-159,-0.07,0.6135,pinnacle,12,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Mitchell Evans,1.5,Under,fanatics,-180,-4.57,0.6135,pinnacle,12,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Mitchell Evans,1.5,Over,fanatics,130,-11.11,0.3865,pinnacle,12,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Mitchell Evans,1.5,Over,draftkings,125,-13.04,0.3865,pinnacle,12,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tetairoa McMillan,4.5,Under,draftkings,-103,-4.79,0.4831,pinnacle,14,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tetairoa McMillan,4.5,Over,fanatics,-120,-5.24,0.5169,pinnacle,14,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tetairoa McMillan,4.5,Over,draftkings,-124,-6.63,0.5169,pinnacle,14,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tetairoa McMillan,4.5,Under,fanatics,-110,-7.77,0.4831,pinnacle,14,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tez Johnson,1.5,Under,fanatics,-205,-6.64,0.6275,pinnacle,12,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tez Johnson,1.5,Over,fanatics,145,-8.74,0.3725,pinnacle,12,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tommy Tremble,2.5,Over,kalshi,133,0.69,0.4322,pinnacle,13,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tommy Tremble,2.5,Under,kalshi,-138,-2.07,0.5678,pinnacle,13,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tommy Tremble,2.5,Under,fanatics,-150,-5.36,0.5678,pinnacle,13,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Tommy Tremble,2.5,Over,fanatics,110,-9.25,0.4322,pinnacle,13,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Baker Mayfield,3.5,Over,fanatics,115,-3.21,0.4502,pinnacle,7,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_attempts,Baker Mayfield,3.5,Under,fanatics,-155,-9.55,0.5498,pinnacle,7,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Bucky Irving,81.5,Over,draftkings,-114,-5.35,0.5042,pinnacle,7,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Bucky Irving,81.5,Under,draftkings,-110,-5.35,0.4958,pinnacle,7,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Bucky Irving,99.5,Over,kalshi,203,-1.04,0.3266,kalshi,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Bucky Irving,99.5,Under,kalshi,-213,-1.04,0.6734,kalshi,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Bucky Irving,,No,hardrock,105,-6.5,0.4561,kalshi,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Bucky Irving,,Yes,hardrock,-140,-6.76,0.5439,kalshi,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Chuba Hubbard,,Yes,hardrock,-105,-7.18,0.4754,kalshi,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Chuba Hubbard,,No,hardrock,-130,-7.19,0.5246,kalshi,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Emeka Egbuka,,No,hardrock,-250,-7.14,0.6633,kalshi,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_anytime_td,Emeka Egbuka,,Yes,hardrock,170,-9.08,0.3367,kalshi,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,174.5,Over,kalshi,-213,-2.02,0.6667,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,174.5,Under,kalshi,194,-2.02,0.3333,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,174.5,Under,bovada,185,-5.02,0.3333,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,174.5,Over,bovada,-250,-6.66,0.6667,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,199.5,Over,kalshi,-108,-0.93,0.5144,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,199.5,Under,kalshi,104,-0.93,0.4856,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,199.5,Under,hardrock,-105,-5.19,0.4856,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,199.5,Over,hardrock,-130,-8.99,0.5144,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,224.5,Over,kalshi,170,-1.05,0.3665,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,224.5,Under,kalshi,-178,-1.05,0.6335,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,224.5,Under,bovada,-185,-2.4,0.6335,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Baker Mayfield,224.5,Over,bovada,140,-12.05,0.3665,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Bryce Young,224.5,Over,kalshi,-127,-1.99,0.5483,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Bryce Young,224.5,Under,kalshi,117,-1.99,0.4517,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Bryce Young,224.5,Under,hardrock,110,-5.15,0.4517,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Bryce Young,224.5,Over,hardrock,-150,-8.61,0.5483,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Bryce Young,235.5,Under,hardrock,-115,-6.52,0.5,pinnacle,7,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Bryce Young,235.5,Over,fanatics,-115,-6.52,0.5,pinnacle,7,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Bryce Young,235.5,Under,fanatics,-115,-6.52,0.5,pinnacle,7,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Bryce Young,249.5,Over,kalshi,138,-1.02,0.4159,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Bryce Young,249.5,Under,kalshi,-144,-1.02,0.5841,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Bryce Young,249.5,Under,hardrock,-165,-6.19,0.5841,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_pass_yds,Bryce Young,249.5,Over,hardrock,120,-8.51,0.4159,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Mitchell Evans,8.5,Under,draftkings,-115,-4.63,0.5101,bovada,6,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Mitchell Evans,8.5,Over,draftkings,-113,-7.66,0.4899,bovada,6,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tetairoa McMillan,20.5,Under,draftkings,-110,-4.55,0.5,bovada,6,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tetairoa McMillan,20.5,Under,hardrock,-110,-4.55,0.5,bovada,6,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tetairoa McMillan,20.5,Over,draftkings,-117,-7.26,0.5,bovada,6,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_longest,Tetairoa McMillan,20.5,Over,hardrock,-120,-8.33,0.5,bovada,6,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,14.5,Over,kalshi,-127,-1.99,0.5483,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,14.5,Under,kalshi,117,-1.99,0.4517,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,14.5,Over,hardrock,-140,-6.0,0.5483,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Bucky Irving,14.5,Under,hardrock,105,-7.41,0.4517,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Cade Otton,25.5,Over,fanatics,-110,-4.55,0.5,bovada,8,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Cade Otton,25.5,Under,fanatics,-120,-8.33,0.5,bovada,8,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Mitchell Evans,9.5,Over,kalshi,-104,-0.97,0.5049,kalshi,5,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Mitchell Evans,9.5,Under,kalshi,-100,-0.97,0.4951,kalshi,5,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Mitchell Evans,9.5,Under,hardrock,-110,-5.47,0.4951,kalshi,5,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Mitchell Evans,9.5,Under,bovada,-110,-5.47,0.4951,kalshi,5,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Mitchell Evans,9.5,Over,bovada,-120,-7.44,0.5049,kalshi,5,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Mitchell Evans,9.5,Over,hardrock,-125,-9.13,0.5049,kalshi,5,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,39.5,Over,kalshi,-223,-1.08,0.6829,kalshi,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,39.5,Under,kalshi,212,-1.08,0.3171,kalshi,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,50.5,Over,bovada,-150,-6.11,0.5633,bovada,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,50.5,Under,bovada,115,-6.11,0.4367,bovada,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,50.5,Over,hardrock,-155,-7.32,0.5633,bovada,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,50.5,Under,hardrock,110,-8.3,0.4367,bovada,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,54.5,Over,kalshi,-104,-0.97,0.5049,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,54.5,Under,kalshi,-100,-0.97,0.4951,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,54.5,Under,hardrock,-110,-5.47,0.4951,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,54.5,Over,hardrock,-125,-9.13,0.5049,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,56.5,Under,draftkings,-110,-4.55,0.5,bovada,8,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,56.5,Over,draftkings,-114,-6.14,0.5,bovada,8,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_reception_yds,Tetairoa McMillan,56.5,Under,hardrock,-115,-6.52,0.5,bovada,8,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,2.5,Over,kalshi,-133,-1.12,0.5644,kalshi,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,2.5,Under,kalshi,127,-1.12,0.4356,kalshi,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,2.5,Under,draftkings,123,-2.86,0.4356,kalshi,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,2.5,Under,hardrock,120,-4.17,0.4356,kalshi,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,2.5,Under,bovada,120,-4.17,0.4356,kalshi,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,2.5,Over,draftkings,-157,-7.61,0.5644,kalshi,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,2.5,Over,hardrock,-160,-8.28,0.5644,kalshi,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Bucky Irving,2.5,Over,bovada,-160,-8.28,0.5644,kalshi,10,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Cade Otton,3.5,Over,kalshi,194,-1.0,0.3367,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Cade Otton,3.5,Under,kalshi,-203,-1.0,0.6633,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Cade Otton,3.5,Under,hardrock,-230,-4.84,0.6633,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Cade Otton,3.5,Over,hardrock,165,-10.77,0.3367,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Chuba Hubbard,3.5,Under,fanatics,-230,-5.72,0.6571,kalshi,5,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Chuba Hubbard,3.5,Over,fanatics,160,-10.84,0.3429,kalshi,5,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst III,1.5,Over,kalshi,-156,-0.93,0.6037,kalshi,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst III,1.5,Under,kalshi,150,-0.93,0.3963,kalshi,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst III,1.5,Under,fanduel,148,-1.72,0.3963,kalshi,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst III,1.5,Under,hardrock,140,-4.89,0.3963,kalshi,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst III,1.5,Over,hardrock,-190,-7.85,0.6037,kalshi,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_receptions,Ted Hurst III,1.5,Over,fanduel,-200,-9.44,0.6037,kalshi,3,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_reception_yds,Bucky Irving,104.5,Over,draftkings,-112,-5.36,0.5,bovada,6,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_reception_yds,Bucky Irving,104.5,Under,draftkings,-114,-6.14,0.5,bovada,6,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_reception_yds,Kenneth Gainwell,42.5,Under,draftkings,-110,-4.55,0.5,bovada,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_reception_yds,Kenneth Gainwell,42.5,Over,draftkings,-116,-6.9,0.5,bovada,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,59.5,Over,kalshi,-138,-2.0,0.5683,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,59.5,Under,kalshi,127,-2.0,0.4317,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,59.5,Under,hardrock,120,-5.02,0.4317,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,59.5,Over,hardrock,-170,-9.75,0.5683,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,79.5,Over,kalshi,178,-1.92,0.3528,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,79.5,Under,kalshi,-194,-1.92,0.6472,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,79.5,Under,hardrock,-210,-4.46,0.6472,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,53187,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,player_rush_yds,Chuba Hubbard,79.5,Over,hardrock,150,-11.8,0.3528,kalshi,4,20.4
+2026-11-30T04:49:10Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,199.5,Under,hardrock,105,-4.28,0.4669,kalshi,4,92.4
+2026-11-30T04:49:10Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,199.5,Over,kalshi,-133,-6.61,0.5331,kalshi,4,92.4
+2026-11-30T04:49:10Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,199.5,Under,kalshi,-100,-6.61,0.4669,kalshi,4,92.4
+2026-11-30T04:49:10Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,199.5,Over,hardrock,-150,-11.16,0.5331,kalshi,4,92.4
+2026-11-30T04:49:10Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,224.5,Under,hardrock,-175,-5.12,0.6038,kalshi,3,92.4
+2026-11-30T04:49:10Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,224.5,Over,kalshi,138,-5.7,0.3962,kalshi,3,92.4
+2026-11-30T04:49:10Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,224.5,Under,kalshi,-178,-5.7,0.6038,kalshi,3,92.4
+2026-11-30T04:49:10Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Matthew Stafford,224.5,Over,hardrock,125,-10.85,0.3962,kalshi,3,92.4
+2026-11-30T04:49:10Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Patrick Mahomes,249.5,Under,hardrock,-120,-4.26,0.5222,kalshi,3,92.4
+2026-11-30T04:49:10Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Patrick Mahomes,249.5,Over,kalshi,-113,-9.94,0.4778,kalshi,3,92.4
+2026-11-30T04:49:10Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Patrick Mahomes,249.5,Under,kalshi,-138,-9.94,0.5222,kalshi,3,92.4
+2026-11-30T04:49:10Z,football_nfl,893830,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,player_pass_yds,Patrick Mahomes,249.5,Over,hardrock,-115,-10.67,0.4778,kalshi,3,92.4
