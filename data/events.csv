@@ -162,3 +162,15 @@ event_id,sport,home,away,commence_time,first_seen
 819029,football_nfl,Cleveland Browns,Las Vegas Raiders,2026-11-30T01:20:00Z,2026-11-24T03:32:55Z
 53187,football_nfl,Tampa Bay Buccaneers,Carolina Panthers,2026-12-01T01:15:00Z,2026-11-25T01:42:20Z
 893830,football_nfl,Los Angeles Rams,Kansas City Chiefs,2026-12-04T01:15:00Z,2026-11-28T14:39:55Z
+53188,football_nfl,Chicago Bears,Jacksonville Jaguars,2026-12-06T18:00:00Z,2026-12-01T08:00:36Z
+53189,football_nfl,New Orleans Saints,Green Bay Packers,2026-12-06T18:00:00Z,2026-12-01T08:00:36Z
+896693,football_nfl,New York Giants,San Francisco 49ers,2026-12-06T18:00:00Z,2026-12-01T08:00:36Z
+909651,football_nfl,Atlanta Falcons,Detroit Lions,2026-12-06T18:00:00Z,2026-12-01T08:00:36Z
+909741,football_nfl,Tampa Bay Buccaneers,Los Angeles Chargers,2026-12-06T18:00:00Z,2026-12-01T08:00:36Z
+909858,football_nfl,Cleveland Browns,Cincinnati Bengals,2026-12-06T18:00:00Z,2026-12-01T08:00:36Z
+909765,football_nfl,Tennessee Titans,Washington Commanders,2026-12-06T18:00:00Z,2026-12-01T08:00:36Z
+53190,football_nfl,Arizona Cardinals,Philadelphia Eagles,2026-12-06T21:05:00Z,2026-12-01T08:00:36Z
+896687,football_nfl,Denver Broncos,Miami Dolphins,2026-12-06T21:05:00Z,2026-12-01T08:00:36Z
+896674,football_nfl,Minnesota Vikings,Carolina Panthers,2026-12-06T21:25:00Z,2026-12-01T08:00:36Z
+896697,football_nfl,New England Patriots,Buffalo Bills,2026-12-06T21:25:00Z,2026-12-01T08:00:36Z
+909613,football_nfl,Pittsburgh Steelers,Houston Texans,2026-12-07T01:20:00Z,2026-12-01T08:00:36Z
