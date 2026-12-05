@@ -13653,8 +13653,8 @@
   "fanduel|909858|909858/player_receptions/Dylan Sampson/3.5/Over|909858/player_rush_yds/Chase Brown/29.5/Under": "2026-12-04T09:23:15Z"
  },
  "sgp_roster_cache": {
-  "downloaded_at": "2026-12-04T20:01:53Z",
-  "rows": 3413,
+  "downloaded_at": "2026-12-05T22:47:14Z",
+  "rows": 3418,
   "season": 2026,
   "source": "https://github.com/nflverse/nflverse-data/releases/download/weekly_rosters/roster_weekly_2026.csv"
  },
