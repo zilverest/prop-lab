@@ -673,3 +673,4 @@ ts,phase,status,events,rows,api_calls,api_remaining,note
 2026-12-04T20:02:19Z,research,ok,0,0,5,4687,legacy_auto=True; sgp_obs=0
 2026-12-05T04:57:41Z,capture,ok,14,7126,54,4946,hours_before=144; shadow=22; e1=24
 2026-12-05T04:57:52Z,research,ok,0,0,3,4897,legacy_auto=True; sgp_obs=0
+2026-12-05T14:51:31Z,capture,ok,14,6430,75,4711,hours_before=144; shadow=22; e1=23
