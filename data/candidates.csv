@@ -9467,3 +9467,7 @@ ts,sport,event_id,commence_time,home,away,market,player,point,side,book,price,ev
 2026-12-06T17:21:53Z,football_nfl,909613,2026-12-07T01:20:00Z,Pittsburgh Steelers,Houston Texans,player_pass_tds,C.J. Stroud,1.5,Under,kalshi,-203,3.28,0.6919,pinnacle,13,8.0,False,ev +3.3 fair 0.692 pinnacle 13b
 2026-12-06T17:21:53Z,football_nfl,909613,2026-12-07T01:20:00Z,Pittsburgh Steelers,Houston Texans,player_receptions,David Montgomery,1.5,Over,kalshi,-104,3.37,0.527,pinnacle,15,8.0,False,ev +3.4 fair 0.527 pinnacle 15b
 2026-12-06T17:21:53Z,football_nfl,909613,2026-12-07T01:20:00Z,Pittsburgh Steelers,Houston Texans,player_rush_yds,Rico Dowdle,39.5,Over,kalshi,113,3.06,0.4838,pinnacle,8,8.0,False,ev +3.1 fair 0.484 pinnacle 8b
+2026-12-06T23:32:05Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Dak Prescott,1.5,Under,kalshi,-104,4.4,0.5323,pinnacle,13,25.7,False,ev +4.4 fair 0.532 pinnacle 13b
+2026-12-06T23:32:05Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Sam Darnold,2.5,Over,kalshi,186,5.29,0.3682,pinnacle,11,25.7,False,ev +5.3 fair 0.368 pinnacle 11b
+2026-12-06T23:32:05Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,AJ Barner,24.5,Under,kalshi,117,7.13,0.4937,pinnacle,7,25.7,False,ev +7.1 fair 0.494 pinnacle 7b
+2026-12-06T23:32:05Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,59.5,Under,bovada,245,4.74,0.3036,kalshi,4,25.7,False,ev +4.7 fair 0.304 kalshi 4b
