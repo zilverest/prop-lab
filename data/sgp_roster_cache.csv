@@ -1085,7 +1085,7 @@ season,week,team,position,full_name,football_name,status
 2026,8,KC,DB,Kader Kohou,Kader,DEV
 2026,13,BUF,DB,Kader Kohou,Kader,DEV
 2026,11,DET,DL,Ben Stille,Ben,CUT
-2026,13,GB,LB,Arron Mosby,Arron,DEV
+2026,13,GB,LB,Arron Mosby,Arron,CUT
 2026,13,CHI,WR,Kaden Davis,Kaden,DEV
 2026,1,DAL,OL,Sebastian Gutierrez,Sebastian,CUT
 2026,13,PIT,WR,Brandon Johnson,Brandon,DEV
@@ -3073,7 +3073,7 @@ season,week,team,position,full_name,football_name,status
 2026,12,IND,DL,Mitchell Melton,Mitchell,DEV
 2026,12,IND,OL,Nolan Rucci,Nolan,DEV
 2026,1,IND,WR,Raylen Sharpe,Raylen,CUT
-2026,13,NYG,OL,Geno VanDeMark,Geno,DEV
+2026,13,NYG,OL,Geno VanDeMark,Geno,CUT
 2026,12,IND,LB,West Weeks,West,ACT
 2026,1,NYJ,TE,Chase Curtis,Chase,CUT
 2026,1,NYJ,OL,Xavier Hill,Xavier,CUT

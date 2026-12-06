@@ -1106,3 +1106,5 @@ ts,snapshot_ts,board_date,week_key,event_id,commence_time,home,away,hours_to_kic
 2026-12-06T17:24:47Z,2026-12-06T17:21:53Z,2026-12-06,2026-11-30,896674,2026-12-06T21:25:00Z,Minnesota Vikings,Carolina Panthers,4.0,fresh,778,3,0,3,12152,0,18,28,,fresh
 2026-12-06T17:24:47Z,2026-12-06T17:21:53Z,2026-12-06,2026-11-30,896697,2026-12-06T21:25:00Z,New England Patriots,Buffalo Bills,4.0,fresh,768,4,0,6,11068,0,20,44,,fresh
 2026-12-06T17:24:47Z,2026-12-06T17:21:53Z,2026-12-06,2026-11-30,909613,2026-12-07T01:20:00Z,Pittsburgh Steelers,Houston Texans,7.92,fresh,802,3,0,3,10522,0,30,34,,fresh
+2026-12-06T23:32:47Z,2026-12-06T23:32:05Z,2026-12-06,2026-11-30,909613,2026-12-07T01:20:00Z,Pittsburgh Steelers,Houston Texans,1.79,refreshed,812,0,0,0,10192,0,30,34,,fresh
+2026-12-06T23:32:47Z,2026-12-06T23:32:05Z,2026-12-06,2026-11-30,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,25.7,refreshed,698,4,1,5,10146,0,30,36,,fresh
