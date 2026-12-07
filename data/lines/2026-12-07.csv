@@ -840,3 +840,1054 @@ ts,sport,event_id,commence_time,home,away,market,player,point,side,book,price,ev
 2026-12-07T08:45:00Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,89.5,Under,kalshi,-163,-1.03,0.6134,kalshi,4,16.5
 2026-12-07T08:45:00Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,89.5,Under,hardrock,-175,-3.61,0.6134,kalshi,4,16.5
 2026-12-07T08:45:00Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,89.5,Over,hardrock,125,-13.01,0.3866,kalshi,4,16.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,CeeDee Lamb,0.5,Over,pinnacle,109,-4.53,0.4568,pinnacle,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,CeeDee Lamb,0.5,Under,pinnacle,-132,-4.53,0.5432,pinnacle,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,George Pickens,0.5,Over,pinnacle,176,-4.48,0.3461,pinnacle,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,George Pickens,0.5,Under,pinnacle,-217,-4.48,0.6539,pinnacle,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,Jaxon Smith-Njigba,0.5,Over,pinnacle,-181,-4.67,0.614,pinnacle,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,Jaxon Smith-Njigba,0.5,Under,pinnacle,147,-4.67,0.386,pinnacle,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_field_goals_made,Jason Myers,1.5,Under,fanatics,150,1.1,0.4044,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_field_goals_made,Jason Myers,1.5,Over,hardrock,-165,-4.34,0.5956,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_field_goals_made,Jason Myers,1.5,Over,pinnacle,-166,-4.56,0.5956,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_field_goals_made,Jason Myers,1.5,Under,pinnacle,136,-4.56,0.4044,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_field_goals_made,Jason Myers,1.5,Over,draftkings,-170,-5.41,0.5956,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_field_goals_made,Jason Myers,1.5,Under,draftkings,133,-5.77,0.4044,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_field_goals_made,Jason Myers,1.5,Under,hardrock,125,-9.01,0.4044,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_field_goals_made,Jason Myers,1.5,Over,fanatics,-200,-10.66,0.5956,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_attempts,Dak Prescott,36.5,Under,draftkings,-102,-0.98,0.5,pinnacle,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_attempts,Dak Prescott,36.5,Under,bovada,-105,-2.38,0.5,pinnacle,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_attempts,Dak Prescott,36.5,Under,fanatics,-105,-2.38,0.5,pinnacle,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_attempts,Dak Prescott,36.5,Over,pinnacle,-110,-4.55,0.5,pinnacle,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_attempts,Dak Prescott,36.5,Under,pinnacle,-110,-4.55,0.5,pinnacle,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_attempts,Dak Prescott,36.5,Over,draftkings,-125,-10.0,0.5,pinnacle,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_attempts,Dak Prescott,36.5,Over,bovada,-125,-10.0,0.5,pinnacle,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_attempts,Dak Prescott,36.5,Over,fanatics,-125,-10.0,0.5,pinnacle,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_completions,Dak Prescott,23.5,Over,pinnacle,103,-4.6,0.47,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_completions,Dak Prescott,23.5,Under,pinnacle,-125,-4.6,0.53,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_completions,Dak Prescott,23.5,Over,draftkings,102,-5.07,0.47,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_completions,Dak Prescott,23.5,Over,bovada,100,-6.01,0.47,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_completions,Dak Prescott,23.5,Over,fanatics,100,-6.01,0.47,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_completions,Dak Prescott,23.5,Under,draftkings,-130,-6.23,0.53,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_completions,Dak Prescott,23.5,Under,bovada,-130,-6.23,0.53,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_completions,Dak Prescott,23.5,Under,fanatics,-135,-7.74,0.53,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_completions,Sam Darnold,20.5,Under,draftkings,-110,-3.72,0.5043,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_completions,Sam Darnold,20.5,Under,bovada,-110,-3.72,0.5043,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_completions,Sam Darnold,20.5,Under,fanatics,-110,-3.72,0.5043,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_completions,Sam Darnold,20.5,Over,pinnacle,-108,-4.54,0.4957,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_completions,Sam Darnold,20.5,Under,pinnacle,-112,-4.54,0.5043,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_completions,Sam Darnold,20.5,Over,draftkings,-116,-7.7,0.4957,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_completions,Sam Darnold,20.5,Over,bovada,-120,-9.13,0.4957,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_completions,Sam Darnold,20.5,Over,fanatics,-120,-9.13,0.4957,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Sam Darnold,0.5,Over,underdog,-121,-4.54,0.5227,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Sam Darnold,0.5,Over,pinnacle,-121,-4.54,0.5227,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Sam Darnold,0.5,Under,pinnacle,-100,-4.54,0.4773,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Sam Darnold,0.5,Over,draftkings,-123,-5.24,0.5227,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Sam Darnold,0.5,Over,hardrock,-125,-5.92,0.5227,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Sam Darnold,0.5,Over,bovada,-125,-5.92,0.5227,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Sam Darnold,0.5,Over,fanatics,-125,-5.92,0.5227,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Sam Darnold,0.5,Under,draftkings,-103,-5.93,0.4773,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Sam Darnold,0.5,Under,underdog,-103,-5.93,0.4773,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Sam Darnold,0.5,Under,hardrock,-105,-6.81,0.4773,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Sam Darnold,0.5,Under,bovada,-105,-6.81,0.4773,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Sam Darnold,0.5,Under,fanatics,-105,-6.81,0.4773,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Dak Prescott,1.5,Under,kalshi,-104,4.38,0.5321,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Dak Prescott,1.5,Under,fanatics,-110,1.59,0.5321,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Dak Prescott,1.5,Under,fanduel,-115,-0.51,0.5321,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Dak Prescott,1.5,Under,hardrock,-115,-0.51,0.5321,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Dak Prescott,1.5,Under,draftkings,-119,-2.07,0.5321,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Dak Prescott,1.5,Under,bovada,-120,-2.44,0.5321,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Dak Prescott,1.5,Under,underdog,-120,-2.44,0.5321,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Dak Prescott,1.5,Over,pinnacle,104,-4.55,0.4679,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Dak Prescott,1.5,Under,pinnacle,-126,-4.55,0.5321,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Dak Prescott,1.5,Over,kalshi,-100,-6.43,0.4679,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Dak Prescott,1.5,Over,underdog,-104,-8.23,0.4679,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Dak Prescott,1.5,Over,draftkings,-107,-9.49,0.4679,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Dak Prescott,1.5,Over,bovada,-110,-10.68,0.4679,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Dak Prescott,1.5,Over,fanduel,-114,-12.17,0.4679,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Dak Prescott,1.5,Over,hardrock,-115,-12.53,0.4679,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Dak Prescott,1.5,Over,fanatics,-120,-14.22,0.4679,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Sam Darnold,2.5,Over,kalshi,186,5.34,0.3683,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Sam Darnold,2.5,Over,hardrock,160,-4.24,0.3683,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Sam Darnold,2.5,Over,fanatics,160,-4.24,0.3683,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Sam Darnold,2.5,Under,kalshi,-194,-4.27,0.6317,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Sam Darnold,2.5,Over,pinnacle,159,-4.6,0.3683,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Sam Darnold,2.5,Under,pinnacle,-196,-4.6,0.6317,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Sam Darnold,2.5,Under,fanatics,-215,-7.45,0.6317,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Sam Darnold,2.5,Under,hardrock,-225,-8.76,0.6317,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,CeeDee Lamb,25.5,Over,draftkings,-108,-5.65,0.4899,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,CeeDee Lamb,25.5,Under,draftkings,-120,-6.48,0.5101,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,CeeDee Lamb,25.5,Over,hardrock,-110,-6.48,0.4899,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,CeeDee Lamb,25.5,Under,hardrock,-120,-6.48,0.5101,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,George Pickens,23.5,Over,underdog,-105,-4.36,0.4899,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,George Pickens,23.5,Under,hardrock,-115,-4.63,0.5101,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,George Pickens,23.5,Over,draftkings,-107,-5.23,0.4899,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,George Pickens,23.5,Under,underdog,-118,-5.76,0.5101,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,George Pickens,23.5,Over,bovada,-110,-6.48,0.4899,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,George Pickens,23.5,Under,bovada,-120,-6.48,0.5101,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,George Pickens,23.5,Under,draftkings,-121,-6.83,0.5101,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,George Pickens,23.5,Over,hardrock,-115,-8.41,0.4899,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Javonte Williams,8.5,Over,underdog,-113,-1.92,0.5203,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Javonte Williams,8.5,Over,draftkings,-124,-6.01,0.5203,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Javonte Williams,8.5,Under,draftkings,-105,-6.35,0.4797,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Javonte Williams,8.5,Over,bovada,-125,-6.35,0.5203,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Javonte Williams,8.5,Under,bovada,-105,-6.35,0.4797,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Javonte Williams,8.5,Under,underdog,-109,-8.02,0.4797,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Jaxon Smith-Njigba,32.5,Over,underdog,-115,-4.63,0.5101,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Jaxon Smith-Njigba,32.5,Under,underdog,-107,-5.23,0.4899,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Jaxon Smith-Njigba,32.5,Over,hardrock,-120,-6.48,0.5101,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Jaxon Smith-Njigba,32.5,Under,hardrock,-110,-6.48,0.4899,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,AJ Barner,19.5,Over,hardrock,-175,-0.44,0.6335,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,AJ Barner,19.5,Under,hardrock,125,-17.55,0.3665,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,AJ Barner,24.5,Under,kalshi,108,2.65,0.4935,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,AJ Barner,24.5,Over,underdog,-112,-4.13,0.5065,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,AJ Barner,24.5,Over,fanduel,-113,-4.53,0.5065,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,AJ Barner,24.5,Over,pinnacle,-113,-4.53,0.5065,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,AJ Barner,24.5,Under,pinnacle,-107,-4.53,0.4935,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,AJ Barner,24.5,Over,kalshi,-113,-4.53,0.5065,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,AJ Barner,24.5,Over,hardrock,-115,-5.31,0.5065,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,AJ Barner,24.5,Over,bovada,-115,-5.31,0.5065,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,AJ Barner,24.5,Under,underdog,-112,-6.59,0.4935,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,AJ Barner,24.5,Under,fanduel,-113,-6.98,0.4935,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,AJ Barner,24.5,Under,hardrock,-115,-7.74,0.4935,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,AJ Barner,24.5,Under,bovada,-115,-7.74,0.4935,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,14.5,Over,kalshi,104,-0.93,0.4856,kalshi,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,14.5,Under,kalshi,-108,-0.93,0.5144,kalshi,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,14.5,Under,draftkings,-114,-3.44,0.5144,kalshi,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,14.5,Under,bovada,-115,-3.83,0.5144,kalshi,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,14.5,Over,hardrock,-105,-5.19,0.4856,kalshi,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,14.5,Over,draftkings,-110,-7.29,0.4856,kalshi,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,14.5,Under,hardrock,-125,-7.41,0.5144,kalshi,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,14.5,Over,bovada,-115,-9.21,0.4856,kalshi,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,19.5,Over,kalshi,163,-0.98,0.3765,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,19.5,Under,kalshi,-170,-0.98,0.6235,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,19.5,Under,hardrock,-200,-6.48,0.6235,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,19.5,Over,hardrock,140,-9.64,0.3765,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,79.5,Over,kalshi,-117,-0.86,0.5345,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,79.5,Under,kalshi,113,-0.86,0.4655,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,79.5,Under,hardrock,100,-6.91,0.4655,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,79.5,Over,hardrock,-140,-8.36,0.5345,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,82.5,Over,pinnacle,-111,-4.54,0.5022,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,82.5,Under,pinnacle,-109,-4.54,0.4978,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,82.5,Over,underdog,-112,-4.95,0.5022,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,82.5,Under,hardrock,-110,-4.96,0.4978,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,82.5,Over,fanduel,-113,-5.34,0.5022,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,82.5,Under,underdog,-112,-5.77,0.4978,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,82.5,Under,fanduel,-113,-6.16,0.4978,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,82.5,Over,hardrock,-125,-9.61,0.5022,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,19.5,Over,kalshi,-163,-1.03,0.6134,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,19.5,Under,kalshi,156,-1.03,0.3866,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,19.5,Over,hardrock,-195,-7.2,0.6134,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,19.5,Under,hardrock,135,-9.15,0.3866,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,24.5,Over,kalshi,-122,-1.03,0.5439,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,24.5,Under,kalshi,117,-1.03,0.4561,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,24.5,Over,hardrock,-140,-6.76,0.5439,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,24.5,Under,hardrock,100,-8.78,0.4561,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,63.5,Under,hardrock,-110,-4.55,0.5,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,63.5,Over,pinnacle,-110,-4.55,0.5,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,63.5,Under,pinnacle,-110,-4.55,0.5,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,63.5,Over,draftkings,-112,-5.36,0.5,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,63.5,Under,draftkings,-112,-5.36,0.5,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,63.5,Over,underdog,-112,-5.36,0.5,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,63.5,Under,underdog,-112,-5.36,0.5,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,63.5,Over,fanduel,-113,-5.75,0.5,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,63.5,Under,fanduel,-113,-5.75,0.5,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,63.5,Over,bovada,-115,-6.52,0.5,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,63.5,Under,bovada,-115,-6.52,0.5,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,63.5,Over,hardrock,-120,-8.33,0.5,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,11.5,Over,underdog,-112,-3.44,0.5101,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,11.5,Over,fanduel,-113,-3.84,0.5101,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,11.5,Over,hardrock,-115,-4.63,0.5101,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,11.5,Under,draftkings,-106,-4.8,0.4899,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,11.5,Over,draftkings,-118,-5.76,0.5101,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,11.5,Over,bovada,-120,-6.48,0.5101,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,11.5,Under,bovada,-110,-6.48,0.4899,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,11.5,Under,underdog,-112,-7.27,0.4899,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,11.5,Under,fanduel,-113,-7.66,0.4899,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,11.5,Under,hardrock,-115,-8.41,0.4899,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,112.5,Under,hardrock,-105,-2.38,0.5,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,112.5,Over,bovada,-115,-6.52,0.5,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,112.5,Under,bovada,-115,-6.52,0.5,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,112.5,Over,hardrock,-130,-11.54,0.5,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,113.5,Over,draftkings,-112,-3.72,0.5087,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,113.5,Over,underdog,-112,-3.72,0.5087,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,113.5,Over,fanduel,-113,-4.12,0.5087,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,113.5,Over,pinnacle,-114,-4.51,0.5087,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,113.5,Under,pinnacle,-106,-4.51,0.4913,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,113.5,Over,bovada,-115,-4.9,0.5087,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,113.5,Under,hardrock,-110,-6.2,0.4913,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,113.5,Under,draftkings,-112,-7.0,0.4913,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,113.5,Under,underdog,-112,-7.0,0.4913,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,113.5,Under,fanduel,-113,-7.39,0.4913,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,113.5,Under,bovada,-115,-8.14,0.4913,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,113.5,Over,hardrock,-125,-8.44,0.5087,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,129.5,Over,kalshi,150,-0.93,0.3963,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,129.5,Under,kalshi,-156,-0.93,0.6037,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,129.5,Over,hardrock,145,-2.91,0.3963,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,129.5,Under,hardrock,-200,-9.44,0.6037,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,14.5,Over,hardrock,-170,-0.98,0.6235,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,14.5,Over,kalshi,-170,-0.98,0.6235,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,14.5,Under,kalshi,163,-0.98,0.3765,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,14.5,Under,hardrock,120,-17.17,0.3765,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,19.5,Under,kalshi,104,2.0,0.5,pinnacle,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,19.5,Over,kalshi,-108,-3.7,0.5,pinnacle,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,19.5,Over,underdog,-109,-4.13,0.5,pinnacle,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,19.5,Over,pinnacle,-110,-4.55,0.5,pinnacle,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,19.5,Under,pinnacle,-110,-4.55,0.5,pinnacle,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,19.5,Under,underdog,-113,-5.75,0.5,pinnacle,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,19.5,Over,hardrock,-115,-6.52,0.5,pinnacle,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,19.5,Under,hardrock,-115,-6.52,0.5,pinnacle,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,24.5,Over,kalshi,144,-0.97,0.4058,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,24.5,Under,kalshi,-150,-0.97,0.5942,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,24.5,Under,hardrock,-165,-4.57,0.5942,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,24.5,Over,hardrock,120,-10.71,0.4058,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,14.5,Over,kalshi,-233,-0.92,0.6933,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,14.5,Under,kalshi,223,-0.92,0.3067,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,14.5,Over,hardrock,-260,-4.01,0.6933,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,14.5,Under,hardrock,180,-14.11,0.3067,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,19.5,Over,hardrock,-175,-5.13,0.6037,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,25.5,Under,underdog,-112,-4.13,0.5065,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,25.5,Under,fanduel,-113,-4.53,0.5065,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,25.5,Over,pinnacle,-107,-4.53,0.4935,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,25.5,Under,pinnacle,-113,-4.53,0.5065,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,25.5,Under,draftkings,-115,-5.31,0.5065,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,25.5,Under,hardrock,-115,-5.31,0.5065,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,25.5,Over,draftkings,-109,-5.37,0.4935,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,25.5,Over,fanatics,-110,-5.79,0.4935,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,25.5,Over,underdog,-112,-6.59,0.4935,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,25.5,Over,fanduel,-113,-6.98,0.4935,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,25.5,Under,fanatics,-120,-7.14,0.5065,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,25.5,Over,hardrock,-115,-7.74,0.4935,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Tory Horton,9.5,Over,kalshi,122,-0.98,0.446,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Tory Horton,9.5,Under,kalshi,-127,-0.98,0.554,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Tory Horton,9.5,Under,hardrock,-135,-3.57,0.554,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Tory Horton,9.5,Over,hardrock,-105,-12.92,0.446,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Tory Horton,14.5,Over,kalshi,186,-0.94,0.3464,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Tory Horton,14.5,Under,kalshi,-194,-0.94,0.6536,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Tory Horton,14.5,Under,hardrock,-220,-4.92,0.6536,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Tory Horton,14.5,Over,hardrock,155,-11.68,0.3464,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Zach Charbonnet,12.5,Over,draftkings,-111,-4.54,0.5022,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Zach Charbonnet,12.5,Over,pinnacle,-111,-4.54,0.5022,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Zach Charbonnet,12.5,Under,pinnacle,-109,-4.54,0.4978,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Zach Charbonnet,12.5,Over,underdog,-112,-4.95,0.5022,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Zach Charbonnet,12.5,Over,fanduel,-113,-5.34,0.5022,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Zach Charbonnet,12.5,Under,underdog,-112,-5.77,0.4978,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Zach Charbonnet,12.5,Over,hardrock,-115,-6.12,0.5022,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Zach Charbonnet,12.5,Over,bovada,-115,-6.12,0.5022,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Zach Charbonnet,12.5,Under,fanduel,-113,-6.16,0.4978,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Zach Charbonnet,12.5,Under,draftkings,-113,-6.16,0.4978,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Zach Charbonnet,12.5,Under,hardrock,-115,-6.93,0.4978,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Zach Charbonnet,12.5,Under,bovada,-115,-6.93,0.4978,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Zach Charbonnet,14.5,Over,kalshi,117,-1.03,0.4561,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Zach Charbonnet,14.5,Under,kalshi,-122,-1.03,0.5439,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Zach Charbonnet,14.5,Under,hardrock,-135,-5.32,0.5439,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Zach Charbonnet,14.5,Over,hardrock,-105,-10.95,0.4561,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,AJ Barner,2.5,Under,kalshi,144,-2.59,0.3992,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,AJ Barner,2.5,Over,bovada,-170,-4.58,0.6008,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,AJ Barner,2.5,Over,pinnacle,-170,-4.58,0.6008,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,AJ Barner,2.5,Under,pinnacle,139,-4.58,0.3992,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,AJ Barner,2.5,Over,hardrock,-175,-5.59,0.6008,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,AJ Barner,2.5,Over,fanduel,-180,-6.55,0.6008,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,AJ Barner,2.5,Under,fanduel,134,-6.58,0.3992,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,AJ Barner,2.5,Under,bovada,130,-8.18,0.3992,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Brevyn Spann-Ford,1.5,Over,kalshi,-156,0.14,0.6102,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Brevyn Spann-Ford,1.5,Under,kalshi,150,-2.55,0.3898,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Brevyn Spann-Ford,1.5,Over,bovada,-170,-3.08,0.6102,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Brevyn Spann-Ford,1.5,Over,draftkings,-175,-4.11,0.6102,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Brevyn Spann-Ford,1.5,Over,pinnacle,-177,-4.5,0.6102,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Brevyn Spann-Ford,1.5,Under,pinnacle,145,-4.5,0.3898,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Brevyn Spann-Ford,1.5,Over,hardrock,-180,-5.08,0.6102,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Brevyn Spann-Ford,1.5,Over,fanatics,-185,-5.99,0.6102,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Brevyn Spann-Ford,1.5,Under,fanduel,140,-6.45,0.3898,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Brevyn Spann-Ford,1.5,Over,fanduel,-188,-6.52,0.6102,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Brevyn Spann-Ford,1.5,Under,draftkings,137,-7.62,0.3898,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Brevyn Spann-Ford,1.5,Under,fanatics,135,-8.4,0.3898,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Brevyn Spann-Ford,1.5,Under,hardrock,135,-8.4,0.3898,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Brevyn Spann-Ford,1.5,Under,bovada,130,-10.35,0.3898,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,CeeDee Lamb,7.5,Over,kalshi,122,1.41,0.4568,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,CeeDee Lamb,7.5,Over,draftkings,115,-1.79,0.4568,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,CeeDee Lamb,7.5,Over,bovada,115,-1.79,0.4568,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,CeeDee Lamb,7.5,Under,kalshi,-127,-2.91,0.5432,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,CeeDee Lamb,7.5,Over,fanduel,110,-4.07,0.4568,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,CeeDee Lamb,7.5,Over,pinnacle,109,-4.53,0.4568,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,CeeDee Lamb,7.5,Under,pinnacle,-132,-4.53,0.5432,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,CeeDee Lamb,7.5,Over,hardrock,105,-6.36,0.4568,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,CeeDee Lamb,7.5,Over,fanatics,105,-6.36,0.4568,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,CeeDee Lamb,7.5,Under,hardrock,-140,-6.88,0.5432,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,CeeDee Lamb,7.5,Under,fanatics,-140,-6.88,0.5432,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,CeeDee Lamb,7.5,Under,fanduel,-146,-8.47,0.5432,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,CeeDee Lamb,7.5,Under,draftkings,-147,-8.73,0.5432,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,CeeDee Lamb,7.5,Under,bovada,-150,-9.47,0.5432,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Cooper Kupp,2.5,Over,kalshi,-100,0.0,0.5,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Cooper Kupp,2.5,Under,kalshi,-104,-1.92,0.5,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Cooper Kupp,2.5,Under,draftkings,-108,-3.7,0.5,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Cooper Kupp,2.5,Over,pinnacle,-110,-4.55,0.5,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Cooper Kupp,2.5,Under,pinnacle,-110,-4.55,0.5,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Cooper Kupp,2.5,Over,fanatics,-110,-4.55,0.5,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Cooper Kupp,2.5,Over,underdog,-112,-5.36,0.5,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Cooper Kupp,2.5,Under,underdog,-112,-5.36,0.5,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Cooper Kupp,2.5,Over,fanduel,-114,-6.14,0.5,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Cooper Kupp,2.5,Under,fanduel,-114,-6.14,0.5,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Cooper Kupp,2.5,Over,hardrock,-115,-6.52,0.5,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Cooper Kupp,2.5,Under,hardrock,-115,-6.52,0.5,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Cooper Kupp,2.5,Over,draftkings,-118,-7.63,0.5,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Cooper Kupp,2.5,Under,fanatics,-120,-8.33,0.5,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,George Pickens,5.5,Over,kalshi,138,3.39,0.4344,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,George Pickens,5.5,Over,fanduel,124,-2.7,0.4344,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,George Pickens,5.5,Under,kalshi,-144,-4.16,0.5656,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,George Pickens,5.5,Over,draftkings,120,-4.43,0.4344,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,George Pickens,5.5,Over,hardrock,120,-4.43,0.4344,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,George Pickens,5.5,Over,bovada,120,-4.43,0.4344,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,George Pickens,5.5,Over,pinnacle,120,-4.43,0.4344,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,George Pickens,5.5,Under,pinnacle,-145,-4.43,0.5656,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,George Pickens,5.5,Over,fanatics,120,-4.43,0.4344,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,George Pickens,5.5,Under,draftkings,-154,-6.71,0.5656,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,George Pickens,5.5,Under,hardrock,-160,-8.09,0.5656,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,George Pickens,5.5,Under,bovada,-160,-8.09,0.5656,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,George Pickens,5.5,Under,fanatics,-165,-9.16,0.5656,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,George Pickens,5.5,Under,fanduel,-166,-9.37,0.5656,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Javonte Williams,2.5,Over,kalshi,113,0.29,0.4709,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Javonte Williams,2.5,Under,kalshi,-117,-1.86,0.5291,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Javonte Williams,2.5,Over,bovada,105,-3.47,0.4709,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Javonte Williams,2.5,Over,pinnacle,103,-4.41,0.4709,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Javonte Williams,2.5,Under,pinnacle,-124,-4.41,0.5291,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Javonte Williams,2.5,Under,fanatics,-125,-4.76,0.5291,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Javonte Williams,2.5,Under,draftkings,-127,-5.42,0.5291,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Javonte Williams,2.5,Over,hardrock,100,-5.83,0.4709,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Javonte Williams,2.5,Over,draftkings,-101,-6.29,0.4709,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Javonte Williams,2.5,Under,fanduel,-130,-6.38,0.5291,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Javonte Williams,2.5,Under,hardrock,-130,-6.38,0.5291,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Javonte Williams,2.5,Over,fanduel,-102,-6.75,0.4709,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Javonte Williams,2.5,Under,bovada,-135,-7.89,0.5291,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Javonte Williams,2.5,Over,fanatics,-105,-8.07,0.4709,pinnacle,15,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Jaxon Smith-Njigba,8.5,Over,kalshi,156,-1.03,0.3866,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Jaxon Smith-Njigba,8.5,Under,kalshi,-163,-1.03,0.6134,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Jaxon Smith-Njigba,8.5,Under,hardrock,-175,-3.61,0.6134,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Jaxon Smith-Njigba,8.5,Over,hardrock,120,-14.95,0.3866,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Rashid Shaheed,1.5,Under,draftkings,130,0.17,0.4355,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Rashid Shaheed,1.5,Over,kalshi,-133,-1.11,0.5645,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Rashid Shaheed,1.5,Under,kalshi,127,-1.14,0.4355,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Rashid Shaheed,1.5,Under,hardrock,125,-2.01,0.4355,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Rashid Shaheed,1.5,Under,fanatics,120,-4.19,0.4355,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Rashid Shaheed,1.5,Over,pinnacle,-145,-4.62,0.5645,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Rashid Shaheed,1.5,Under,pinnacle,119,-4.62,0.4355,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Rashid Shaheed,1.5,Under,fanduel,116,-5.93,0.4355,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Rashid Shaheed,1.5,Over,fanduel,-154,-6.9,0.5645,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Rashid Shaheed,1.5,Over,hardrock,-165,-9.34,0.5645,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Rashid Shaheed,1.5,Over,fanatics,-165,-9.34,0.5645,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Rashid Shaheed,1.5,Over,draftkings,-166,-9.55,0.5645,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Rashid Shaheed,2.5,Over,kalshi,212,-1.08,0.3171,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Rashid Shaheed,2.5,Under,kalshi,-223,-1.08,0.6829,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Rashid Shaheed,2.5,Under,hardrock,-230,-2.01,0.6829,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Rashid Shaheed,2.5,Over,hardrock,155,-19.15,0.3171,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Ryan Flournoy,2.5,Under,kalshi,-108,0.66,0.5227,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Ryan Flournoy,2.5,Over,kalshi,104,-2.63,0.4773,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Ryan Flournoy,2.5,Under,draftkings,-120,-4.18,0.5227,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Ryan Flournoy,2.5,Under,bovada,-120,-4.18,0.5227,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Ryan Flournoy,2.5,Over,underdog,100,-4.54,0.4773,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Ryan Flournoy,2.5,Over,pinnacle,-100,-4.54,0.4773,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Ryan Flournoy,2.5,Under,pinnacle,-121,-4.54,0.5227,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Ryan Flournoy,2.5,Over,fanatics,100,-4.54,0.4773,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Ryan Flournoy,2.5,Under,underdog,-122,-4.89,0.5227,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Ryan Flournoy,2.5,Under,fanduel,-125,-5.92,0.5227,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Ryan Flournoy,2.5,Under,hardrock,-125,-5.92,0.5227,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Ryan Flournoy,2.5,Over,hardrock,-105,-6.81,0.4773,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Ryan Flournoy,2.5,Over,fanduel,-106,-7.24,0.4773,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Ryan Flournoy,2.5,Over,draftkings,-106,-7.24,0.4773,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Ryan Flournoy,2.5,Over,bovada,-110,-8.87,0.4773,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Ryan Flournoy,2.5,Under,fanatics,-135,-9.02,0.5227,pinnacle,16,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Tory Horton,0.5,Under,draftkings,160,3.03,0.3963,kalshi,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Tory Horton,0.5,Under,fanduel,152,-0.14,0.3963,kalshi,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Tory Horton,0.5,Under,hardrock,150,-0.93,0.3963,kalshi,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Tory Horton,0.5,Over,kalshi,-156,-0.93,0.6037,kalshi,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Tory Horton,0.5,Under,kalshi,150,-0.93,0.3963,kalshi,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Tory Horton,0.5,Over,hardrock,-200,-9.44,0.6037,kalshi,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Tory Horton,0.5,Over,fanduel,-205,-10.18,0.6037,kalshi,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Tory Horton,0.5,Over,draftkings,-206,-10.32,0.6037,kalshi,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Zach Charbonnet,1.5,Under,kalshi,163,2.51,0.3898,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Zach Charbonnet,1.5,Over,fanatics,-170,-3.08,0.6102,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Zach Charbonnet,1.5,Over,kalshi,-170,-3.08,0.6102,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Zach Charbonnet,1.5,Over,fanduel,-172,-3.5,0.6102,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Zach Charbonnet,1.5,Over,hardrock,-175,-4.11,0.6102,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Zach Charbonnet,1.5,Over,pinnacle,-177,-4.5,0.6102,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Zach Charbonnet,1.5,Under,pinnacle,145,-4.5,0.3898,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Zach Charbonnet,1.5,Over,draftkings,-181,-5.26,0.6102,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Zach Charbonnet,1.5,Over,bovada,-185,-5.99,0.6102,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Zach Charbonnet,1.5,Under,draftkings,141,-6.06,0.3898,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Zach Charbonnet,1.5,Under,bovada,140,-6.45,0.3898,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Zach Charbonnet,1.5,Under,hardrock,130,-10.35,0.3898,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Zach Charbonnet,1.5,Under,fanduel,128,-11.13,0.3898,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Zach Charbonnet,1.5,Under,fanatics,125,-12.3,0.3898,pinnacle,14,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Zach Charbonnet,2.5,Over,kalshi,178,-1.0,0.3561,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Zach Charbonnet,2.5,Under,kalshi,-186,-1.0,0.6439,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Zach Charbonnet,2.5,Under,hardrock,-220,-6.35,0.6439,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Zach Charbonnet,2.5,Over,hardrock,155,-9.19,0.3561,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Javonte Williams,16.5,Over,underdog,-122,-3.17,0.5321,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Javonte Williams,16.5,Over,draftkings,-125,-4.22,0.5321,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Javonte Williams,16.5,Over,hardrock,-125,-4.22,0.5321,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Javonte Williams,16.5,Over,bovada,-125,-4.22,0.5321,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Javonte Williams,16.5,Over,fanatics,-125,-4.22,0.5321,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Javonte Williams,16.5,Over,pinnacle,-126,-4.55,0.5321,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Javonte Williams,16.5,Under,pinnacle,104,-4.55,0.4679,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Javonte Williams,16.5,Under,underdog,100,-6.43,0.4679,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Javonte Williams,16.5,Under,draftkings,-102,-7.34,0.4679,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Javonte Williams,16.5,Under,hardrock,-105,-8.65,0.4679,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Javonte Williams,16.5,Under,bovada,-105,-8.65,0.4679,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Javonte Williams,16.5,Under,fanatics,-105,-8.65,0.4679,pinnacle,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Zach Charbonnet,18.5,Over,hardrock,-130,-4.32,0.5408,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Zach Charbonnet,18.5,Over,draftkings,-132,-4.95,0.5408,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Zach Charbonnet,18.5,Over,bovada,-135,-5.86,0.5408,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Zach Charbonnet,18.5,Under,bovada,105,-5.86,0.4592,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Zach Charbonnet,18.5,Over,fanatics,-135,-5.86,0.5408,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Zach Charbonnet,18.5,Under,draftkings,103,-6.78,0.4592,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Zach Charbonnet,18.5,Under,hardrock,100,-8.16,0.4592,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Zach Charbonnet,18.5,Under,fanatics,100,-8.16,0.4592,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Zach Charbonnet,19.5,Over,pinnacle,104,-4.55,0.4679,pinnacle,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_attempts,Zach Charbonnet,19.5,Under,pinnacle,-126,-4.55,0.5321,pinnacle,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_longest,Javonte Williams,11.5,Over,underdog,-109,-2.19,0.5101,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_longest,Javonte Williams,11.5,Under,draftkings,-109,-6.07,0.4899,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_longest,Javonte Williams,11.5,Over,draftkings,-119,-6.12,0.5101,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_longest,Javonte Williams,11.5,Over,bovada,-120,-6.48,0.5101,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_longest,Javonte Williams,11.5,Under,bovada,-110,-6.48,0.4899,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_longest,Javonte Williams,11.5,Under,underdog,-113,-7.66,0.4899,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_longest,Zach Charbonnet,17.5,Over,hardrock,-105,-2.38,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_longest,Zach Charbonnet,17.5,Over,draftkings,-113,-5.75,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_longest,Zach Charbonnet,17.5,Under,draftkings,-115,-6.52,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_longest,Zach Charbonnet,17.5,Over,bovada,-115,-6.52,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_longest,Zach Charbonnet,17.5,Under,bovada,-115,-6.52,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_longest,Zach Charbonnet,17.5,Under,hardrock,-125,-10.0,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,8.5,Under,hardrock,-110,-1.05,0.5183,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,8.5,Under,underdog,-112,-1.89,0.5183,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,8.5,Under,draftkings,-113,-2.3,0.5183,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,8.5,Under,bovada,-115,-3.1,0.5183,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,8.5,Over,pinnacle,-102,-4.61,0.4817,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,8.5,Under,pinnacle,-119,-4.61,0.5183,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,8.5,Over,underdog,-110,-8.04,0.4817,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,8.5,Over,draftkings,-111,-8.44,0.4817,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,8.5,Over,bovada,-115,-9.95,0.4817,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,8.5,Over,hardrock,-120,-11.69,0.4817,pinnacle,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,9.5,Under,fanduel,-113,0.76,0.5345,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,9.5,Over,kalshi,113,-0.86,0.4655,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,9.5,Under,kalshi,-117,-0.86,0.5345,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,9.5,Under,hardrock,-130,-5.43,0.5345,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,9.5,Over,hardrock,-105,-9.13,0.4655,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,9.5,Over,fanduel,-113,-12.26,0.4655,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,14.5,Over,kalshi,212,-1.98,0.3142,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,14.5,Under,kalshi,-233,-1.98,0.6858,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,14.5,Under,hardrock,-260,-5.04,0.6858,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Dak Prescott,14.5,Over,hardrock,175,-13.61,0.3142,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,19.5,Over,kalshi,-104,1.06,0.5152,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,19.5,Over,underdog,-112,-2.48,0.5152,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,19.5,Over,fanduel,-113,-2.89,0.5152,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,19.5,Under,kalshi,-100,-3.04,0.4848,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,19.5,Over,draftkings,-116,-4.07,0.5152,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,19.5,Over,pinnacle,-117,-4.45,0.5152,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,19.5,Under,pinnacle,-103,-4.45,0.4848,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,19.5,Over,bovada,-120,-5.55,0.5152,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,19.5,Under,draftkings,-108,-6.63,0.4848,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,19.5,Over,hardrock,-125,-7.27,0.5152,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,19.5,Under,hardrock,-110,-7.44,0.4848,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,19.5,Under,bovada,-110,-7.44,0.4848,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,19.5,Under,underdog,-112,-8.23,0.4848,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,19.5,Under,fanduel,-113,-8.61,0.4848,pinnacle,12,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,29.5,Over,kalshi,203,-1.04,0.3266,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,29.5,Under,kalshi,-213,-1.04,0.6734,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,29.5,Under,hardrock,-260,-6.76,0.6734,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,29.5,Over,hardrock,180,-8.55,0.3266,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Jashaun Corbin,9.5,Over,underdog,-112,-3.44,0.5101,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Jashaun Corbin,9.5,Over,fanduel,-113,-3.84,0.5101,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Jashaun Corbin,9.5,Over,draftkings,-117,-5.39,0.5101,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Jashaun Corbin,9.5,Under,draftkings,-108,-5.65,0.4899,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Jashaun Corbin,9.5,Over,bovada,-120,-6.48,0.5101,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Jashaun Corbin,9.5,Under,bovada,-110,-6.48,0.4899,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Jashaun Corbin,9.5,Under,underdog,-112,-7.27,0.4899,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Jashaun Corbin,9.5,Under,fanduel,-113,-7.66,0.4899,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,57.5,Under,hardrock,-110,-1.05,0.5183,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,57.5,Under,underdog,-112,-1.89,0.5183,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,57.5,Under,fanduel,-113,-2.3,0.5183,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,57.5,Over,pinnacle,-102,-4.61,0.4817,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,57.5,Under,pinnacle,-119,-4.61,0.5183,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,57.5,Over,underdog,-112,-8.83,0.4817,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,57.5,Over,fanduel,-113,-9.21,0.4817,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,57.5,Over,hardrock,-125,-13.3,0.4817,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,59.5,Over,kalshi,104,-0.93,0.4856,kalshi,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,59.5,Under,kalshi,-108,-0.93,0.5144,kalshi,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,59.5,Under,draftkings,-111,-2.22,0.5144,kalshi,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,59.5,Under,bovada,-115,-3.83,0.5144,kalshi,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,59.5,Under,hardrock,-120,-5.7,0.5144,kalshi,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,59.5,Over,draftkings,-113,-8.46,0.4856,kalshi,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,59.5,Over,hardrock,-115,-9.21,0.4856,kalshi,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,59.5,Over,bovada,-115,-9.21,0.4856,kalshi,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,5.5,Over,pinnacle,-122,-4.49,0.5248,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,5.5,Under,pinnacle,101,-4.49,0.4752,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,5.5,Under,hardrock,100,-4.97,0.4752,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,5.5,Over,fanatics,-125,-5.53,0.5248,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,5.5,Under,fanatics,-105,-7.23,0.4752,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,5.5,Over,hardrock,-145,-11.32,0.5248,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,6.5,Under,underdog,-105,-0.4,0.5101,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,6.5,Under,fanduel,-106,-0.86,0.5101,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,6.5,Under,hardrock,-110,-2.61,0.5101,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,6.5,Over,draftkings,-106,-4.8,0.4899,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,6.5,Under,draftkings,-118,-5.76,0.5101,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,6.5,Over,bovada,-110,-6.48,0.4899,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,6.5,Under,bovada,-120,-6.48,0.5101,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,6.5,Over,underdog,-118,-9.5,0.4899,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,6.5,Over,fanduel,-120,-10.19,0.4899,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,6.5,Over,hardrock,-120,-10.19,0.4899,bovada,11,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,9.5,Under,hardrock,-175,-3.61,0.6134,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,9.5,Over,hardrock,130,-11.08,0.3866,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,78.5,Over,underdog,-112,-2.48,0.5152,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,78.5,Over,fanduel,-113,-2.89,0.5152,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,78.5,Over,pinnacle,-117,-4.45,0.5152,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,78.5,Under,pinnacle,-103,-4.45,0.4848,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,78.5,Over,hardrock,-125,-7.27,0.5152,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,78.5,Under,hardrock,-110,-7.44,0.4848,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,78.5,Under,underdog,-112,-8.23,0.4848,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,78.5,Under,fanduel,-113,-8.61,0.4848,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,AJ Barner,,No,kalshi,-233,-0.92,0.6933,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,AJ Barner,,Yes,kalshi,223,-0.92,0.3067,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,AJ Barner,,No,hardrock,-300,-7.57,0.6933,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,AJ Barner,,Yes,hardrock,200,-7.98,0.3067,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,CeeDee Lamb,,No,hardrock,-140,-5.03,0.554,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,CeeDee Lamb,,Yes,hardrock,100,-10.79,0.446,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,George Pickens,,No,hardrock,-225,-7.0,0.6439,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,George Pickens,,Yes,hardrock,155,-9.19,0.3561,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,Javonte Williams,,No,kalshi,113,-0.86,0.4655,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,Javonte Williams,,Yes,kalshi,-117,-0.86,0.5345,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,Javonte Williams,,No,hardrock,105,-4.58,0.4655,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,Javonte Williams,,Yes,hardrock,-140,-8.36,0.5345,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,Javonte Williams,0.5,Over,pinnacle,-130,-4.61,0.5392,pinnacle,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,Javonte Williams,0.5,Under,pinnacle,107,-4.61,0.4608,pinnacle,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,Jaxon Smith-Njigba,,Yes,hardrock,-180,-6.09,0.6037,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,Jaxon Smith-Njigba,,No,hardrock,130,-8.85,0.3963,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,Zach Charbonnet,0.5,Over,pinnacle,-185,-4.54,0.6197,pinnacle,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_anytime_td,Zach Charbonnet,0.5,Under,pinnacle,151,-4.54,0.3803,pinnacle,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_field_goals_made,Brandon Aubrey,1.5,Over,fanatics,-120,-1.68,0.5363,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_field_goals_made,Brandon Aubrey,1.5,Under,hardrock,110,-2.62,0.4637,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_field_goals_made,Brandon Aubrey,1.5,Under,draftkings,107,-4.01,0.4637,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_field_goals_made,Brandon Aubrey,1.5,Over,pinnacle,-128,-4.47,0.5363,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_field_goals_made,Brandon Aubrey,1.5,Under,pinnacle,106,-4.47,0.4637,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_field_goals_made,Brandon Aubrey,1.5,Over,draftkings,-137,-7.23,0.5363,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_field_goals_made,Brandon Aubrey,1.5,Over,hardrock,-140,-8.07,0.5363,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_field_goals_made,Brandon Aubrey,1.5,Under,fanatics,-110,-11.47,0.4637,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_longest_completion,Dak Prescott,35.5,Under,hardrock,-110,-2.61,0.5101,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_longest_completion,Dak Prescott,35.5,Over,draftkings,-109,-6.07,0.4899,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_longest_completion,Dak Prescott,35.5,Over,hardrock,-120,-10.19,0.4899,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_longest_completion,Sam Darnold,38.5,Over,hardrock,-115,-4.63,0.5101,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_longest_completion,Sam Darnold,38.5,Over,bovada,-120,-6.48,0.5101,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_longest_completion,Sam Darnold,38.5,Under,bovada,-110,-6.48,0.4899,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_longest_completion,Sam Darnold,38.5,Under,hardrock,-115,-8.41,0.4899,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_attempts,Sam Darnold,29.5,Over,underdog,-118,-4.24,0.5183,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_attempts,Sam Darnold,29.5,Over,pinnacle,-119,-4.61,0.5183,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_attempts,Sam Darnold,29.5,Under,pinnacle,-102,-4.61,0.4817,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_attempts,Sam Darnold,29.5,Over,draftkings,-120,-4.97,0.5183,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_attempts,Sam Darnold,29.5,Over,bovada,-120,-4.97,0.5183,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_attempts,Sam Darnold,29.5,Over,fanatics,-120,-4.97,0.5183,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_attempts,Sam Darnold,29.5,Under,underdog,-105,-5.96,0.4817,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_attempts,Sam Darnold,29.5,Under,draftkings,-107,-6.82,0.4817,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_attempts,Sam Darnold,29.5,Under,bovada,-110,-8.04,0.4817,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_attempts,Sam Darnold,29.5,Under,fanatics,-110,-8.04,0.4817,pinnacle,9,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Dak Prescott,0.5,Over,draftkings,-144,-1.76,0.5798,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Dak Prescott,0.5,Over,bovada,-145,-2.03,0.5798,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Dak Prescott,0.5,Over,hardrock,-150,-3.37,0.5798,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Dak Prescott,0.5,Over,fanatics,-150,-3.37,0.5798,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Dak Prescott,0.5,Over,pinnacle,-155,-4.61,0.5798,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Dak Prescott,0.5,Under,pinnacle,127,-4.61,0.4202,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Dak Prescott,0.5,Under,hardrock,115,-9.66,0.4202,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Dak Prescott,0.5,Under,draftkings,113,-10.5,0.4202,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Dak Prescott,0.5,Under,bovada,110,-11.76,0.4202,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_interceptions,Dak Prescott,0.5,Under,fanatics,105,-13.86,0.4202,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_rush_yds,Dak Prescott,264.5,Over,draftkings,-112,-5.36,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_rush_yds,Dak Prescott,264.5,Under,draftkings,-114,-6.14,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_rush_yds,Dak Prescott,264.5,Over,bovada,-115,-6.52,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_rush_yds,Dak Prescott,264.5,Under,bovada,-115,-6.52,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_rush_yds,Sam Darnold,257.5,Over,underdog,-112,-5.36,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_rush_yds,Sam Darnold,257.5,Under,underdog,-112,-5.36,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_rush_yds,Sam Darnold,257.5,Over,draftkings,-112,-5.36,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_rush_yds,Sam Darnold,257.5,Under,draftkings,-114,-6.14,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_rush_yds,Sam Darnold,257.5,Over,bovada,-115,-6.52,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_rush_yds,Sam Darnold,257.5,Under,bovada,-115,-6.52,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Sam Darnold,1.5,Over,draftkings,-213,-3.95,0.6536,kalshi,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Sam Darnold,1.5,Over,fanduel,-220,-4.92,0.6536,kalshi,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Sam Darnold,1.5,Over,bovada,-220,-4.92,0.6536,kalshi,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Sam Darnold,1.5,Over,hardrock,-230,-6.22,0.6536,kalshi,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Sam Darnold,1.5,Under,fanduel,165,-8.22,0.3464,kalshi,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Sam Darnold,1.5,Under,draftkings,165,-8.22,0.3464,kalshi,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Sam Darnold,1.5,Under,bovada,165,-8.22,0.3464,kalshi,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_tds,Sam Darnold,1.5,Under,hardrock,165,-8.22,0.3464,kalshi,10,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Dak Prescott,249.5,Over,kalshi,-108,-0.93,0.5144,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Dak Prescott,249.5,Under,kalshi,104,-0.93,0.4856,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Dak Prescott,249.5,Under,hardrock,-105,-5.19,0.4856,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Dak Prescott,249.5,Over,hardrock,-130,-8.99,0.5144,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Dak Prescott,252.5,Under,draftkings,-111,-4.95,0.5,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Dak Prescott,252.5,Over,underdog,-112,-5.36,0.5,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Dak Prescott,252.5,Under,underdog,-112,-5.36,0.5,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Dak Prescott,252.5,Over,fanduel,-113,-5.75,0.5,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Dak Prescott,252.5,Under,fanduel,-113,-5.75,0.5,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Dak Prescott,252.5,Over,draftkings,-113,-5.75,0.5,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Dak Prescott,252.5,Under,hardrock,-115,-6.52,0.5,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Dak Prescott,252.5,Over,bovada,-115,-6.52,0.5,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Dak Prescott,252.5,Under,bovada,-115,-6.52,0.5,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Dak Prescott,252.5,Over,hardrock,-120,-8.33,0.5,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Dak Prescott,253.5,Over,pinnacle,-110,-4.55,0.5,pinnacle,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Dak Prescott,253.5,Under,pinnacle,-110,-4.55,0.5,pinnacle,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Dak Prescott,253.5,Over,hardrock,-115,-6.52,0.5,pinnacle,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Dak Prescott,253.5,Under,hardrock,-115,-6.52,0.5,pinnacle,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Sam Darnold,245.5,Over,underdog,-112,-2.9,0.513,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Sam Darnold,245.5,Over,fanduel,-113,-3.3,0.513,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Sam Darnold,245.5,Over,fanatics,-115,-4.09,0.513,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Sam Darnold,245.5,Over,pinnacle,-116,-4.47,0.513,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Sam Darnold,245.5,Under,pinnacle,-104,-4.47,0.487,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Sam Darnold,245.5,Over,hardrock,-120,-5.95,0.513,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Sam Darnold,245.5,Under,underdog,-112,-7.82,0.487,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Sam Darnold,245.5,Under,fanduel,-113,-8.2,0.487,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Sam Darnold,245.5,Under,hardrock,-115,-8.95,0.487,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Sam Darnold,245.5,Under,fanatics,-115,-8.95,0.487,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Sam Darnold,246.5,Over,draftkings,-112,-5.36,0.5,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Sam Darnold,246.5,Under,draftkings,-112,-5.36,0.5,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Sam Darnold,246.5,Under,hardrock,-115,-6.52,0.5,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Sam Darnold,246.5,Over,bovada,-115,-6.52,0.5,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Sam Darnold,246.5,Under,bovada,-115,-6.52,0.5,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Sam Darnold,246.5,Over,hardrock,-120,-8.33,0.5,bovada,8,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_pass_yds,Sam Darnold,249.5,Under,hardrock,-125,-9.13,0.5049,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,AJ Barner,11.5,Under,underdog,-104,-1.92,0.5,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,AJ Barner,11.5,Over,bovada,-115,-6.52,0.5,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,AJ Barner,11.5,Under,bovada,-115,-6.52,0.5,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,AJ Barner,11.5,Over,underdog,-120,-8.33,0.5,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Brevyn Spann-Ford,9.5,Under,underdog,-115,-4.63,0.5101,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Brevyn Spann-Ford,9.5,Over,underdog,-107,-5.23,0.4899,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Brevyn Spann-Ford,9.5,Over,draftkings,-109,-6.07,0.4899,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Brevyn Spann-Ford,9.5,Under,draftkings,-119,-6.12,0.5101,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Brevyn Spann-Ford,9.5,Over,bovada,-110,-6.48,0.4899,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Brevyn Spann-Ford,9.5,Under,bovada,-120,-6.48,0.5101,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Ryan Flournoy,14.5,Under,hardrock,-120,-4.61,0.5203,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Ryan Flournoy,14.5,Under,underdog,-121,-4.97,0.5203,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Ryan Flournoy,14.5,Over,underdog,-103,-5.46,0.4797,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Ryan Flournoy,14.5,Under,draftkings,-123,-5.67,0.5203,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Ryan Flournoy,14.5,Over,bovada,-105,-6.35,0.4797,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Ryan Flournoy,14.5,Under,bovada,-125,-6.35,0.5203,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Ryan Flournoy,14.5,Over,draftkings,-106,-6.78,0.4797,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Ryan Flournoy,14.5,Over,hardrock,-110,-8.42,0.4797,bovada,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Zach Charbonnet,8.5,Over,hardrock,-105,-2.38,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Zach Charbonnet,8.5,Under,underdog,-109,-4.13,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Zach Charbonnet,8.5,Over,draftkings,-112,-5.36,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Zach Charbonnet,8.5,Over,underdog,-113,-5.75,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Zach Charbonnet,8.5,Over,bovada,-115,-6.52,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Zach Charbonnet,8.5,Under,bovada,-115,-6.52,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Zach Charbonnet,8.5,Under,draftkings,-116,-6.9,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_longest,Zach Charbonnet,8.5,Under,hardrock,-125,-10.0,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,9.5,Over,kalshi,-163,-1.03,0.6134,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,9.5,Under,kalshi,156,-1.03,0.3866,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,9.5,Over,hardrock,-180,-4.58,0.6134,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,9.5,Under,hardrock,130,-11.08,0.3866,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,13.5,Over,underdog,-112,-1.48,0.5205,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,13.5,Over,fanduel,-113,-1.89,0.5205,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,13.5,Over,hardrock,-120,-4.57,0.5205,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,13.5,Over,pinnacle,-120,-4.57,0.5205,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,13.5,Under,pinnacle,-101,-4.57,0.4795,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,13.5,Under,hardrock,-110,-8.46,0.4795,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,13.5,Under,underdog,-112,-9.24,0.4795,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Brevyn Spann-Ford,13.5,Under,fanduel,-113,-9.62,0.4795,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,83.5,Under,draftkings,-110,-4.55,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,83.5,Over,draftkings,-114,-6.14,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,83.5,Over,hardrock,-115,-6.52,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,83.5,Under,hardrock,-115,-6.52,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,83.5,Over,bovada,-115,-6.52,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,83.5,Under,bovada,-115,-6.52,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,89.5,Over,hardrock,105,-10.7,0.4356,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,99.5,Over,kalshi,170,-1.05,0.3665,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,CeeDee Lamb,99.5,Under,kalshi,-178,-1.05,0.6335,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,14.5,Under,hardrock,200,-7.98,0.3067,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,25.5,Under,fanatics,100,0.0,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,25.5,Under,hardrock,-110,-4.55,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,25.5,Over,bovada,-115,-6.52,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,25.5,Under,bovada,-115,-6.52,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,25.5,Over,hardrock,-130,-11.54,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,25.5,Over,fanatics,-135,-12.96,0.5,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,26.5,Over,draftkings,-109,-4.13,0.5,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,26.5,Under,hardrock,-110,-4.55,0.5,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,26.5,Over,pinnacle,-110,-4.55,0.5,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,26.5,Under,pinnacle,-110,-4.55,0.5,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,26.5,Under,draftkings,-115,-6.52,0.5,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,26.5,Over,hardrock,-120,-8.33,0.5,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,29.5,Over,kalshi,117,-1.03,0.4561,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,29.5,Under,kalshi,-122,-1.03,0.5439,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,29.5,Under,hardrock,-140,-6.76,0.5439,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,29.5,Over,hardrock,100,-8.78,0.4561,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,39.5,Over,kalshi,203,-1.04,0.3266,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,39.5,Under,kalshi,-213,-1.04,0.6734,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,39.5,Under,hardrock,-250,-5.72,0.6734,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Cooper Kupp,39.5,Over,hardrock,180,-8.55,0.3266,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,49.5,Over,kalshi,-186,-2.03,0.6371,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,49.5,Under,kalshi,170,-2.03,0.3629,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,49.5,Over,hardrock,-220,-7.32,0.6371,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,49.5,Under,hardrock,155,-7.47,0.3629,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,58.5,Over,hardrock,-145,-6.37,0.5541,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,58.5,Over,bovada,-145,-6.37,0.5541,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,58.5,Under,bovada,110,-6.37,0.4459,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,58.5,Under,hardrock,105,-8.6,0.4459,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,69.5,Under,hardrock,-145,-4.63,0.5644,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,79.5,Under,hardrock,-210,-2.09,0.6633,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,George Pickens,79.5,Over,hardrock,150,-15.82,0.3367,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,9.5,Over,kalshi,-127,-0.98,0.554,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,9.5,Under,kalshi,122,-0.98,0.446,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,9.5,Over,hardrock,-140,-5.03,0.554,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,9.5,Under,hardrock,100,-10.79,0.446,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,10.5,Under,fanatics,100,-4.1,0.4795,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,10.5,Over,pinnacle,-120,-4.57,0.5205,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,10.5,Under,pinnacle,-101,-4.57,0.4795,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,10.5,Over,hardrock,-130,-7.91,0.5205,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,10.5,Under,hardrock,-110,-8.46,0.4795,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,10.5,Over,fanatics,-135,-9.39,0.5205,pinnacle,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,14.5,Over,kalshi,144,-0.97,0.4058,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,14.5,Under,kalshi,-150,-0.97,0.5942,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,14.5,Under,hardrock,-155,-2.25,0.5942,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Javonte Williams,14.5,Over,hardrock,115,-12.74,0.4058,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,89.5,Over,kalshi,-223,-1.08,0.6829,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,89.5,Under,kalshi,212,-1.08,0.3171,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,99.5,Over,kalshi,-163,-1.03,0.6134,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,99.5,Under,kalshi,156,-1.03,0.3866,kalshi,3,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Jaxon Smith-Njigba,119.5,Under,hardrock,-140,-8.36,0.5345,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,29.5,Over,kalshi,178,-1.0,0.3561,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,29.5,Under,kalshi,-186,-1.0,0.6439,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,29.5,Under,hardrock,-220,-6.35,0.6439,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Rashid Shaheed,29.5,Over,hardrock,155,-9.19,0.3561,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,24.5,Over,kalshi,-113,-1.12,0.5246,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,24.5,Under,kalshi,108,-1.12,0.4754,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,24.5,Over,bovada,-120,-3.82,0.5246,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,24.5,Over,hardrock,-125,-5.57,0.5246,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,24.5,Under,hardrock,-110,-9.24,0.4754,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,24.5,Under,bovada,-110,-9.24,0.4754,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,29.5,Over,kalshi,122,-0.98,0.446,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,29.5,Under,kalshi,-127,-0.98,0.554,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,29.5,Over,hardrock,110,-6.33,0.446,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,29.5,Under,hardrock,-155,-8.86,0.554,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,39.5,Over,kalshi,223,-0.92,0.3067,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,39.5,Under,kalshi,-233,-0.92,0.6933,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,39.5,Under,hardrock,-275,-5.47,0.6933,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Ryan Flournoy,39.5,Over,hardrock,190,-11.04,0.3067,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Tory Horton,7.5,Over,pinnacle,-110,-4.55,0.5,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Tory Horton,7.5,Under,pinnacle,-110,-4.55,0.5,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Tory Horton,7.5,Over,underdog,-112,-5.36,0.5,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Tory Horton,7.5,Under,underdog,-112,-5.36,0.5,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Tory Horton,7.5,Over,fanduel,-113,-5.75,0.5,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Tory Horton,7.5,Under,fanduel,-113,-5.75,0.5,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Tory Horton,7.5,Over,hardrock,-115,-6.52,0.5,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Tory Horton,7.5,Under,hardrock,-115,-6.52,0.5,pinnacle,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_reception_yds,Zach Charbonnet,19.5,Over,hardrock,145,-15.14,0.3464,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,AJ Barner,3.5,Under,hardrock,-180,-3.01,0.6235,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,AJ Barner,3.5,Under,fanatics,-205,-7.24,0.6235,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,AJ Barner,3.5,Over,fanatics,145,-7.75,0.3765,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,AJ Barner,3.5,Over,hardrock,130,-13.4,0.3765,kalshi,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Brevyn Spann-Ford,2.5,Over,hardrock,145,-12.75,0.3561,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,CeeDee Lamb,6.5,Over,kalshi,-138,-0.89,0.5747,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,CeeDee Lamb,6.5,Under,kalshi,133,-0.89,0.4253,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,CeeDee Lamb,6.5,Under,hardrock,120,-6.42,0.4253,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,CeeDee Lamb,6.5,Over,hardrock,-165,-7.71,0.5747,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,CeeDee Lamb,8.5,Under,hardrock,-250,-4.39,0.6829,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,George Pickens,4.5,Over,hardrock,-165,-9.35,0.5644,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Javonte Williams,1.5,Over,kalshi,-233,-0.92,0.6933,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Javonte Williams,1.5,Under,kalshi,223,-0.92,0.3067,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Javonte Williams,1.5,Over,hardrock,-275,-5.47,0.6933,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Javonte Williams,1.5,Under,hardrock,190,-11.04,0.3067,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Jaxon Smith-Njigba,7.5,Over,kalshi,-113,-1.07,0.5248,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Jaxon Smith-Njigba,7.5,Under,kalshi,108,-1.17,0.4752,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Jaxon Smith-Njigba,7.5,Under,hardrock,105,-2.59,0.4752,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Jaxon Smith-Njigba,7.5,Under,draftkings,105,-2.59,0.4752,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Jaxon Smith-Njigba,7.5,Under,bovada,105,-2.59,0.4752,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Jaxon Smith-Njigba,7.5,Over,pinnacle,-122,-4.49,0.5248,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Jaxon Smith-Njigba,7.5,Under,pinnacle,101,-4.49,0.4752,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Jaxon Smith-Njigba,7.5,Over,fanatics,-125,-5.53,0.5248,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Jaxon Smith-Njigba,7.5,Under,fanduel,-102,-5.9,0.4752,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Jaxon Smith-Njigba,7.5,Over,fanduel,-130,-7.14,0.5248,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Jaxon Smith-Njigba,7.5,Under,fanatics,-105,-7.23,0.4752,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Jaxon Smith-Njigba,7.5,Over,draftkings,-134,-8.35,0.5248,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Jaxon Smith-Njigba,7.5,Over,hardrock,-135,-8.64,0.5248,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_receptions,Jaxon Smith-Njigba,7.5,Over,bovada,-135,-8.64,0.5248,pinnacle,13,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_longest,Dak Prescott,6.5,Under,hardrock,-125,-4.49,0.5306,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_longest,Dak Prescott,6.5,Under,draftkings,-127,-5.16,0.5306,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_longest,Dak Prescott,6.5,Over,draftkings,-102,-7.04,0.4694,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_longest,Dak Prescott,6.5,Over,hardrock,-105,-8.36,0.4694,bovada,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_reception_yds,Zach Charbonnet,98.5,Under,draftkings,-115,-4.63,0.5101,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_reception_yds,Zach Charbonnet,98.5,Over,bovada,-110,-6.48,0.4899,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_reception_yds,Zach Charbonnet,98.5,Under,bovada,-120,-6.48,0.5101,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_reception_yds,Zach Charbonnet,98.5,Over,draftkings,-111,-6.88,0.4899,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,14.5,Over,kalshi,-163,-1.03,0.6134,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,14.5,Under,kalshi,156,-1.03,0.3866,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,14.5,Under,hardrock,145,-5.28,0.3866,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,14.5,Over,hardrock,-210,-9.45,0.6134,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Emanuel Wilson,24.5,Over,hardrock,125,-10.84,0.3963,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,49.5,Over,hardrock,-195,-5.68,0.6235,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,49.5,Under,hardrock,140,-9.64,0.3765,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,69.5,Over,kalshi,156,-1.03,0.3866,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,69.5,Under,kalshi,-163,-1.03,0.6134,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,69.5,Over,bovada,145,-5.28,0.3866,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,69.5,Under,bovada,-190,-6.38,0.6134,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,69.5,Over,hardrock,140,-7.21,0.3866,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Javonte Williams,69.5,Under,hardrock,-200,-7.99,0.6134,kalshi,5,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,4.5,Over,kalshi,-144,-1.9,0.579,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,4.5,Under,kalshi,133,-1.9,0.421,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,4.5,Under,hardrock,120,-7.37,0.421,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Sam Darnold,4.5,Over,hardrock,-170,-8.05,0.579,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,69.5,Over,hardrock,-185,-5.5,0.6134,kalshi,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,70.5,Over,hardrock,-175,-3.18,0.6161,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,70.5,Over,bovada,-190,-5.96,0.6161,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,70.5,Under,bovada,145,-5.96,0.3839,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,70.5,Under,hardrock,125,-13.63,0.3839,bovada,4,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,79.5,Over,kalshi,-100,-0.97,0.4951,kalshi,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,79.5,Under,kalshi,-104,-0.97,0.5049,kalshi,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,79.5,Under,hardrock,-115,-5.61,0.5049,kalshi,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,79.5,Over,hardrock,-115,-7.43,0.4951,kalshi,7,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,80.5,Over,draftkings,-112,-5.36,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,80.5,Under,draftkings,-112,-5.36,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,80.5,Over,hardrock,-115,-6.52,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,80.5,Over,bovada,-115,-6.52,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,80.5,Under,bovada,-115,-6.52,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,53191,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,player_rush_yds,Zach Charbonnet,80.5,Under,hardrock,-120,-8.33,0.5,bovada,6,7.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_tds,Tommy DeVito,0.5,Under,draftkings,189,1.85,0.3524,kalshi,8,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_tds,Tommy DeVito,0.5,Under,fanduel,172,-4.14,0.3524,kalshi,8,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_tds,Tommy DeVito,0.5,Over,kalshi,-213,-4.84,0.6476,kalshi,8,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_tds,Tommy DeVito,0.5,Under,kalshi,170,-4.84,0.3524,kalshi,8,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_tds,Tommy DeVito,0.5,Under,hardrock,165,-6.6,0.3524,kalshi,8,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_tds,Tommy DeVito,0.5,Over,hardrock,-230,-7.09,0.6476,kalshi,8,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_tds,Tommy DeVito,0.5,Over,fanduel,-235,-7.69,0.6476,kalshi,8,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_tds,Tommy DeVito,0.5,Over,draftkings,-245,-8.81,0.6476,kalshi,8,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,DeMario Douglas,39.5,Under,hardrock,-200,0.02,0.6668,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,DeMario Douglas,39.5,Over,kalshi,186,-4.7,0.3332,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,DeMario Douglas,39.5,Under,kalshi,-233,-4.7,0.6668,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,DeMario Douglas,39.5,Over,hardrock,140,-20.03,0.3332,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Hunter Henry,14.5,Under,hardrock,250,9.0,0.3114,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Hunter Henry,14.5,Over,kalshi,-270,-5.64,0.6886,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Hunter Henry,14.5,Under,kalshi,203,-5.64,0.3114,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Hunter Henry,14.5,Over,hardrock,-375,-12.78,0.6886,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Hunter Henry,19.5,Under,hardrock,160,7.03,0.4116,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Hunter Henry,19.5,Over,kalshi,-170,-6.56,0.5884,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Hunter Henry,19.5,Under,kalshi,127,-6.56,0.4116,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Hunter Henry,19.5,Over,hardrock,-230,-15.58,0.5884,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Hunter Henry,24.5,Under,hardrock,110,5.0,0.5,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Hunter Henry,24.5,Over,kalshi,-117,-7.26,0.5,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Hunter Henry,24.5,Under,kalshi,-117,-7.26,0.5,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Hunter Henry,24.5,Over,hardrock,-150,-16.67,0.5,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Hunter Henry,29.5,Under,hardrock,-130,0.74,0.5694,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Hunter Henry,29.5,Over,kalshi,117,-6.56,0.4306,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Hunter Henry,29.5,Under,kalshi,-156,-6.56,0.5694,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Hunter Henry,29.5,Over,hardrock,-105,-15.93,0.4306,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Rhamondre Stevenson,14.5,Over,kalshi,-138,-2.0,0.5683,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Rhamondre Stevenson,14.5,Under,kalshi,127,-2.0,0.4317,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Rhamondre Stevenson,14.5,Under,hardrock,120,-5.02,0.4317,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Rhamondre Stevenson,14.5,Over,hardrock,-170,-9.75,0.5683,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,9.5,Under,hardrock,240,4.74,0.3081,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,9.5,Over,kalshi,-257,-3.88,0.6919,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,9.5,Under,kalshi,212,-3.88,0.3081,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,9.5,Over,hardrock,-375,-12.36,0.6919,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,14.5,Under,hardrock,160,5.39,0.4053,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,14.5,Over,kalshi,-170,-5.55,0.5947,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,14.5,Under,kalshi,133,-5.55,0.4053,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,14.5,Over,hardrock,-225,-14.11,0.5947,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,19.5,Under,hardrock,105,2.5,0.5,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,19.5,Over,kalshi,-113,-5.75,0.5,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,19.5,Under,kalshi,-113,-5.75,0.5,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,19.5,Over,hardrock,-150,-16.67,0.5,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,24.5,Under,hardrock,-135,1.03,0.5804,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,24.5,Over,kalshi,127,-4.75,0.4196,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,24.5,Under,kalshi,-156,-4.75,0.5804,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,24.5,Over,hardrock,-105,-18.08,0.4196,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,29.5,Under,hardrock,-180,0.18,0.644,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,29.5,Over,kalshi,170,-3.88,0.356,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,29.5,Under,kalshi,-203,-3.88,0.644,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Romeo Doubs,29.5,Over,hardrock,130,-18.12,0.356,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,T.J. Hockenson,39.5,Under,hardrock,130,2.91,0.4474,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,T.J. Hockenson,39.5,Over,kalshi,-138,-4.7,0.5526,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,T.J. Hockenson,39.5,Under,kalshi,113,-4.7,0.4474,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,T.J. Hockenson,39.5,Over,hardrock,-180,-14.04,0.5526,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,T.J. Hockenson,49.5,Under,hardrock,-130,1.06,0.5712,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,T.J. Hockenson,49.5,Over,kalshi,122,-4.8,0.4288,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,T.J. Hockenson,49.5,Under,kalshi,-150,-4.8,0.5712,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,T.J. Hockenson,49.5,Over,hardrock,-105,-16.28,0.4288,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_anytime_td,Jordan Mason,,No,kalshi,-213,-2.93,0.6606,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_anytime_td,Jordan Mason,,Yes,kalshi,186,-2.93,0.3394,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_anytime_td,Jordan Mason,,No,hardrock,-230,-5.22,0.6606,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_anytime_td,Jordan Mason,,Yes,hardrock,160,-11.75,0.3394,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_anytime_td,Justin Jefferson,,No,kalshi,-163,-1.03,0.6134,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_anytime_td,Justin Jefferson,,Yes,kalshi,156,-1.03,0.3866,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_anytime_td,Justin Jefferson,,No,hardrock,-195,-7.2,0.6134,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_anytime_td,Justin Jefferson,,Yes,hardrock,140,-7.21,0.3866,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_anytime_td,Rhamondre Stevenson,,No,kalshi,-133,-1.12,0.5644,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_anytime_td,Rhamondre Stevenson,,Yes,kalshi,127,-1.12,0.4356,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_anytime_td,Rhamondre Stevenson,,No,hardrock,-135,-1.75,0.5644,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_anytime_td,Rhamondre Stevenson,,Yes,hardrock,100,-12.88,0.4356,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_tds,Kirk Cousins,1.5,Over,fanduel,134,-2.42,0.417,kalshi,8,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_tds,Kirk Cousins,1.5,Over,kalshi,133,-2.84,0.417,kalshi,8,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_tds,Kirk Cousins,1.5,Under,kalshi,-150,-2.84,0.583,kalshi,8,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_tds,Kirk Cousins,1.5,Under,draftkings,-151,-3.09,0.583,kalshi,8,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_tds,Kirk Cousins,1.5,Over,hardrock,130,-4.09,0.417,kalshi,8,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_tds,Kirk Cousins,1.5,Under,hardrock,-170,-7.41,0.583,kalshi,8,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_tds,Kirk Cousins,1.5,Over,draftkings,118,-9.09,0.417,kalshi,8,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_tds,Kirk Cousins,1.5,Under,fanduel,-180,-9.31,0.583,kalshi,8,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_yds,Kirk Cousins,199.5,Over,kalshi,-257,-3.88,0.6919,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_yds,Kirk Cousins,199.5,Under,kalshi,212,-3.88,0.3081,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_yds,Kirk Cousins,224.5,Over,kalshi,-138,-4.7,0.5526,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_yds,Kirk Cousins,224.5,Under,kalshi,113,-4.7,0.4474,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_yds,Kirk Cousins,224.5,Under,hardrock,110,-6.04,0.4474,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_yds,Kirk Cousins,224.5,Over,hardrock,-155,-9.09,0.5526,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_yds,Kirk Cousins,249.5,Over,kalshi,138,-1.02,0.4159,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_yds,Kirk Cousins,249.5,Under,kalshi,-144,-1.02,0.5841,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_yds,Kirk Cousins,249.5,Under,hardrock,-165,-6.19,0.5841,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_yds,Kirk Cousins,249.5,Over,hardrock,120,-8.51,0.4159,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_yds,Tommy DeVito,149.5,Over,kalshi,-257,-4.75,0.6857,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_yds,Tommy DeVito,149.5,Under,kalshi,203,-4.75,0.3143,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_yds,Tommy DeVito,174.5,Over,kalshi,-122,-3.82,0.5285,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_yds,Tommy DeVito,174.5,Under,kalshi,104,-3.82,0.4715,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_yds,Tommy DeVito,174.5,Under,hardrock,100,-5.71,0.4715,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_yds,Tommy DeVito,174.5,Over,hardrock,-140,-9.39,0.5285,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_yds,Tommy DeVito,199.5,Over,kalshi,156,-4.81,0.3719,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_pass_yds,Tommy DeVito,199.5,Under,kalshi,-194,-4.81,0.6281,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,DeMario Douglas,19.5,Under,hardrock,165,-1.46,0.3719,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,DeMario Douglas,19.5,Over,kalshi,-194,-4.81,0.6281,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,DeMario Douglas,19.5,Under,kalshi,156,-4.81,0.3719,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,DeMario Douglas,19.5,Over,hardrock,-230,-9.87,0.6281,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,DeMario Douglas,24.5,Under,hardrock,115,-1.51,0.4581,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,DeMario Douglas,24.5,Over,kalshi,-138,-6.54,0.5419,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,DeMario Douglas,24.5,Under,kalshi,104,-6.54,0.4581,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,DeMario Douglas,24.5,Over,hardrock,-165,-12.97,0.5419,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,DeMario Douglas,29.5,Under,hardrock,-110,-0.95,0.5188,kalshi,5,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,DeMario Douglas,29.5,Under,underdog,-112,-1.79,0.5188,kalshi,5,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,DeMario Douglas,29.5,Over,kalshi,-100,-3.77,0.4812,kalshi,5,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,DeMario Douglas,29.5,Under,kalshi,-117,-3.77,0.5188,kalshi,5,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,DeMario Douglas,29.5,Over,underdog,-112,-8.92,0.4812,kalshi,5,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,DeMario Douglas,29.5,Over,hardrock,-120,-11.79,0.4812,kalshi,5,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Eli Raridon,14.5,Over,kalshi,-194,-3.85,0.6344,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Eli Raridon,14.5,Under,kalshi,163,-3.85,0.3656,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Eli Raridon,14.5,Over,hardrock,-210,-6.35,0.6344,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Eli Raridon,14.5,Under,hardrock,150,-8.61,0.3656,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Eli Raridon,19.5,Over,kalshi,-122,-1.87,0.5393,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Eli Raridon,19.5,Under,kalshi,113,-1.87,0.4607,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Eli Raridon,19.5,Under,hardrock,105,-5.55,0.4607,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Eli Raridon,19.5,Over,hardrock,-140,-7.55,0.5393,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Eli Raridon,24.5,Over,kalshi,113,-3.87,0.4513,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Eli Raridon,24.5,Under,kalshi,-133,-3.87,0.5487,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Eli Raridon,24.5,Under,hardrock,-135,-4.48,0.5487,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Eli Raridon,24.5,Over,hardrock,100,-9.74,0.4513,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Eli Raridon,29.5,Over,kalshi,163,-2.97,0.3689,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Eli Raridon,29.5,Under,kalshi,-186,-2.97,0.6311,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Eli Raridon,29.5,Under,hardrock,-190,-3.68,0.6311,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Eli Raridon,29.5,Over,hardrock,135,-13.3,0.3689,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Jordan Addison,24.5,Over,kalshi,-194,-3.85,0.6344,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Jordan Addison,24.5,Under,kalshi,163,-3.85,0.3656,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Jordan Addison,24.5,Over,hardrock,-210,-6.35,0.6344,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Jordan Addison,24.5,Under,hardrock,150,-8.61,0.3656,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Jordan Addison,29.5,Over,kalshi,-138,-3.91,0.5572,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Jordan Addison,29.5,Under,kalshi,117,-3.91,0.4428,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Jordan Addison,29.5,Under,hardrock,115,-4.79,0.4428,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Jordan Addison,29.5,Over,hardrock,-160,-9.46,0.5572,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Jordan Addison,39.5,Under,hardrock,-140,-2.78,0.5671,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Jordan Addison,39.5,Over,kalshi,122,-3.9,0.4329,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Jordan Addison,39.5,Under,kalshi,-144,-3.9,0.5671,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Jordan Addison,39.5,Over,hardrock,100,-13.43,0.4329,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Jordan Addison,49.5,Under,hardrock,-220,-2.12,0.6729,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Jordan Addison,49.5,Over,kalshi,194,-3.83,0.3271,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Jordan Addison,49.5,Under,kalshi,-233,-3.83,0.6729,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Jordan Addison,49.5,Over,hardrock,155,-16.59,0.3271,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Justin Jefferson,59.5,Over,kalshi,-245,-2.97,0.689,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Justin Jefferson,59.5,Under,kalshi,212,-2.97,0.311,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Justin Jefferson,69.5,Over,kalshi,-156,-2.87,0.5919,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Justin Jefferson,69.5,Under,kalshi,138,-2.87,0.4081,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Justin Jefferson,69.5,Over,hardrock,-175,-6.99,0.5919,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Justin Jefferson,69.5,Under,hardrock,125,-8.17,0.4081,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Justin Jefferson,79.5,Over,kalshi,-104,-1.92,0.5,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Justin Jefferson,79.5,Under,kalshi,-104,-1.92,0.5,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Justin Jefferson,79.5,Over,hardrock,-115,-6.52,0.5,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Justin Jefferson,79.5,Under,hardrock,-115,-6.52,0.5,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Justin Jefferson,89.5,Over,kalshi,150,-1.94,0.3922,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Justin Jefferson,89.5,Under,kalshi,-163,-1.94,0.6078,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Justin Jefferson,89.5,Under,hardrock,-170,-3.47,0.6078,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Justin Jefferson,89.5,Over,hardrock,125,-11.74,0.3922,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Justin Jefferson,99.5,Over,kalshi,212,-1.98,0.3142,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Justin Jefferson,99.5,Under,kalshi,-233,-1.98,0.6858,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Mack Hollins,14.5,Under,hardrock,170,-4.84,0.3524,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Mack Hollins,14.5,Over,kalshi,-213,-4.84,0.6476,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Mack Hollins,14.5,Under,kalshi,170,-4.84,0.3524,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Mack Hollins,14.5,Over,hardrock,-250,-9.34,0.6476,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Mack Hollins,19.5,Under,hardrock,115,-2.97,0.4513,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Mack Hollins,19.5,Over,kalshi,-133,-3.87,0.5487,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Mack Hollins,19.5,Under,kalshi,113,-3.87,0.4513,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Mack Hollins,19.5,Over,hardrock,-155,-9.73,0.5487,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Mack Hollins,24.5,Under,hardrock,-125,-4.06,0.533,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Mack Hollins,24.5,Over,kalshi,104,-4.73,0.467,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Mack Hollins,24.5,Under,kalshi,-127,-4.73,0.533,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Mack Hollins,24.5,Over,hardrock,-110,-10.85,0.467,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Mack Hollins,29.5,Under,hardrock,-175,-3.28,0.6155,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Mack Hollins,29.5,Over,kalshi,150,-3.87,0.3845,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Mack Hollins,29.5,Under,kalshi,-178,-3.87,0.6155,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Mack Hollins,29.5,Over,hardrock,125,-13.49,0.3845,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Rhamondre Stevenson,9.5,Over,kalshi,-223,-1.08,0.6829,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Rhamondre Stevenson,9.5,Under,kalshi,212,-1.08,0.3171,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Rhamondre Stevenson,9.5,Under,hardrock,210,-1.71,0.3171,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Rhamondre Stevenson,9.5,Over,hardrock,-325,-10.69,0.6829,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Rhamondre Stevenson,19.5,Over,kalshi,104,-3.82,0.4715,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Rhamondre Stevenson,19.5,Under,kalshi,-122,-3.82,0.5285,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Rhamondre Stevenson,19.5,Over,hardrock,-105,-7.95,0.4715,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Rhamondre Stevenson,19.5,Under,hardrock,-135,-7.99,0.5285,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Rhamondre Stevenson,24.5,Over,kalshi,170,-2.03,0.3629,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Rhamondre Stevenson,24.5,Under,kalshi,-186,-2.03,0.6371,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Rhamondre Stevenson,24.5,Under,hardrock,-210,-5.94,0.6371,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,Rhamondre Stevenson,24.5,Over,hardrock,145,-11.1,0.3629,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,T.J. Hockenson,59.5,Under,hardrock,-220,-0.27,0.6857,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,T.J. Hockenson,59.5,Over,kalshi,203,-4.75,0.3143,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,T.J. Hockenson,59.5,Under,kalshi,-257,-4.75,0.6857,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_reception_yds,T.J. Hockenson,59.5,Over,hardrock,155,-19.84,0.3143,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Corey Kiner,14.5,Under,hardrock,145,-3.4,0.3943,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Corey Kiner,14.5,Over,kalshi,-170,-3.8,0.6057,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Corey Kiner,14.5,Under,kalshi,144,-3.8,0.3943,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Corey Kiner,14.5,Over,hardrock,-210,-10.58,0.6057,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Corey Kiner,19.5,Under,hardrock,-110,-0.77,0.5198,kalshi,6,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Corey Kiner,19.5,Over,kalshi,104,-2.03,0.4802,kalshi,6,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Corey Kiner,19.5,Under,kalshi,-113,-2.03,0.5198,kalshi,6,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Corey Kiner,19.5,Under,fanduel,-114,-2.43,0.5198,kalshi,6,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Corey Kiner,19.5,Over,fanduel,-114,-9.85,0.4802,kalshi,6,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Corey Kiner,19.5,Over,hardrock,-120,-11.95,0.4802,kalshi,6,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Corey Kiner,24.5,Over,kalshi,150,-2.88,0.3885,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Corey Kiner,24.5,Under,kalshi,-170,-2.88,0.6115,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Corey Kiner,24.5,Under,hardrock,-180,-4.88,0.6115,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Corey Kiner,24.5,Over,hardrock,130,-10.65,0.3885,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Corey Kiner,29.5,Over,kalshi,212,-2.97,0.311,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Corey Kiner,29.5,Under,kalshi,-245,-2.97,0.689,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Corey Kiner,29.5,Under,hardrock,-275,-6.04,0.689,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Corey Kiner,29.5,Over,hardrock,190,-9.82,0.311,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Jordan Mason,39.5,Over,kalshi,-163,-3.84,0.596,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Jordan Mason,39.5,Under,kalshi,138,-3.84,0.404,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Jordan Mason,39.5,Under,hardrock,130,-7.07,0.404,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Jordan Mason,39.5,Over,hardrock,-190,-9.04,0.596,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Jordan Mason,49.5,Over,kalshi,117,-1.99,0.4517,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Jordan Mason,49.5,Under,kalshi,-127,-1.99,0.5483,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Jordan Mason,49.5,Under,hardrock,-135,-4.55,0.5483,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Jordan Mason,49.5,Over,hardrock,100,-9.67,0.4517,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Jordan Mason,59.5,Over,kalshi,186,-3.85,0.3362,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Jordan Mason,59.5,Under,kalshi,-223,-3.85,0.6638,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Jordan Mason,59.5,Under,hardrock,-230,-4.76,0.6638,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Jordan Mason,59.5,Over,hardrock,165,-10.91,0.3362,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Rhamondre Stevenson,39.5,Over,kalshi,-245,-3.86,0.6827,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Rhamondre Stevenson,39.5,Under,kalshi,203,-3.86,0.3173,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Rhamondre Stevenson,39.5,Over,hardrock,-275,-6.9,0.6827,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Rhamondre Stevenson,39.5,Under,hardrock,190,-7.99,0.3173,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Rhamondre Stevenson,49.5,Under,hardrock,105,-4.26,0.467,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Rhamondre Stevenson,49.5,Over,kalshi,-127,-4.73,0.533,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Rhamondre Stevenson,49.5,Under,kalshi,104,-4.73,0.467,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Rhamondre Stevenson,49.5,Over,hardrock,-150,-11.17,0.533,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Rhamondre Stevenson,59.5,Under,hardrock,-160,-3.99,0.5908,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Rhamondre Stevenson,59.5,Over,kalshi,133,-4.67,0.4092,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Rhamondre Stevenson,59.5,Under,kalshi,-163,-4.67,0.5908,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Rhamondre Stevenson,59.5,Over,hardrock,115,-12.03,0.4092,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Rhamondre Stevenson,69.5,Over,kalshi,212,-5.73,0.3022,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Rhamondre Stevenson,69.5,Under,kalshi,-285,-5.73,0.6978,kalshi,3,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Tommy DeVito,9.5,Over,kalshi,-213,-1.04,0.6734,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Tommy DeVito,9.5,Under,kalshi,203,-1.04,0.3266,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Tommy DeVito,9.5,Over,hardrock,-250,-5.72,0.6734,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Tommy DeVito,9.5,Under,hardrock,175,-10.19,0.3266,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Tommy DeVito,14.5,Over,kalshi,-113,-1.12,0.5246,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Tommy DeVito,14.5,Under,kalshi,108,-1.12,0.4754,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Tommy DeVito,14.5,Under,hardrock,-105,-7.18,0.4754,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Tommy DeVito,14.5,Over,hardrock,-135,-8.68,0.5246,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Tommy DeVito,19.5,Over,kalshi,150,-0.93,0.3963,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Tommy DeVito,19.5,Under,kalshi,-156,-0.93,0.6037,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Tommy DeVito,19.5,Under,hardrock,-175,-5.13,0.6037,kalshi,4,79.5
+2026-12-07T17:43:48Z,football_nfl,918901,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,player_rush_yds,Tommy DeVito,19.5,Over,hardrock,125,-10.84,0.3963,kalshi,4,79.5
