@@ -176,3 +176,16 @@ event_id,sport,home,away,commence_time,first_seen
 909613,football_nfl,Pittsburgh Steelers,Houston Texans,2026-12-07T01:20:00Z,2026-12-01T08:00:36Z
 53191,football_nfl,Seattle Seahawks,Dallas Cowboys,2026-12-08T01:15:00Z,2026-12-02T09:37:38Z
 918901,football_nfl,New England Patriots,Minnesota Vikings,2026-12-11T01:15:00Z,2026-12-05T04:56:17Z
+53192,football_nfl,Washington Commanders,Houston Texans,2026-12-13T18:00:00Z,2026-12-08T05:51:43Z
+925939,football_nfl,Cincinnati Bengals,Kansas City Chiefs,2026-12-13T18:00:00Z,2026-12-08T05:51:43Z
+931655,football_nfl,Baltimore Ravens,Tampa Bay Buccaneers,2026-12-13T18:00:00Z,2026-12-08T05:51:43Z
+931671,football_nfl,Carolina Panthers,New Orleans Saints,2026-12-13T18:00:00Z,2026-12-08T05:51:43Z
+931662,football_nfl,Cleveland Browns,Atlanta Falcons,2026-12-13T18:00:00Z,2026-12-08T05:51:43Z
+931670,football_nfl,Philadelphia Eagles,Indianapolis Colts,2026-12-13T18:00:00Z,2026-12-08T05:51:43Z
+931676,football_nfl,Detroit Lions,Tennessee Titans,2026-12-13T18:00:00Z,2026-12-08T05:51:43Z
+53193,football_nfl,Miami Dolphins,Chicago Bears,2026-12-13T18:00:00Z,2026-12-08T05:51:43Z
+931663,football_nfl,New York Jets,Denver Broncos,2026-12-13T18:00:00Z,2026-12-08T05:51:43Z
+931677,football_nfl,Las Vegas Raiders,Los Angeles Chargers,2026-12-13T21:05:00Z,2026-12-08T05:51:43Z
+925219,football_nfl,Seattle Seahawks,New York Giants,2026-12-13T21:25:00Z,2026-12-08T05:51:43Z
+53194,football_nfl,San Francisco 49ers,Los Angeles Rams,2026-12-13T21:25:00Z,2026-12-08T05:51:43Z
+925970,football_nfl,Green Bay Packers,Buffalo Bills,2026-12-14T01:20:00Z,2026-12-08T05:51:43Z
