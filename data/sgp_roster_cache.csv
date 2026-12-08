@@ -23,15 +23,15 @@ season,week,team,position,full_name,football_name,status
 2026,10,LA,LS,Jake McQuaide,Jake,ACT
 2026,13,LAC,LS,Josh Harris,Josh,ACT
 2026,5,MIN,P,Johnny Hekker,Johnny,CUT
-2026,13,CHI,QB,Case Keenum,Case,ACT
+2026,13,CHI,QB,Case Keenum,Case,INA
 2026,13,DET,LB,Bobby Wagner,Bobby,DEV
-2026,13,GB,OL,Kevin Zeitler,Kevin,ACT
+2026,13,GB,OL,Kevin Zeitler,Kevin,INA
 2026,13,KC,K,Justin Tucker,Justin,ACT
 2026,13,MIN,QB,Kirk Cousins,Kirk,ACT
 2026,9,LV,QB,Kirk Cousins,Kirk,ACT
 2026,13,MIN,DB,Harrison Smith,Harrison,ACT
 2026,12,NYJ,LB,Demario Davis,Demario,ACT
-2026,13,NE,OL,Greg Van Roten,Greg,ACT
+2026,13,NE,OL,Greg Van Roten,Greg,CUT
 2026,13,DAL,P,Bryan Anger,Bryan,ACT
 2026,13,MIN,LS,Andrew DePaola,Andrew,ACT
 2026,13,LA,K,Brandon McManus,Brandon,ACT
@@ -46,7 +46,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,SF,WR,Keenan Allen,Keenan,ACT
 2026,13,LAC,DB,Tony Jefferson,Tony,ACT
 2026,13,KC,TE,Travis Kelce,Travis,ACT
-2026,13,PHI,OL,Lane Johnson,Lane,ACT
+2026,13,PHI,OL,Lane Johnson,Lane,INA
 2026,12,NYJ,QB,Geno Smith,Geno,ACT
 2026,13,KC,LS,James Winchester,James,ACT
 2026,13,ARI,LS,Casey Kreiter,Casey,ACT
@@ -73,7 +73,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,NYG,QB,Jameis Winston,Jameis,ACT
 2026,13,BUF,LB,Shaq Thompson,Shaq,DEV
 2026,13,LA,LB,Eric Kendricks,Eric,DEV
-2026,13,HOU,DL,Danielle Hunter,Danielle,ACT
+2026,13,HOU,DL,Danielle Hunter,Danielle,INA
 2026,13,ATL,LB,Za'Darius Smith,Za'Darius,ACT
 2026,13,CHI,DL,Grady Jarrett,Grady,ACT
 2026,13,WAS,WR,Stefon Diggs,Stefon,ACT
@@ -86,14 +86,14 @@ season,week,team,position,full_name,football_name,status
 2026,13,SEA,DL,Leonard Williams,Leonard,ACT
 2026,13,TB,DL,Rakeem Nunez-Roches,Rakeem,ACT
 2026,13,SEA,LB,Dante Fowler Jr.,Dante,ACT
-2026,13,MIA,P,Bradley Pinion,Bradley,ACT
+2026,13,MIA,P,Bradley Pinion,Bradley,INA
 2026,13,HOU,OL,Trent Brown,Trenton,ACT
 2026,13,LAC,LB,Denzel Perryman,Denzel,ACT
 2026,13,JAX,RB,Ameer Abdullah,Ameer,ACT
-2026,13,LAC,LB,Bud Dupree,Bud,ACT
+2026,13,LAC,LB,Bud Dupree,Bud,INA
 2026,13,JAX,DL,Arik Armstead,Arik,ACT
 2026,9,LV,WR,Phillip Dorsett,Phillip,CUT
-2026,13,ARI,WR,Phillip Dorsett,Phillip,DEV
+2026,13,ARI,WR,Phillip Dorsett,Phillip,ACT
 2026,1,WAS,OL,D.J. Humphries,D.J.,CUT
 2026,13,LA,LS,Joe Cardona,Joe,ACT
 2026,3,DAL,OL,Laken Tomlinson,Laken,DEV
@@ -118,7 +118,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,CHI,WR,Kalif Raymond,Kalif,ACT
 2026,13,BUF,LS,Reid Ferguson,Reid,ACT
 2026,13,DEN,K,Wil Lutz,Wil,ACT
-2026,13,PHI,DB,Jonathan Jones,Jonathan,ACT
+2026,13,PHI,DB,Jonathan Jones,Jonathan,INA
 2026,13,NYG,DL,Roy Robertson-Harris,Roy,RES
 2026,13,SF,OL,Jake Brendel,Jake,ACT
 2026,13,HOU,K,Ka'imi Fairbairn,Ka'imi,ACT
@@ -133,7 +133,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,TB,DL,A'Shawn Robinson,A'Shawn,ACT
 2026,13,MIN,RB,C.J. Ham,C.J.,RET
 2026,13,TB,P,Riley Dixon,Riley,ACT
-2026,13,MIN,QB,Carson Wentz,Carson,ACT
+2026,13,MIN,QB,Carson Wentz,Carson,INA
 2026,12,IND,WR,Laquon Treadwell,Laquon,ACT
 2026,13,ARI,OL,Isaac Seumalo,Isaac,ACT
 2026,12,BAL,OL,Ronnie Stanley,Ronnie,ACT
@@ -216,7 +216,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,TEN,DL,Solomon Thomas,Solomon,ACT
 2026,13,MIN,LB,Jamal Adams,Jamal,RES
 2026,13,KC,QB,Patrick Mahomes,Patrick,ACT
-2026,13,CLE,DL,Derek Barnett,Derek,ACT
+2026,13,CLE,DL,Derek Barnett,Derek,INA
 2026,13,DAL,DB,Malik Hooker,Malik,ACT
 2026,13,DEN,TE,Evan Engram,Evan,ACT
 2026,13,BUF,DB,Tre'Davious White,Tre'Davious,DEV
@@ -254,7 +254,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,MIN,OL,Brian O'Neill,Brian,ACT
 2026,13,SEA,P,Michael Dickson,Michael,ACT
 2026,7,NO,K,Daniel Carlson,Daniel,ACT
-2026,13,MIA,K,Daniel Carlson,Daniel,DEV
+2026,13,MIA,K,Daniel Carlson,Daniel,ACT
 2026,13,LAC,P,J.K. Scott,J.K.,ACT
 2026,13,TEN,DL,Jacob Martin,Jake,ACT
 2026,13,SF,K,Eddy Pineiro,Eddy,ACT
@@ -280,7 +280,7 @@ season,week,team,position,full_name,football_name,status
 2026,4,CHI,DL,Marcus Davenport,Marcus,ACT
 2026,13,DEN,WR,Courtland Sutton,Courtland,ACT
 2026,13,SEA,LB,Uchenna Nwosu,Uchenna,ACT
-2026,13,PHI,TE,Dallas Goedert,Dallas,ACT
+2026,13,PHI,TE,Dallas Goedert,Dallas,INA
 2026,13,HOU,DB,M.J. Stewart,M.J.,ACT
 2026,13,LAC,DB,Donte Jackson,Donte,ACT
 2026,13,TEN,DB,Isaiah Oliver,Isaiah,ACT
@@ -297,7 +297,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,KC,WR,Justin Watson,Justin,DEV
 2026,13,SF,DB,Siran Neal,Siran,ACT
 2026,13,WAS,DL,Tim Settle,Tim,ACT
-2026,13,HOU,OL,Wyatt Teller,Wyatt,ACT
+2026,13,HOU,OL,Wyatt Teller,Wyatt,INA
 2026,1,CHI,WR,Ray-Ray McCloud,Ray-Ray,RES
 2026,13,JAX,LB,Foyesade Oluokun,Foyesade,ACT
 2026,2,JAX,LB,Foye Oluokun,Foyesade,ACT
@@ -307,13 +307,13 @@ season,week,team,position,full_name,football_name,status
 2026,13,PHI,OL,Jordan Mailata,Jordan,ACT
 2026,13,GB,LB,Zaire Franklin,Zaire,ACT
 2026,13,JAX,P,Logan Cooke,Logan,ACT
-2026,13,CIN,DB,Jalen Davis,Jalen,ACT
+2026,13,CIN,DB,Jalen Davis,Jalen,INA
 2026,13,WAS,DB,Jeremy Reaves,Jeremy,ACT
 2026,13,JAX,LB,Dennis Gardeck,Dennis,ACT
 2026,12,IND,DB,Jonathan Owens,Jonathan,ACT
 2026,13,BUF,WR,Trent Sherfield,Trent,DEV
 2026,10,MIN,DB,Tavierre Thomas,Tavierre,DEV
-2026,13,NYG,DB,Tavierre Thomas,Tavierre,ACT
+2026,13,NYG,DB,Tavierre Thomas,Tavierre,INA
 2026,13,HOU,OL,Evan Brown,Evan,ACT
 2026,13,WAS,OL,Trent Scott,Trenton,DEV
 2026,12,IND,DB,Charvarius Ward,Charvarius,INA
@@ -331,12 +331,12 @@ season,week,team,position,full_name,football_name,status
 2026,12,BAL,TE,Mark Andrews,Mark,ACT
 2026,13,CIN,LB,Oren Burks,Oren,RES
 2026,12,LV,OL,Kolton Miller,Kolton,ACT
-2026,13,NO,DL,Nathan Shepherd,Nathan,ACT
+2026,13,NO,DL,Nathan Shepherd,Nathan,INA
 2026,12,NYJ,OL,Chukwuma Okorafor,Chukwuma,ACT
 2026,13,PIT,QB,Mason Rudolph,Mason,ACT
 2026,13,TB,DL,Vita Vea,Vita,ACT
 2026,13,SF,WR,Christian Kirk,Christian,RES
-2026,13,NE,DB,Carlton Davis III,Carlton,ACT
+2026,13,NE,DB,Carlton Davis III,Carlton,INA
 2026,13,MIA,LB,Ronnie Harrison,Ronnie,RES
 2026,11,WAS,DB,Isaac Yiadom,Isaac,CUT
 2026,13,CHI,DB,Isaac Yiadom,Isaac,DEV
@@ -348,17 +348,17 @@ season,week,team,position,full_name,football_name,status
 2026,12,BAL,TE,Durham Smythe,Durham,RES
 2026,13,CIN,DL,B.J. Hill,B.J.,ACT
 2026,13,ATL,LB,Josh Woods,Josh,ACT
-2026,13,TEN,DL,John Franklin-Myers,John,ACT
+2026,13,TEN,DL,John Franklin-Myers,John,INA
 2026,13,SF,DL,Ogbo Okoronkwo,Ogbonnia,DEV
 2026,13,PIT,DL,Sebastian Joseph-Day,Sebastian,RES
 2026,13,SF,LB,Fred Warner,Fred,ACT
-2026,13,JAX,OL,Geron Christian,Geron,DEV
+2026,13,JAX,OL,Geron Christian,Geron,ACT
 2026,12,IND,DL,Arden Key,Arden,ACT
 2026,13,BUF,WR,DJ Moore,D.J.,ACT
 2026,13,NE,LB,Harold Landry III,Harold,RES
 2026,13,CIN,TE,Mike Gesicki,Mike,ACT
 2026,13,BUF,LB,Bradley Chubb,Bradley,ACT
-2026,13,HOU,OL,Braden Smith,Braden,ACT
+2026,13,HOU,OL,Braden Smith,Braden,INA
 2026,13,TEN,WR,Calvin Ridley,Calvin,ACT
 2026,13,ATL,DB,Mike Hughes,Mike,ACT
 2026,13,PHI,RB,Saquon Barkley,Saquon,ACT
@@ -388,7 +388,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,SF,LB,Dre Greenlaw,Dre,ACT
 2026,13,HOU,LB,E.J. Speed,E.J.,RES
 2026,13,TB,OL,Justin Skule,Justin,ACT
-2026,13,PHI,DB,Marcus Epps,Marcus,ACT
+2026,13,PHI,DB,Marcus Epps,Marcus,INA
 2026,12,NYJ,DL,Quinton Bell,Quinton,DEV
 2026,1,BUF,LB,Demetrius Flannigan-Fowles,Demetrius,RES
 2026,12,IND,WR,Ashton Dulin,Ashton,ACT
@@ -398,7 +398,7 @@ season,week,team,position,full_name,football_name,status
 2026,12,IND,WR,D.J. Montgomery,D.J.,RES
 2026,13,JAX,OL,Sam Mustipher,Sam,RES
 2026,4,MIN,DL,Jonathan Harris,Jonathan,CUT
-2026,13,LAC,QB,Jake Browning,Jake,ACT
+2026,13,LAC,QB,Jake Browning,Jake,INA
 2026,13,JAX,OL,Patrick Mekari,Patrick,ACT
 2026,13,GB,LS,Matthew Orzech,Matt,ACT
 2026,13,LAC,RB,Alec Ingold,Alec,RES
@@ -443,12 +443,12 @@ season,week,team,position,full_name,football_name,status
 2026,12,LV,K,Matt Gay,Matt,ACT
 2026,12,BAL,DB,Amani Oruwariye,Amani,DEV
 2026,13,MIN,LB,Andrew Van Ginkel,Andrew,ACT
-2026,13,MIN,LB,Blake Cashman,Blake,ACT
+2026,13,MIN,LB,Blake Cashman,Blake,INA
 2026,13,CAR,DB,Mike Jackson,Michael,ACT
 2026,13,WAS,DL,Byron Cowart,Byron,DEV
 2026,13,WAS,DL,Charles Omenihu,Charles,ACT
 2026,13,ATL,P,Jake Bailey,Jake,ACT
-2026,13,TB,QB,Easton Stick,Easton,ACT
+2026,13,TB,QB,Easton Stick,Easton,INA
 2026,13,PIT,LB,Cole Holcomb,Cole,ACT
 2026,13,ARI,QB,Gardner Minshew,Gardner,RES
 2026,13,CHI,WR,Scott Miller,Scott,DEV
@@ -464,7 +464,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,ARI,DB,Andrew Wingard,Andrew,RES
 2026,13,CHI,LB,T.J. Edwards,T.J.,ACT
 2026,13,NO,LB,Carl Granderson,Carl,ACT
-2026,13,DEN,WR,Lil'Jordan Humphrey,Lil'Jordan,ACT
+2026,13,DEN,WR,Lil'Jordan Humphrey,Lil'Jordan,INA
 2026,12,BAL,LS,Nick Moore,Nick,ACT
 2026,13,WAS,DL,Shy Tuttle,Shy,ACT
 2026,13,SF,LB,Luke Gifford,Luke,ACT
@@ -499,7 +499,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,DEN,DL,Khalen Saunders,Khalen,DEV
 2026,13,WAS,WR,Terry McLaurin,Terry,RES
 2026,9,PHI,WR,Marquise Brown,Marquise,ACT
-2026,13,DEN,DB,Taylor Rapp,Taylor,ACT
+2026,13,DEN,DB,Taylor Rapp,Taylor,INA
 2026,13,LA,DB,David Long,David,DEV
 2026,7,NO,DB,David Long,David,RES
 2026,13,BUF,DL,Greg Gaines,Greg,ACT
@@ -531,7 +531,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,NYG,LB,Brian Burns,Brian,RES
 2026,13,SF,DL,Nick Bosa,Nick,ACT
 2026,13,DAL,DL,Quinnen Williams,Quinnen,ACT
-2026,13,SF,WR,Deebo Samuel Sr.,Deebo,ACT
+2026,13,SF,WR,Deebo Samuel Sr.,Deebo,INA
 2026,6,SF,OL,Brett Toth,Brett,RES
 2026,11,IND,LS,Jacob Bobenmoyer,Jacob,DEV
 2026,8,JAX,LS,Jacob Bobenmoyer,Jacob,DEV
@@ -590,7 +590,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,LAC,DL,Teair Tart,Teair,ACT
 2026,12,IND,WR,Nick Westbrook-Ikhine,Nick,ACT
 2026,13,NE,RB,Reggie Gilliam,Reggie,ACT
-2026,13,PHI,LB,A.J. Epenesa,A.J.,ACT
+2026,13,PHI,LB,A.J. Epenesa,A.J.,INA
 2026,13,NO,LB,Anfernee Jennings,Anfernee,ACT
 2026,12,IND,OL,Charlie Heck,Charlie,CUT
 2026,13,NE,OL,Mike Onwenu,Michael,RES
@@ -600,7 +600,7 @@ season,week,team,position,full_name,football_name,status
 2026,12,BAL,OL,Danny Pinter,Danny,RES
 2026,13,CAR,DL,Derrick Brown,Derrick,ACT
 2026,13,DEN,DB,Brandon Jones,Brandon,ACT
-2026,13,MIN,DB,Isaiah Rodgers,Isaiah,ACT
+2026,13,MIN,DB,Isaiah Rodgers,Isaiah,INA
 2026,12,IND,RB,Jonathan Taylor,Jonathan,ACT
 2026,13,PHI,LB,Jonathan Greenard,Jonathan,ACT
 2026,13,CIN,DB,Kyle Dugger,Kyle,ACT
@@ -610,7 +610,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,HOU,DB,Bryce Hall,Bryce,DEV
 2026,13,LA,TE,Colby Parkinson,Colby,ACT
 2026,13,NYG,OL,Jon Runyan,Jon,ACT
-2026,13,MIA,OL,Austin Jackson,Austin,ACT
+2026,13,MIA,OL,Austin Jackson,Austin,INA
 2026,1,CLE,DL,Julian Okwara,Julian,CUT
 2026,13,PIT,WR,Michael Pittman,Michael,ACT
 2026,13,NO,DB,Julian Blackmon,Julian,ACT
@@ -623,7 +623,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,JAX,DL,DaVon Hamilton,Davon,RES
 2026,13,GB,QB,Jordan Love,Jordan,ACT
 2026,12,CAR,RB,AJ Dillon,A.J.,CUT
-2026,13,PHI,RB,AJ Dillon,A.J.,DEV
+2026,13,PHI,RB,AJ Dillon,A.J.,ACT
 2026,7,TEN,DL,Jordan Elliott,Jordan,CUT
 2026,13,ARI,OL,Jedrick Wills,Jedrick,ACT
 2026,4,BUF,OL,Jedrick Wills,Jedrick,DEV
@@ -633,10 +633,10 @@ season,week,team,position,full_name,football_name,status
 2026,13,NYG,LB,Malik Harrison,Malik,ACT
 2026,13,ATL,DB,C.J. Henderson,C.J.,ACT
 2026,13,CLE,DB,Grant Delpit,Grant,ACT
-2026,13,GB,OL,Mekhi Becton,Mekhi,ACT
+2026,13,GB,OL,Mekhi Becton,Mekhi,INA
 2026,13,ATL,DB,A.J. Terrell,A.J.,ACT
 2026,13,WAS,LB,K'Lavon Chaisson,K'Lavon,ACT
-2026,13,CLE,DB,Noah Igbinoghene,Noah,ACT
+2026,13,CLE,DB,Noah Igbinoghene,Noah,INA
 2026,13,CHI,TE,Cole Kmet,Cole,RES
 2026,13,CHI,DB,Jaylon Johnson,Jaylon,ACT
 2026,12,LV,DB,Jeremy Chinn,Jeremy,ACT
@@ -668,8 +668,8 @@ season,week,team,position,full_name,football_name,status
 2026,13,CHI,DL,James Lynch,James,ACT
 2026,13,LAC,LB,Troy Dye,Troy,ACT
 2026,13,LA,OL,Kevin Dotson,Kevin,ACT
-2026,13,SF,DL,Khalid Kareem,Khalid,ACT
-2026,13,TEN,WR,K.J. Osborn,K.J.,DEV
+2026,13,SF,DL,Khalid Kareem,Khalid,INA
+2026,13,TEN,WR,K.J. Osborn,K.J.,ACT
 2026,13,MIN,OL,Blake Brandel,Blake,ACT
 2026,13,MIN,DB,Josh Metellus,Josh,ACT
 2026,13,LA,DB,Kam Curl,Kamren,ACT
@@ -678,15 +678,15 @@ season,week,team,position,full_name,football_name,status
 2026,13,CAR,DB,Isaiah Simmons,Isaiah,RES
 2026,13,DAL,WR,CeeDee Lamb,CeeDee,ACT
 2026,13,SEA,DB,Trevon Diggs,Trevon,ACT
-2026,13,MIA,LB,Willie Gay Jr.,Willie,ACT
+2026,13,MIA,LB,Willie Gay Jr.,Willie,INA
 2026,13,SEA,OL,Josh Jones,Josh,ACT
 2026,13,CHI,DL,Neville Gallimore,Neville,ACT
 2026,12,BAL,OL,John Simpson,John,ACT
 2026,13,PHI,DL,Leki Fotu,Leki,DEV
 2026,13,KC,DB,L'Jarius Sneed,L'Jarius,RES
-2026,13,WAS,DB,Amik Robertson,Amik,ACT
+2026,13,WAS,DB,Amik Robertson,Amik,INA
 2026,13,LAC,OL,Tyler Biadasz,Tyler,RES
-2026,13,BUF,LB,Michael Danna,Michael,ACT
+2026,13,BUF,LB,Michael Danna,Michael,INA
 2026,13,KC,DB,Alohi Gilman,Alohi,ACT
 2026,13,NYG,OL,Andrew Thomas,Andrew,ACT
 2026,13,MIA,WR,Jalen Reagor,Jalen,ACT
@@ -701,13 +701,13 @@ season,week,team,position,full_name,football_name,status
 2026,13,CLE,WR,Jerry Jeudy,Jerry,ACT
 2026,13,NO,OL,Cesar Ruiz,Cesar,ACT
 2026,13,MIA,LB,Jordyn Brooks,Jordyn,ACT
-2026,13,CIN,WR,Tee Higgins,Tee,ACT
-2026,13,TB,DB,Antoine Winfield Jr.,Antoine,ACT
+2026,13,CIN,WR,Tee Higgins,Tee,INA
+2026,13,TB,DB,Antoine Winfield Jr.,Antoine,INA
 2026,13,WAS,WR,Van Jefferson,Van,ACT
 2026,13,KC,DB,Kristian Fulton,Kristian,ACT
 2026,13,CAR,OL,Damien Lewis,Damien,ACT
 2026,13,PHI,LB,Zack Baun,Zack,RES
-2026,13,TEN,DB,Terrell Burgess,Terrell,ACT
+2026,13,TEN,DB,Terrell Burgess,Terrell,INA
 2026,13,DEN,TE,Adam Trautman,Adam,ACT
 2026,1,LV,TE,Albert Okwuegbunam,Albert,DEV
 2026,13,MIN,RB,DeeJay Dallas,DeeJay,ACT
@@ -728,7 +728,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,PHI,DB,Michael Carter II,Michael,ACT
 2026,12,NYG,DB,Jason Pinnock,Jason,INA
 2026,13,GB,DB,Jason Pinnock,Jason,DEV
-2026,13,PIT,DB,Brandin Echols,Brandin,ACT
+2026,13,PIT,DB,Brandin Echols,Brandin,INA
 2026,13,ARI,TE,Kenny Yeboah,Kenny,CUT
 2026,12,TEN,LB,Milo Eifler,Milo,CUT
 2026,2,NE,TE,Shane Zylstra,Shane,CUT
@@ -763,8 +763,8 @@ season,week,team,position,full_name,football_name,status
 2026,12,NYJ,OL,Josh Myers,Josh,ACT
 2026,13,KC,OL,Creed Humphrey,Creed,ACT
 2026,13,DET,DL,Alim McNeill,Alim,ACT
-2026,13,GB,DB,Benjamin St-Juste,Benjamin,ACT
-2026,13,WAS,WR,Dyami Brown,Dyami,RES
+2026,13,GB,DB,Benjamin St-Juste,Benjamin,INA
+2026,13,WAS,WR,Dyami Brown,Dyami,ACT
 2026,13,WAS,TE,John Bates,John,ACT
 2026,12,IND,DB,Camryn Bynum,Camryn,ACT
 2026,13,CLE,WR,Tylan Wallace,Tylan,ACT
@@ -795,7 +795,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,HOU,DL,Naquan Jones,Naquan,ACT
 2026,7,SF,DL,Naquan Jones,Naquan,DEV
 2026,2,MIN,DL,Naquan Jones,Naquan,DEV
-2026,13,HOU,LB,Caleb Johnson,Caleb,DEV
+2026,13,HOU,LB,Caleb Johnson,Caleb,ACT
 2026,13,CLE,DL,Sam Kamara,Sam,ACT
 2026,13,ATL,LB,Charles Snowden,Charles,ACT
 2026,6,WAS,DL,Charles Snowden,Charles,DEV
@@ -835,14 +835,14 @@ season,week,team,position,full_name,football_name,status
 2026,13,PIT,WR,Ben Skowronek,Ben,RES
 2026,13,TEN,OL,James Hudson,James,ACT
 2026,13,NO,LB,Chris Rumph II,Chris,ACT
-2026,13,TEN,OL,Dan Moore Jr.,Dan,ACT
+2026,13,TEN,OL,Dan Moore Jr.,Dan,INA
 2026,13,CHI,LB,Buddy Johnson,Buddy,DEV
 2026,13,SF,DB,Nate Hobbs,Nate,ACT
 2026,1,WAS,DB,Joshuah Bledsoe,Joshuah,CUT
 2026,13,DEN,DB,Pat Surtain II,Patrick,ACT
 2026,13,NE,RB,Rhamondre Stevenson,Rhamondre,ACT
 2026,13,TEN,TE,Kylen Granson,Kylen,ACT
-2026,13,DEN,QB,Sam Ehlinger,Sam,ACT
+2026,13,DEN,QB,Sam Ehlinger,Sam,INA
 2026,13,DET,OL,Penei Sewell,Penei,ACT
 2026,13,HOU,DL,Tommy Togiai,Tommy,ACT
 2026,13,CAR,DB,Marco Wilson,Marco,ACT
@@ -887,7 +887,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,CLE,OL,Teven Jenkins,Teven,RES
 2026,13,DET,DL,Levi Onwuzurike,Levi,ACT
 2026,6,WAS,DB,Darren Hall,Darren,DEV
-2026,13,ATL,DB,Darren Hall,Darren,DEV
+2026,13,ATL,DB,Darren Hall,Darren,INA
 2026,13,DEN,WR,Michael Bandy,Michael,DEV
 2026,13,CAR,DB,Tre'von Moehrig,Tre'von,ACT
 2026,13,DET,WR,Amon-Ra St. Brown,Amon-Ra,ACT
@@ -903,7 +903,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,BUF,OL,Spencer Brown,Spencer,ACT
 2026,13,NE,OL,Alijah Vera-Tucker,Alijah,ACT
 2026,13,PHI,WR,Elijah Moore,Elijah,ACT
-2026,13,NE,DL,Christian Barmore,Christian,ACT
+2026,13,NE,DL,Christian Barmore,Christian,INA
 2026,13,NYG,DL,Chauncey Golston,Chauncey,RES
 2026,4,CLE,OL,Kendrick Green,Kendrick,CUT
 2026,13,NYG,OL,Kendrick Green,Kendrick,DEV
@@ -913,7 +913,7 @@ season,week,team,position,full_name,football_name,status
 2026,12,NYJ,DB,Brandon Stephens,Brandon,ACT
 2026,13,BUF,WR,Josh Palmer,Josh,RES
 2026,12,LV,DL,Malcolm Koonce,Malcolm,ACT
-2026,13,ATL,LB,Divine Deablo,Divine,ACT
+2026,13,ATL,LB,Divine Deablo,Divine,RES
 2026,13,LAC,DB,Elijah Molden,Elijah,ACT
 2026,13,TB,DB,Ifeatu Melifonwu,Ifeatu,ACT
 2026,13,SEA,LB,Ernest Jones,Ernest,ACT
@@ -976,7 +976,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,ARI,DB,Joey Blount,Joey,RES
 2026,13,TEN,DB,Tony Adams,Tony,ACT
 2026,13,SEA,WR,Irvin Charles,Irvin,ACT
-2026,13,ARI,RB,Bam Knight,Bam,ACT
+2026,13,ARI,RB,Bam Knight,Bam,INA
 2026,4,CAR,LB,Jeremiah Moon,Jeremiah,DEV
 2026,12,MIN,LB,Josh Ross,Josh,TRD
 2026,8,SEA,LB,Josh Ross,Josh,CUT
@@ -1014,7 +1014,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,DAL,WR,George Pickens,George,ACT
 2026,13,BUF,RB,James Cook,James,ACT
 2026,13,DEN,LB,Nik Bonitto,Nik,ACT
-2026,13,NO,DB,Martin Emerson,Martin,ACT
+2026,13,NO,DB,Martin Emerson,Martin,INA
 2026,13,CLE,DL,Alex Wright,Alex,RES
 2026,13,MIA,TE,Greg Dulcich,Greg,ACT
 2026,13,NE,DB,Marcus Jones,Marcus,ACT
@@ -1030,26 +1030,26 @@ season,week,team,position,full_name,football_name,status
 2026,13,ARI,RB,Tyler Allgeier,Tyler,ACT
 2026,13,ATL,DB,Delarrin Turner-Yell,Delarrin,RES
 2026,13,KC,OL,Matt Waletzko,Matt,RES
-2026,13,ARI,RB,Jerome Ford,Jerome,DEV
+2026,13,ARI,RB,Jerome Ford,Jerome,ACT
 2026,4,MIN,RB,Jerome Ford,Jerome,CUT
 2026,13,TB,DB,Zyon McCollum,Zyon,ACT
 2026,3,GB,DL,Eric Johnson,Eric,DEV
 2026,10,CLE,DL,Eric Johnson,Eric,TRC
 2026,13,DAL,DL,Otito Ogbonnia,Otito,ACT
 2026,13,CHI,LB,D'Marco Jackson,D'Marco,ACT
-2026,13,PIT,DL,Esezi Otomewo,Esezi,ACT
+2026,13,PIT,DL,Esezi Otomewo,Esezi,INA
 2026,13,DAL,DB,DaRon Bland,Daron,RES
 2026,13,NO,RB,Ty Chandler,Ty,RES
 2026,13,ARI,TE,Teagan Quitoriano,Teagan,ACT
 2026,13,DEN,OL,Luke Wattenberg,Luke,ACT
-2026,13,MIA,DL,Matthew Butler,Matthew,DEV
+2026,13,MIA,DL,Matthew Butler,Matthew,ACT
 2026,13,DET,LB,Damone Clark,Damone,RES
 2026,13,DAL,TE,James Mitchell,James,ACT
 2026,13,NO,DL,John Ridgeway,John,ACT
 2026,13,KC,P,Matt Araiza,Matt,ACT
 2026,13,SF,OL,Vederian Lowe,Vederian,ACT
 2026,13,BUF,DB,Christian Benford,Christian,ACT
-2026,13,DET,LB,Malcolm Rodriguez,Malcolm,ACT
+2026,13,DET,LB,Malcolm Rodriguez,Malcolm,RES
 2026,12,LV,WR,Jalen Nailor,Jalen,ACT
 2026,12,IND,TE,Andrew Ogletree,Andrew,ACT
 2026,13,DEN,DL,Jordan Jackson,Jordan,ACT
@@ -1079,7 +1079,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,MIN,DB,D'Anthony Bell,D'Anthony,DEV
 2026,13,PIT,OL,Brock Hoffman,Brock,ACT
 2026,9,HOU,TE,Zaire Mitchell-Paden,Zaire,CUT
-2026,13,CLE,TE,Zaire Mitchell-Paden,Zaire,DEV
+2026,13,CLE,TE,Zaire Mitchell-Paden,Zaire,ACT
 2026,13,NE,TE,Tanner Conner,Tanner,DEV
 2026,1,SEA,OL,Kellen Diesch,Kellen,CUT
 2026,8,KC,DB,Kader Kohou,Kader,DEV
@@ -1103,7 +1103,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,BUF,OL,Alec Anderson,Alec,ACT
 2026,12,NYJ,DL,Kingsley Jonathan,Kingsley,RES
 2026,13,CLE,OL,Obinna Eze,Obinna,DEV
-2026,13,HOU,LB,Jake Hansen,Jake,ACT
+2026,13,HOU,LB,Jake Hansen,Jake,INA
 2026,12,LV,DB,Tristin McCollum,Tristin,ACT
 2026,13,NYG,DB,Raheem Layne,Raheem,DEV
 2026,13,NO,TE,Stone Smartt,Stone,DEV
@@ -1128,7 +1128,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,DAL,RB,Malik Davis,Malik,RES
 2026,1,TB,WR,Dennis Houston,Dennis,CUT
 2026,13,DAL,DB,Juanyeh Thomas,Juanyeh,DEV
-2026,13,TEN,DL,Timmy Horne,Timmy,ACT
+2026,13,TEN,DL,Timmy Horne,Timmy,CUT
 2026,13,LA,LB,Nate Landman,Nate,ACT
 2026,13,TEN,RB,Julius Chestnut,Julius,ACT
 2026,13,ARI,LB,Jack Gibbens,Jack,ACT
@@ -1146,8 +1146,8 @@ season,week,team,position,full_name,football_name,status
 2026,6,NE,RB,Hassan Haskins,Hassan,CUT
 2026,1,TEN,OL,Zach Thomas,Zachary,CUT
 2026,1,ATL,OL,Andrew Stueber,Andrew,CUT
-2026,13,HOU,LB,Jacob Hummel,Jake,ACT
-2026,13,NE,DL,Benton Whitley,Benton,DEV
+2026,13,HOU,LB,Jacob Hummel,Jake,RES
+2026,13,NE,DL,Benton Whitley,Benton,ACT
 2026,13,HOU,DB,Ja'Marcus Ingram,Ja'Marcus,DEV
 2026,13,TEN,LB,Jermaine Johnson II,Jermaine,ACT
 2026,12,IND,WR,Alec Pierce,Alec,RES
@@ -1159,7 +1159,7 @@ season,week,team,position,full_name,football_name,status
 2026,1,CHI,WR,Maurice Alexander,Maurice,CUT
 2026,13,NE,DL,Jeremiah Pharms Jr.,Jeremiah,DEV
 2026,12,NYJ,WR,Garrett Wilson,Garrett,ACT
-2026,13,ATL,WR,Jahan Dotson,Jahan,ACT
+2026,13,ATL,WR,Jahan Dotson,Jahan,INA
 2026,13,WAS,WR,Treylon Burks,Treylon,ACT
 2026,13,CIN,DB,Daxton Hill,Dax,ACT
 2026,13,ARI,TE,Trey McBride,Trey,ACT
@@ -1180,16 +1180,16 @@ season,week,team,position,full_name,football_name,status
 2026,13,KC,OL,Joshua Ezeudu,Joshua,INA
 2026,13,ATL,LB,DeAngelo Malone,DeAngelo,RES
 2026,13,WAS,TE,Chig Okonkwo,Chigoziem,ACT
-2026,13,HOU,LB,Chad Muma,Chad,DEV
+2026,13,HOU,LB,Chad Muma,Chad,ACT
 2026,13,SEA,OL,Abraham Lucas,Abraham,ACT
 2026,13,CAR,OL,Luke Fortner,Luke,ACT
 2026,13,ATL,DL,Cameron Thomas,Cameron,ACT
-2026,13,NE,WR,Romeo Doubs,Romeo,RES
+2026,13,NE,WR,Romeo Doubs,Romeo,ACT
 2026,13,GB,OL,Zach Bako-Bewele,Zach,RES
 2026,13,CLE,OL,Zion Johnson,Zion,ACT
 2026,13,WAS,LB,Leo Chenal,Leo,RES
 2026,13,SEA,OL,Charles Cross,Charles,ACT
-2026,13,ATL,LB,Brian Asamoah II,Brian,DEV
+2026,13,ATL,LB,Brian Asamoah II,Brian,ACT
 2026,12,ATL,LB,Christian Harris,Christian,CUT
 2026,12,LV,OL,Tyler Linderbaum,Tyler,ACT
 2026,10,ATL,LB,Drake Jackson,Drake,CUT
@@ -1235,7 +1235,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,DEN,DL,Eyioma Uwazurike,Eyioma,RES
 2026,12,IND,DL,Micheal Clemons,Micheal,RES
 2026,3,NYJ,QB,Bailey Zappe,Bailey,CUT
-2026,13,CHI,DB,Kyler Gordon,Kyler,ACT
+2026,13,CHI,DB,Kyler Gordon,Kyler,INA
 2026,12,BAL,OL,Cam Jurgens,Cam,ACT
 2026,4,PHI,OL,Cam Jurgens,Cam,ACT
 2026,12,NYJ,OL,Max Mitchell,Max,RES
@@ -1245,7 +1245,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,JAX,OL,Daniel Faalele,Daniel,ACT
 2026,13,LAC,DB,Jalyn Armour-Davis,Jalyn,DEV
 2026,12,NYJ,RB,Breece Hall,Breece,ACT
-2026,13,TEN,DB,Alontae Taylor,Alontae,ACT
+2026,13,TEN,DB,Alontae Taylor,Alontae,INA
 2026,12,NYJ,DB,Dane Belton,Dane,ACT
 2026,13,GB,WR,Christian Watson,Christian,ACT
 2026,13,DET,DB,Roger McCreary,Roger,ACT
@@ -1272,7 +1272,7 @@ season,week,team,position,full_name,football_name,status
 2026,12,LV,LS,Alex Ward,Alex,ACT
 2026,13,LA,DB,Tanner Ingle,Tanner,DEV
 2026,1,WAS,DB,Quindell Johnson,Quindell,CUT
-2026,13,LAC,DB,Kyu Blu Kelly,Kyu Blu,DEV
+2026,13,LAC,DB,Kyu Blu Kelly,Kyu Blu,ACT
 2026,13,ATL,OL,Andrew Vorhees,Andrew,ACT
 2026,9,BAL,OL,Andrew Vorhees,Andrew,ACT
 2026,13,PHI,DL,Jalen Carter,Jalen,ACT
@@ -1281,7 +1281,7 @@ season,week,team,position,full_name,football_name,status
 2026,2,WAS,DB,Darius Rush,Darius,CUT
 2026,13,DAL,RB,Israel Abanikanda,Israel,DEV
 2026,13,CHI,LB,Noah Sewell,Noah,ACT
-2026,13,CIN,QB,Sean Clifford,Sean,DEV
+2026,13,CIN,QB,Sean Clifford,Sean,ACT
 2026,12,IND,DB,Daniel Scott,Daniel,DEV
 2026,13,PHI,WR,Dontayvion Wicks,Dontayvion,RES
 2026,12,IND,TE,Will Mallory,Will,INA
@@ -1299,7 +1299,7 @@ season,week,team,position,full_name,football_name,status
 2026,1,MIN,DB,Tre Hawkins III,Tre,CUT
 2026,1,CLE,DL,Travis Bell,Travis,CUT
 2026,1,DAL,TE,Zack Kuntz,Zack,CUT
-2026,13,TEN,DB,Jaylon Jones,Jaylon,ACT
+2026,13,TEN,DB,Jaylon Jones,Jaylon,INA
 2026,13,GB,DB,Carrington Valentine,Carrington,ACT
 2026,13,PIT,RB,Lew Nichols III,Lew,ACT
 2026,8,CHI,DB,Anthony Johnson,Anthony,DEV
@@ -1308,7 +1308,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,CHI,QB,Tyson Bagent,Tyson,ACT
 2026,13,NE,OL,Lorenz Metz,Lorenz,DEV
 2026,13,CLE,K,Andre Szmyt,Andre,ACT
-2026,13,MIA,LB,Liam Anderson,Liam,DEV
+2026,13,MIA,LB,Liam Anderson,Liam,ACT
 2026,13,CHI,RB,Zavier Scott,Zavier,RES
 2026,1,TEN,DB,Corey Mayfield Jr.,Corey,CUT
 2026,13,LAC,RB,Keaton Mitchell,Keaton,ACT
@@ -1334,24 +1334,24 @@ season,week,team,position,full_name,football_name,status
 2026,13,ATL,TE,E.J. Jenkins,E.J.,DEV
 2026,12,BAL,LB,Trenton Simpson,Trenton,ACT
 2026,12,BAL,LB,Tavius Robinson,Tavius,RES
-2026,13,GB,DL,Jordon Riley,Jordon,ACT
+2026,13,GB,DL,Jordon Riley,Jordon,INA
 2026,1,JAX,OL,Jerome Carvin,Jerome,CUT
 2026,7,KC,LB,Cam Jones,Cam,CUT
 2026,13,TEN,DL,Truman Jones,Truman,ACT
 2026,9,KC,WR,Nikko Remigio,Nikko,ACT
-2026,13,HOU,WR,Nikko Remigio,Nikko,ACT
+2026,13,HOU,WR,Nikko Remigio,Nikko,INA
 2026,10,MIA,DB,Reese Taylor,Reese,CUT
 2026,8,GB,DB,Kahlef Hailassie,Kahlef,DEV
 2026,10,GB,LB,DJ Johnson,D.J.,DEV
 2026,2,WAS,LB,DJ Johnson,D.J.,CUT
-2026,13,TEN,OL,Chandler Zavala,Chandler,ACT
+2026,13,TEN,OL,Chandler Zavala,Chandler,INA
 2026,4,CAR,OL,Chandler Zavala,Chandler,CUT
 2026,13,ARI,OL,Paris Johnson Jr.,Paris,RES
 2026,13,NO,LB,Tyree Wilson,Tyree,ACT
 2026,13,ATL,RB,Bijan Robinson,Bijan,ACT
 2026,13,SEA,WR,Jaxon Smith-Njigba,Jaxon,ACT
 2026,13,LAC,WR,Quentin Johnston,Quentin,ACT
-2026,13,GB,DL,Mazi Smith,Mazi,DEV
+2026,13,GB,DL,Mazi Smith,Mazi,ACT
 2026,5,MIA,DL,Mazi Smith,Mazi,DEV
 2026,13,CIN,DL,Myles Murphy,Myles,ACT
 2026,13,DAL,TE,Luke Schoonmaker,Luke,ACT
@@ -1361,7 +1361,7 @@ season,week,team,position,full_name,football_name,status
 2026,9,NO,RB,Kendre Miller,Kendre,CUT
 2026,13,DAL,RB,Kendre Miller,Kendre,DEV
 2026,13,DEN,DB,Riley Moss,Riley,ACT
-2026,13,LAC,LB,Daiyan Henley,Daiyan,ACT
+2026,13,LAC,LB,Daiyan Henley,Daiyan,INA
 2026,13,SF,DB,Ji'Ayir Brown,Ji'Ayir,ACT
 2026,13,PHI,RB,Tank Bigsby,Tank,RES
 2026,13,DAL,LB,DeMarvion Overshown,DeMarvion,ACT
@@ -1378,8 +1378,8 @@ season,week,team,position,full_name,football_name,status
 2026,13,ARI,K,Chad Ryland,Chad,ACT
 2026,13,CHI,DB,Clark Phillips III,Clark,ACT
 2026,13,JAX,LB,Ventrell Miller,Ventrell,ACT
-2026,13,ARI,OL,Jon Gaines II,Jon,ACT
-2026,13,LAC,WR,Derius Davis,Derius,ACT
+2026,13,ARI,OL,Jon Gaines II,Jon,INA
+2026,13,LAC,WR,Derius Davis,Derius,INA
 2026,13,CLE,DL,Isaiah McGuire,Isaiah,ACT
 2026,13,SF,DL,Viliami Fehoko Jr.,Viliami,DEV
 2026,13,NYG,WR,Charlie Jones,Charlie,DEV
@@ -1402,19 +1402,19 @@ season,week,team,position,full_name,football_name,status
 2026,13,NO,OL,Colby Sorsdal,Colby,DEV
 2026,13,SEA,OL,Olu Oluwatimi,Olusegun,ACT
 2026,12,LV,DB,Darrell Luter Jr.,Darrell,INA
-2026,13,CHI,OL,Jordan McFadden,Jordan,ACT
+2026,13,CHI,OL,Jordan McFadden,Jordan,INA
 2026,13,JAX,DB,Antonio Johnson,Antonio,ACT
 2026,13,CIN,RB,Chase Brown,Chase,ACT
 2026,13,HOU,LB,Henry To'oTo'o,Henry,ACT
 2026,13,DET,LB,Owen Pappoe,Owen,DEV
 2026,5,TEN,LB,Owen Pappoe,Owen,CUT
-2026,13,NO,OL,Asim Richards,Asim,ACT
+2026,13,NO,OL,Asim Richards,Asim,INA
 2026,12,SF,DL,Rob Beal Jr.,Robert,CUT
 2026,8,MIA,DL,Rob Beal Jr.,Robert,CUT
 2026,1,DET,DB,Eric Scott Jr.,Eric,CUT
 2026,13,DEN,DB,JL Skinner,J.L.,ACT
-2026,13,JAX,WR,Parker Washington,Parker,ACT
-2026,13,HOU,WR,Kayshon Boutte,Kayshon,ACT
+2026,13,JAX,WR,Parker Washington,Parker,INA
+2026,13,HOU,WR,Kayshon Boutte,Kayshon,INA
 2026,13,CLE,OL,Luke Wypler,Luke,ACT
 2026,8,NE,P,Bryce Baringer,Bryce,CUT
 2026,13,NYG,P,Bryce Baringer,Bryce,DEV
@@ -1428,7 +1428,7 @@ season,week,team,position,full_name,football_name,status
 2026,1,JAX,LB,Amari Burney,Amari,CUT
 2026,13,HOU,WR,Xavier Hutchinson,Xavier,ACT
 2026,13,CIN,WR,Andrei Iosivas,Andrei,ACT
-2026,13,TEN,DB,Erick Hallett,Erick,DEV
+2026,13,TEN,DB,Erick Hallett,Erick,ACT
 2026,13,NE,WR,DeMario Douglas,Demario,ACT
 2026,7,HOU,RB,Deuce Vaughn,Deuce,DEV
 2026,13,ARI,DL,Dante Stills,Dante,ACT
@@ -1483,7 +1483,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,NE,TE,Julian Hill,Julian,RES
 2026,13,HOU,DL,Ali Gaye,Ali,RES
 2026,6,HOU,WR,Jared Wayne,Jared,CUT
-2026,13,MIA,WR,Jared Wayne,Jared,ACT
+2026,13,MIA,WR,Jared Wayne,Jared,INA
 2026,13,JAX,OL,Kilian Zierer,Kilian,DEV
 2026,13,DAL,OL,TJ Bass,T.J.,ACT
 2026,13,DAL,TE,Princeton Fant,Princeton,RES
@@ -1501,15 +1501,15 @@ season,week,team,position,full_name,football_name,status
 2026,1,JAX,OL,Ricky Lee,Ricky,CUT
 2026,13,MIN,DL,Jalen Redmond,Jalen,ACT
 2026,13,NO,DB,Rejzohn Wright,Rejzohn,RES
-2026,13,ARI,LB,Eku Leota,Eku,ACT
+2026,13,ARI,LB,Eku Leota,Eku,INA
 2026,13,DEN,TE,Nate Adkins,Nate,ACT
-2026,13,MIN,OL,Henry Byrd,Henry,DEV
+2026,13,MIN,OL,Henry Byrd,Henry,INA
 2026,13,ARI,DB,Art Green,Art,CUT
 2026,1,NYG,DB,Art Green,Art,CUT
 2026,13,CAR,LB,Thomas Incoom,Thomas,ACT
 2026,13,ARI,OL,Demontrey Jacobs,Demontrey,DEV
 2026,12,CLE,RB,Jaleel McLaughlin,Jaleel,CUT
-2026,13,LAC,RB,Jaleel McLaughlin,Jaleel,ACT
+2026,13,LAC,RB,Jaleel McLaughlin,Jaleel,INA
 2026,13,NYG,DL,PJ Mustipher,P.J.,DEV
 2026,13,DEN,OL,Alex Palczewski,Alex,ACT
 2026,13,SEA,RB,Emanuel Wilson,Emanuel,ACT
@@ -1520,13 +1520,13 @@ season,week,team,position,full_name,football_name,status
 2026,13,TB,LS,Evan Deckers,Evan,ACT
 2026,13,TB,OL,Luke Haggard,Luke,DEV
 2026,13,DET,DB,Christian Izien,Christian,ACT
-2026,13,JAX,DB,Kaevon Merriweather,Kaevon,ACT
+2026,13,JAX,DB,Kaevon Merriweather,Kaevon,INA
 2026,13,NE,WR,Ryan Miller,Ryan,DEV
 2026,5,MIA,WR,Ryan Miller,Ryan,ACT
 2026,3,HOU,WR,Mitchell Tinsley,Mitch,DEV
 2026,13,CIN,WR,Mitchell Tinsley,Mitch,ACT
 2026,13,CAR,WR,Brycen Tremayne,Brycen,ACT
-2026,13,DET,DB,Nick Whiteside,Nick,ACT
+2026,13,DET,DB,Nick Whiteside,Nick,INA
 2026,8,BUF,DB,Anthony Kendall,Anthony,CUT
 2026,13,LAC,LB,Caleb Murphy,Caleb,ACT
 2026,13,PHI,OL,John Ojukwu,John,ACT
@@ -1556,7 +1556,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,CHI,OL,Darnell Wright,Darnell,ACT
 2026,13,BUF,TE,Dalton Kincaid,Dalton,ACT
 2026,13,JAX,OL,Anton Harrison,Anton,RES
-2026,13,JAX,TE,Brenton Strange,Brenton,ACT
+2026,13,JAX,TE,Brenton Strange,Brenton,INA
 2026,13,DET,OL,Juice Scruggs,Juice,ACT
 2026,13,ATL,DL,Zacch Pickens,Zacch,DEV
 2026,13,NYG,WR,Jalin Hyatt,Jalin,ACT
@@ -1664,7 +1664,7 @@ season,week,team,position,full_name,football_name,status
 2026,12,JAX,LB,BJ Ojulari,B.J.,DEV
 2026,1,ARI,LB,BJ Ojulari,B.J.,CUT
 2026,13,MIA,LB,BJ Ojulari,B.J.,DEV
-2026,13,MIA,DB,Julius Brents,Julius,ACT
+2026,13,MIA,DB,Julius Brents,Julius,INA
 2026,13,TB,OL,Cody Mauch,Cody,ACT
 2026,8,CIN,OL,Blake Freeland,Blake,DEV
 2026,12,NYJ,OL,Blake Freeland,Blake,ACT
@@ -1703,7 +1703,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,PHI,DB,Andre' Sam,Andre',RES
 2026,1,LAC,LS,Peter Bowden,Peter,CUT
 2026,13,MIA,OL,James Ester,James,DEV
-2026,13,GB,OL,Donovan Jennings,Donovan,ACT
+2026,13,GB,OL,Donovan Jennings,Donovan,INA
 2026,4,CLE,TE,Messiah Swinson,Messiah,CUT
 2026,13,TEN,LB,Jimmy Ciarlo,Jimmy,DEV
 2026,9,SEA,LB,Jimmy Ciarlo,Jimmy,CUT
@@ -1718,7 +1718,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,SEA,RB,George Holani,George,RES
 2026,13,WAS,TE,Jack Westover,Jack,DEV
 2026,13,SEA,DL,Byron Murphy II,Byron,ACT
-2026,13,TB,OL,Trevor Keegan,Trevor,ACT
+2026,13,TB,OL,Trevor Keegan,Trevor,CUT
 2026,8,MIN,OL,Trevor Keegan,Trevor,ACT
 2026,1,MIA,DB,Miles Battle,Miles,CUT
 2026,13,CIN,LB,Swayze Bozeman,Swayze,ACT
@@ -1746,13 +1746,13 @@ season,week,team,position,full_name,football_name,status
 2026,13,DAL,OL,Cooper Beebe,Cooper,ACT
 2026,12,LV,OL,DJ Glaze,Delmar,ACT
 2026,13,CLE,OL,Zak Zinter,Zak,ACT
-2026,13,SF,OL,Dominick Puni,Dominick,ACT
+2026,13,SF,OL,Dominick Puni,Dominick,INA
 2026,13,DAL,LB,Marist Liufau,Marist,ACT
 2026,13,JAX,DB,Jarrian Jones,Jarrian,RES
 2026,13,SF,DL,McKinnley Jackson,McKinnley,DEV
 2026,1,CIN,DL,McKinnley Jackson,McKinnley,CUT
-2026,13,WAS,WR,Luke McCaffrey,Luke,ACT
-2026,13,CAR,TE,Ja'Tavion Sanders,Ja'Tavion,ACT
+2026,13,WAS,WR,Luke McCaffrey,Luke,INA
+2026,13,CAR,TE,Ja'Tavion Sanders,Ja'Tavion,INA
 2026,13,NO,DB,Decamerion Richardson,Decamerion,ACT
 2026,13,PIT,OL,Mason McCormick,Mason,RES
 2026,13,HOU,TE,Cade Stover,Cade,ACT
@@ -1789,10 +1789,10 @@ season,week,team,position,full_name,football_name,status
 2026,10,KC,WR,Bub Means,Bub,DEV
 2026,7,DAL,DB,Caelen Carson,Caelen,CUT
 2026,13,CAR,DB,Caelen Carson,Caelen,DEV
-2026,13,NO,LB,Jaylan Ford,Jaylan,ACT
+2026,13,NO,LB,Jaylan Ford,Jaylan,INA
 2026,13,PIT,DL,Logan Lee,Logan,RES
 2026,13,MIA,DB,Marcellas Dial Jr.,Marcellas,ACT
-2026,13,LAC,RB,Kimani Vidal,Kimani,ACT
+2026,13,LAC,RB,Kimani Vidal,Kimani,INA
 2026,1,TB,WR,Jha'Quan Jackson,Jha'Quan,CUT
 2026,13,CAR,WR,Casey Washington,Casey,DEV
 2026,13,JAX,LB,Jamal Hill,Jamal,DEV
@@ -1838,7 +1838,7 @@ season,week,team,position,full_name,football_name,status
 2026,1,BAL,WR,Cornelius Johnson,Cornelius,CUT
 2026,13,DEN,OL,Nick Gargiulo,Nick,RES
 2026,3,NYG,OL,Kingsley Eguakun,Kingsley,CUT
-2026,13,ARI,OL,Kingsley Eguakun,Kingsley,ACT
+2026,13,ARI,OL,Kingsley Eguakun,Kingsley,CUT
 2026,13,DET,LS,Hogan Hatten,Hogan,ACT
 2026,13,NYG,OL,Bryan Hudson,Bryan,ACT
 2026,12,NYJ,LB,Nate Lynn,Nate,INA
@@ -1848,7 +1848,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,JAX,TE,Brenden Bates,Brenden,DEV
 2026,13,CHI,OL,Theo Benedet,Theo,ACT
 2026,12,BAL,LB,Carl Jones,Carl,DEV
-2026,13,CLE,DL,Jamree Kromah,Jamree,ACT
+2026,13,CLE,DL,Jamree Kromah,Jamree,CUT
 2026,7,CHI,DL,Jamree Kromah,Jamree,ACT
 2026,11,MIA,DL,Jamree Kromah,Jamree,CUT
 2026,9,BAL,QB,Austin Reed,Austin,ACT
@@ -1952,7 +1952,7 @@ season,week,team,position,full_name,football_name,status
 2026,3,MIN,DL,Taki Taimani,Taki,CUT
 2026,13,DET,DL,Taki Taimani,Taki,DEV
 2026,1,LAC,WR,JaQuae Jackson,JaQuae,CUT
-2026,13,NO,DB,Jayden Price,Jayden,DEV
+2026,13,NO,DB,Jayden Price,Jayden,ACT
 2026,13,TEN,OL,JC Latham,J.C.,ACT
 2026,13,DEN,QB,Bo Nix,Bo,ACT
 2026,13,JAX,DL,Ruke Orhorhoro,Ruke,ACT
@@ -2003,10 +2003,10 @@ season,week,team,position,full_name,football_name,status
 2026,12,BAL,RB,Rasheen Ali,Rasheen,ACT
 2026,12,NYJ,RB,Isaiah Davis,Isaiah,ACT
 2026,1,NYG,DB,DJ James,D.J.,CUT
-2026,13,ARI,DB,Max Melton,Max,ACT
+2026,13,ARI,DB,Max Melton,Max,INA
 2026,13,ARI,OL,Isaiah Adams,Isaiah,ACT
 2026,13,DEN,LB,Jonah Elliss,Jonah,RES
-2026,13,GB,RB,MarShawn Lloyd,MarShawn,ACT
+2026,13,GB,RB,MarShawn Lloyd,MarShawn,INA
 2026,13,GB,LB,Ty'Ron Hopper,Ty'Ron,ACT
 2026,13,GB,DB,Evan Williams,Evan,ACT
 2026,13,CIN,TE,Erick All,Erick,RES
@@ -2039,27 +2039,27 @@ season,week,team,position,full_name,football_name,status
 2026,7,ATL,LB,Bralen Trice,Bralen,CUT
 2026,13,HOU,DB,Calen Bullock,Calen,ACT
 2026,7,SEA,OL,Christian Haynes,Christian,ACT
-2026,13,MIA,OL,Christian Haynes,Christian,ACT
+2026,13,MIA,OL,Christian Haynes,Christian,INA
 2026,13,CHI,DL,Austin Booker,Austin,ACT
 2026,13,PHI,DB,Cooper DeJean,Cooper,ACT
 2026,13,ATL,OL,Michael Jerrell,Michael,RES
-2026,13,CHI,TE,Qadir Ismail,Qadir,DEV
+2026,13,CHI,TE,Qadir Ismail,Qadir,ACT
 2026,13,KC,OL,Kingsley Suamataia,Kingsley,ACT
 2026,13,TB,DB,Tykee Smith,Tykee,ACT
-2026,13,NYG,TE,Theo Johnson,Theo,ACT
+2026,13,NYG,TE,Theo Johnson,Theo,INA
 2026,5,ARI,WR,Marvin Harrison Jr.,Marvin,INA
 2026,13,HOU,WR,Marvin Harrison Jr.,Marvin,ACT
 2026,13,GB,LB,Edgerrin Cooper,Edgerrin,RES
-2026,13,NE,QB,Drake Maye,Drake,ACT
+2026,13,NE,QB,Drake Maye,Drake,INA
 2026,13,CLE,DL,Jared Verse,Jared,ACT
 2026,13,ARI,DL,Darius Robinson,Darius,ACT
-2026,13,TB,WR,Jalen McMillan,Jalen,RES
-2026,13,HOU,OL,Blake Fisher,Blake,ACT
+2026,13,TB,WR,Jalen McMillan,Jalen,ACT
+2026,13,HOU,OL,Blake Fisher,Blake,INA
 2026,13,TEN,LB,Cedric Gray,Cedric,ACT
 2026,13,ATL,DL,Brandon Dorlus,Brandon,ACT
 2026,13,NO,DB,Kool-Aid McKinstry,Kool-Aid,ACT
 2026,13,NYG,DB,Tyler Nubin,Tyler,ACT
-2026,13,DET,DB,Ennis Rakestraw Jr.,Ennis,ACT
+2026,13,DET,DB,Ennis Rakestraw Jr.,Ennis,INA
 2026,13,MIA,OL,Caedan Wallace,Caedan,ACT
 2026,13,ARI,DB,Dadrion Taylor-Demerson,Dadrion,ACT
 2026,13,GB,DB,Javon Bullard,Javon,ACT
@@ -2089,7 +2089,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,LAC,OL,Joe Alt,Joe,ACT
 2026,13,WAS,DB,Mike Sainristil,Mike,ACT
 2026,13,MIA,OL,Patrick Paul,Patrick,ACT
-2026,13,BUF,WR,Keon Coleman,Keon,ACT
+2026,13,BUF,WR,Keon Coleman,Keon,INA
 2026,13,HOU,LB,Chris Braswell,Chris,DEV
 2026,13,SEA,DB,Terrion Arnold,Terrion,EXE
 2026,13,GB,OL,Jordan Morgan,Jordan,ACT
@@ -2106,7 +2106,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,ATL,QB,Michael Penix Jr.,Michael,ACT
 2026,13,CHI,QB,Caleb Williams,Caleb,ACT
 2026,13,CHI,WR,Rome Odunze,Rome,ACT
-2026,13,CLE,WR,Malachi Corley,Malachi,ACT
+2026,13,CLE,WR,Malachi Corley,Malachi,INA
 2026,13,ARI,RB,Trey Benson,Trey,RES
 2026,13,NYG,QB,J.J. McCarthy,J.J.,ACT
 2026,3,MIN,QB,J.J. McCarthy,J.J.,INA
@@ -2133,15 +2133,15 @@ season,week,team,position,full_name,football_name,status
 2026,13,GB,LB,Collin Oliver,Collin,RES
 2026,13,PHI,LB,Smael Mondon Jr.,Smael,ACT
 2026,13,MIA,QB,Kyle McCord,Kyle,ACT
-2026,13,CIN,OL,Myles Hinton,Myles,CUT
+2026,13,CIN,OL,Myles Hinton,Myles,DEV
 2026,13,GB,DL,Warren Brinson,Warren,RES
 2026,10,DAL,OL,Ajani Cornelius,Ajani,INA
-2026,13,PHI,OL,Ajani Cornelius,Ajani,ACT
+2026,13,PHI,OL,Ajani Cornelius,Ajani,INA
 2026,1,CIN,DL,Antwaun Powell-Ryland,Antwaun,CUT
 2026,6,ARI,DL,Jay Toia,Jay,CUT
 2026,1,DAL,DL,Jay Toia,Jay,CUT
 2026,13,TEN,DB,Micah Robinson,Micah,ACT
-2026,13,NYG,RB,Phil Mafah,Phil,DEV
+2026,13,NYG,RB,Phil Mafah,Phil,ACT
 2026,1,DAL,RB,Phil Mafah,Phil,CUT
 2026,1,JAX,DL,Tommy Akingbesote,Tommy,CUT
 2026,13,GB,OL,John Williams,John,ACT
@@ -2151,14 +2151,14 @@ season,week,team,position,full_name,football_name,status
 2026,13,GB,DB,Johnathan Baldwin,Johnathan,RES
 2026,12,NYJ,OL,Brant Banks,Brant,DEV
 2026,4,BAL,LB,Jamon Johnson,Jamon,CUT
-2026,13,LAC,RB,Amar Johnson,Amar,DEV
+2026,13,LAC,RB,Amar Johnson,Amar,ACT
 2026,13,TEN,DL,Nazir Stackhouse,Nazir,ACT
 2026,13,DAL,LB,Justin Barron,Justin,ACT
 2026,9,CAR,DB,Zion Childress,Zion,CUT
 2026,13,LAC,DB,Zion Childress,Zion,DEV
 2026,13,DAL,DB,Alijah Clark,Alijah,ACT
 2026,10,ARI,TE,Rivaldo Fairweather,Rivaldo,CUT
-2026,13,HOU,WR,Josh Kelly,Josh,DEV
+2026,13,HOU,WR,Josh Kelly,Josh,ACT
 2026,1,MIA,DL,Seth Coleman-Lyles,Seth,CUT
 2026,1,SEA,DL,Jalan Gaines,Jalan,CUT
 2026,13,ATL,LB,Jared Ivey,Jared,DEV
@@ -2183,7 +2183,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,NYG,WR,LaJohntay Wester,LaJohntay,DEV
 2026,12,BAL,DL,Aeneas Peebles,Aeneas,INA
 2026,2,PHI,DB,Robert Longerbeam,Robert,DEV
-2026,13,ATL,DB,Robert Longerbeam,Robert,ACT
+2026,13,ATL,DB,Robert Longerbeam,Robert,INA
 2026,13,KC,RB,Brashard Smith,Brashard,RES
 2026,13,TEN,OL,Garrett Dellinger,Garrett,ACT
 2026,13,KC,TE,Jake Briningstool,Jake,ACT
@@ -2191,7 +2191,7 @@ season,week,team,position,full_name,football_name,status
 2026,1,PHI,LB,Brandon George,Brandon,CUT
 2026,1,CLE,DL,Coziah Izzard,Coziah,CUT
 2026,13,TB,DB,Kevin Knowles,Kevin,ACT
-2026,13,WAS,OL,Esa Pole,Esa,DEV
+2026,13,WAS,OL,Esa Pole,Esa,INA
 2026,13,KC,DB,Melvin Smith Jr.,Melvin,ACT
 2026,1,TEN,DB,Melvin Smith,Melvin,CUT
 2026,13,MIA,TE,Tre Watson,Tre,DEV
@@ -2212,7 +2212,7 @@ season,week,team,position,full_name,football_name,status
 2026,12,NYJ,OL,Armand Membou,Armand,ACT
 2026,13,CAR,WR,Tetairoa McMillan,Tetairoa,ACT
 2026,13,NO,OL,Kelvin Banks Jr.,Kelvin,ACT
-2026,13,CHI,TE,Colston Loveland,Colston,ACT
+2026,13,CHI,TE,Colston Loveland,Colston,INA
 2026,13,MIA,DL,Kenneth Grant,Kenneth,ACT
 2026,12,IND,TE,Tyler Warren,Tyler,ACT
 2026,13,TB,WR,Emeka Egbuka,Emeka,ACT
@@ -2232,7 +2232,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,TB,DB,Jacob Parrish,Jacob,ACT
 2026,13,LAC,DL,Jamaree Caldwell,Jamaree,ACT
 2026,13,JAX,DB,Caleb Ransaw,Caleb,ACT
-2026,13,JAX,OL,Wyatt Milum,Wyatt,ACT
+2026,13,JAX,OL,Wyatt Milum,Wyatt,INA
 2026,13,NE,OL,Jared Wilson,Jared,ACT
 2026,13,ATL,DB,Xavier Watts,Xavier,ACT
 2026,13,HOU,DB,Jaylin Smith,Jaylin,ACT
@@ -2242,18 +2242,18 @@ season,week,team,position,full_name,football_name,status
 2026,13,DEN,DL,Sai'vion Jones,Sai'vion,RES
 2026,13,MIN,WR,Tai Felton,Tai,ACT
 2026,13,NO,LB,Danny Stutsman,Danny,ACT
-2026,13,ATL,DB,Billy Bowman Jr.,Billy,ACT
+2026,13,ATL,DB,Billy Bowman Jr.,Billy,INA
 2026,13,CIN,LB,Barrett Carter,Barrett,ACT
 2026,13,TB,LB,David Walker,David,ACT
 2026,13,CAR,DB,Lathan Ransom,Lathan,ACT
-2026,13,PIT,LB,Jack Sawyer,Jack,ACT
+2026,13,PIT,LB,Jack Sawyer,Jack,INA
 2026,13,WAS,LB,Kyle Kennard,Kyle,DEV
 2026,1,LAC,LB,Kyle Kennard,Kyle,RES
 2026,13,CLE,RB,Dylan Sampson,Dylan,ACT
 2026,12,IND,OL,Jalen Travis,Jalen,INA
 2026,13,WAS,WR,Jaylin Lane,Jaylin,RES
 2026,12,NYJ,DB,Malachi Moore,Malachi,ACT
-2026,13,NO,DB,Quincy Riley,Quincy,ACT
+2026,13,NO,DB,Quincy Riley,Quincy,INA
 2026,13,CHI,LB,Ruben Hyppolite II,Ruben,RES
 2026,13,DEN,LB,Que Robinson,Que,ACT
 2026,12,LV,DL,Tonka Hemingway,Tonka,INA
@@ -2271,7 +2271,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,CIN,OL,Jalen Rivers,Jalen,ACT
 2026,13,NYG,OL,Marcus Mbow,Marcus,ACT
 2026,13,MIA,DB,Dante Trader Jr.,Dante,ACT
-2026,13,TB,DL,Elijah Roberts,Elijah,ACT
+2026,13,TB,DL,Elijah Roberts,Elijah,INA
 2026,13,LAC,WR,KeAndre Lambert-Smith,KeAndre,ACT
 2026,13,SF,DB,Marques Sigle,Marques,ACT
 2026,12,NYJ,LB,Francisco Mauigoa,Francisco,RES
@@ -2308,7 +2308,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,WAS,LB,Kain Medrano,Kain,ACT
 2026,11,BUF,OL,Chase Lundt,Chase,DEV
 2026,13,SEA,OL,Chase Lundt,Chase,ACT
-2026,13,CLE,WR,Jimmy Horn Jr.,Jimmy,DEV
+2026,13,CLE,WR,Jimmy Horn Jr.,Jimmy,INA
 2026,1,CAR,WR,Jimmy Horn Jr.,Jimmy,ACT
 2026,13,ARI,OL,Hayden Conner,Hayden,ACT
 2026,13,LAC,DB,R.J. Mickens,R.J.,ACT
@@ -2317,7 +2317,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,DEN,P,Jeremy Crawshaw,Jeremy,ACT
 2026,13,MIN,OL,Jack Nelson,Jack,DEV
 2026,13,NYG,TE,Thomas Fidone II,Thomas,ACT
-2026,13,NE,OL,Marcus Bryant,Marcus,ACT
+2026,13,NE,OL,Marcus Bryant,Marcus,INA
 2026,13,JAX,OL,Jonah Monheim,Jonah,ACT
 2026,12,LV,LB,Cody Lindenberg,Cody,ACT
 2026,9,HOU,DL,Kyonte Hamilton,Kyonte,CUT
@@ -2376,11 +2376,11 @@ season,week,team,position,full_name,football_name,status
 2026,13,GB,DB,John Saunders Jr.,John,DEV
 2026,4,NYJ,DB,John Saunders Jr.,John,CUT
 2026,1,NE,DB,John Saunders Jr.,John,CUT
-2026,13,LAC,WR,Theo Wease Jr.,Theo,DEV
+2026,13,LAC,WR,Theo Wease Jr.,Theo,ACT
 2026,1,KC,LB,Kam Arnold,Kam,CUT
-2026,13,WAS,DL,Ricky Barber,Ricky,ACT
+2026,13,WAS,DL,Ricky Barber,Ricky,CUT
 2026,1,WAS,WR,Jacoby Jones,Jacoby,CUT
-2026,13,WAS,LB,Ale Kaho,Ale,ACT
+2026,13,WAS,LB,Ale Kaho,Ale,RES
 2026,1,TB,DB,Robert McDaniel,Robert,CUT
 2026,1,JAX,OL,Timothy McKay,Timothy,CUT
 2026,13,PIT,DB,Car'lin Vigers,Car'lin,DEV
@@ -2443,7 +2443,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,CAR,LB,Ja'Markis Weston,Ja'Markis,DEV
 2026,13,HOU,LS,Austin Brinkman,Austin,ACT
 2026,13,JAX,OL,Eli Cox,Eli,DEV
-2026,13,JAX,DB,Alijah Huzzie,Alijah,DEV
+2026,13,JAX,DB,Alijah Huzzie,Alijah,ACT
 2026,4,HOU,DB,Alijah Huzzie,Alijah,DEV
 2026,13,HOU,LB,K.C. Ossai,K.C.,RES
 2026,13,HOU,DL,Junior Tafuna,Junior,DEV
@@ -2454,9 +2454,9 @@ season,week,team,position,full_name,football_name,status
 2026,1,TB,OL,Nash Hutmacher,Nash,CUT
 2026,13,PHI,OL,Jake Majors,Jake,DEV
 2026,1,TB,DB,Roman Parodie,Roman,CUT
-2026,13,TB,DB,JJ Roberts,J.J.,ACT
+2026,13,TB,DB,JJ Roberts,J.J.,INA
 2026,13,TB,OL,Ben Scott,Ben,DEV
-2026,13,TB,RB,Josh Williams,Josh,DEV
+2026,13,TB,RB,Josh Williams,Josh,ACT
 2026,13,NYG,WR,Dalen Cambre,Dalen,DEV
 2026,13,ATL,WR,Beaux Collins,Beaux,ACT
 2026,13,NYG,LB,Trace Ford,Trace,ACT
@@ -2472,7 +2472,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,DEN,LB,Johnny Walker Jr.,Johnny,DEV
 2026,1,DEN,DL,Kristian Williams,Kristian,CUT
 2026,1,CLE,TE,Jermaine Terry,Jermaine,CUT
-2026,13,CAR,DL,TeRah Edwards,TeRah,ACT
+2026,13,CAR,DL,TeRah Edwards,TeRah,INA
 2026,13,LAC,LB,Marlowe Wax,Marlowe,ACT
 2026,13,LAC,WR,Luke Grimm,Luke,DEV
 2026,13,LAC,QB,DJ Uiagalelei,D.J.,ACT
@@ -2491,7 +2491,7 @@ season,week,team,position,full_name,football_name,status
 2026,12,LV,TE,Carter Runyon,Carter,ACT
 2026,12,LV,DB,Greedy Vance,Greedy,CUT
 2026,13,MIN,LB,Tyler Batty,Tyler,RES
-2026,13,MIN,QB,Max Brosmer,Max,ACT
+2026,13,MIN,QB,Max Brosmer,Max,INA
 2026,13,SEA,OL,Logan Brown,Logan,DEV
 2026,13,MIN,LB,Chaz Chambliss,Chaz,ACT
 2026,1,PHI,OL,Zeke Correll,Zeke,CUT
@@ -2499,10 +2499,10 @@ season,week,team,position,full_name,football_name,status
 2026,1,MIN,WR,Dontae Fleming,Dontae,RES
 2026,1,NYJ,DB,Keenan Garber,Keenan,CUT
 2026,13,MIN,OL,Joe Huber,Joe,ACT
-2026,13,WAS,LB,Austin Keys,Austin,DEV
+2026,13,WAS,LB,Austin Keys,Austin,ACT
 2026,13,TEN,LB,Dorian Mausi,Dorian,ACT
 2026,8,MIN,TE,Bryson Nesbit,Bryson,DEV
-2026,13,MIN,WR,Myles Price,Myles,ACT
+2026,13,MIN,WR,Myles Price,Myles,INA
 2026,13,MIN,DB,Zemaiah Vaughn,Zemaiah,ACT
 2026,13,MIN,TE,Ben Yurosek,Ben,ACT
 2026,13,TEN,OL,Brandon Crenshaw-Dickson,Brandon,ACT
@@ -2511,7 +2511,7 @@ season,week,team,position,full_name,football_name,status
 2026,1,CIN,DB,Jalen Kimber,Jalen,CUT
 2026,13,TEN,WR,Xavier Restrepo,Xavier,ACT
 2026,1,ARI,RB,Tre Stewart,Tre,CUT
-2026,13,PIT,DB,Sebastian Castro,Sebastian,DEV
+2026,13,PIT,DB,Sebastian Castro,Sebastian,ACT
 2026,1,IND,TE,JJ Galbreath,J.J.,CUT
 2026,1,NYG,K,Ben Sauls,Ben,CUT
 2026,1,CAR,WR,Roc Taylor,Roc,CUT
@@ -2519,7 +2519,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,ARI,WR,Ke'Shawn Williams,Ke'Shawn,ACT
 2026,1,NO,DB,Dalys Beanum,Dalys,CUT
 2026,13,NE,DB,Elliott Davison,Elliott,DEV
-2026,13,NO,OL,Easton Kilty,Easton,ACT
+2026,13,NO,OL,Easton Kilty,Easton,INA
 2026,13,CAR,OL,Torricelli Simpkins III,Torricelli,ACT
 2026,1,ATL,DB,Cobee Bryant,Cobee,CUT
 2026,13,KC,RB,Nate Carter,Nate,DEV
@@ -2562,7 +2562,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,PHI,RB,Jaydon Blue,Jaydon,DEV
 2026,13,PHI,OL,Drew Kendall,Drew,ACT
 2026,1,SEA,LB,Pooh Paul Jr.,Chris,CUT
-2026,13,SF,QB,Kurtis Rourke,Kurtis,ACT
+2026,13,SF,QB,Kurtis Rourke,Kurtis,INA
 2026,13,LA,WR,Konata Mumpfield,Konata,ACT
 2026,1,NE,OL,Mehki Butler,Mehki,CUT
 2026,1,CLE,DL,Jamil Muhammad,Jamil,CUT
@@ -2596,7 +2596,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,NO,DL,Vernon Broughton,Vernon,ACT
 2026,13,NO,DB,Jonas Sanker,Jonas,ACT
 2026,13,CAR,RB,Trevor Etienne,Trevor,ACT
-2026,13,ARI,LB,Cody Simon,Cody,ACT
+2026,13,ARI,LB,Cody Simon,Cody,INA
 2026,13,KC,WR,Jalen Royals,Jalen,RES
 2026,13,SEA,DL,Rylie Mills,Rylie,ACT
 2026,13,SEA,WR,Tory Horton,Tory,ACT
@@ -2625,13 +2625,13 @@ season,week,team,position,full_name,football_name,status
 2026,13,SEA,QB,Jalen Milroe,Jalen,ACT
 2026,1,TEN,DB,Keydrain Calligan,Keydrain,CUT
 2026,13,TEN,QB,Cam Ward,Cameron,ACT
-2026,13,NYG,LB,Abdul Carter,Abdul,ACT
+2026,13,NYG,LB,Abdul Carter,Abdul,INA
 2026,13,PIT,DL,Derrick Harmon,Derrick,RES
 2026,13,DEN,DB,Sean Fresch,Sean,DEV
 2026,1,CLE,DL,Patrick Jenkins,Patrick,CUT
 2026,13,CLE,DL,Mason Graham,Mason,ACT
 2026,13,WAS,OL,Josh Conerly Jr.,Josh,ACT
-2026,13,ATL,OL,Cameron Williams,Cameron,ACT
+2026,13,ATL,OL,Cameron Williams,Cameron,INA
 2026,12,BAL,DB,Malaki Starks,Malaki,ACT
 2026,13,GB,DL,Anthony Campbell,Anthony,ACT
 2026,13,NYG,QB,Jaxson Dart,Jaxson,RES
@@ -2642,7 +2642,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,NE,OL,Will Campbell,Will,ACT
 2026,1,DAL,TE,Mitch Van Vooren,Mitchell,DEV
 2026,13,CLE,QB,Dillon Gabriel,Dillon,ACT
-2026,13,TEN,WR,Chimere Dike,Chimere,ACT
+2026,13,TEN,WR,Chimere Dike,Chimere,RES
 2026,13,ARI,DL,Walter Nolen,Walter,ACT
 2026,13,PHI,LB,Jihaad Campbell,Jihaad,ACT
 2026,13,BUF,DB,Maxwell Hairston,Maxwell,ACT
@@ -2651,34 +2651,34 @@ season,week,team,position,full_name,football_name,status
 2026,2,SF,DL,CJ West,C.J.,ACT
 2026,5,ARI,OL,Vershon Lee,Vershon,CUT
 2026,8,CLE,OL,Vershon Lee,Vershon,DEV
-2026,13,NYG,RB,Cam Skattebo,Cam,ACT
+2026,13,NYG,RB,Cam Skattebo,Cam,INA
 2026,13,NE,DB,Craig Woodson,Craig,ACT
 2026,13,JAX,WR,Travis Hunter,Travis,ACT
-2026,13,JAX,RB,Bhayshul Tuten,Bhayshul,ACT
+2026,13,JAX,RB,Bhayshul Tuten,Bhayshul,INA
 2026,13,DEN,DB,Jahdae Barron,Jahdae,ACT
 2026,13,SF,DL,Alfred Collins,Alfred,RES
 2026,12,BAL,LB,Mike Green,Mike,ACT
 2026,13,CIN,LB,Jack Kiser,Jack,ACT
 2026,5,JAX,LB,Jack Kiser,Jack,CUT
-2026,13,BUF,DL,T.J. Sanders,T.J.,ACT
+2026,13,BUF,DL,T.J. Sanders,T.J.,INA
 2026,13,DAL,LB,Donovan Ezeiruaku,Donovan,ACT
 2026,13,GB,OL,Anthony Belton,Anthony,ACT
 2026,13,LAC,WR,Tre Harris,Tre,ACT
 2026,13,DET,OL,Tate Ratledge,Tate,ACT
 2026,12,LV,WR,Jack Bech,Jack,ACT
-2026,13,DEN,RB,RJ Harvey,R.J.,RES
+2026,13,DEN,RB,RJ Harvey,R.J.,ACT
 2026,13,WAS,DB,Trey Amos,Trey,ACT
 2026,13,SEA,DB,Nick Emmanwori,Nick,ACT
 2026,13,NE,RB,TreVeyon Henderson,TreVeyon,RES
 2026,13,CHI,WR,Luther Burden III,Luther,ACT
 2026,12,NYJ,TE,Mason Taylor,Mason,ACT
 2026,13,LA,TE,Terrance Ferguson,Terrance,RES
-2026,13,CIN,LB,Demetrius Knight Jr.,Demetrius,ACT
+2026,13,CIN,LB,Demetrius Knight Jr.,Demetrius,INA
 2026,13,SEA,TE,Elijah Arroyo,Elijah,RES
 2026,13,CHI,OL,Ozzy Trapilo,Ozzy,ACT
 2026,13,CHI,DL,Shemar Turner,Shemar,ACT
 2026,13,MIA,OL,Jonah Savaiinaea,Jonah,ACT
-2026,13,NO,QB,Tyler Shough,Tyler,ACT
+2026,13,NO,QB,Tyler Shough,Tyler,INA
 2026,12,IND,DL,Jaylahn Tuimoloau,J.T.,ACT
 2026,13,HOU,OL,Aireontae Ersery,Aireontae,ACT
 2026,13,CAR,LB,Nic Scourton,Nic,RES
@@ -2724,7 +2724,7 @@ season,week,team,position,full_name,football_name,status
 2026,12,LV,RB,Mike Washington Jr.,Mike,ACT
 2026,12,BAL,TE,Matthew Hibner,Matthew,ACT
 2026,13,DAL,DL,LT Overton,L.T.,ACT
-2026,13,TEN,OL,Fernando Carmona,Fernando,RES
+2026,13,TEN,OL,Fernando Carmona,Fernando,ACT
 2026,13,SEA,OL,Beau Stephens,Beau,ACT
 2026,12,LV,DB,Dalton Johnson,Dalton,INA
 2026,13,GB,OL,Jager Burton,Jager,ACT
@@ -2734,7 +2734,7 @@ season,week,team,position,full_name,football_name,status
 2026,12,BAL,RB,Adam Randall,Adam,INA
 2026,12,LV,DB,Hezekiah Masses,Hezekiah,ACT
 2026,13,KC,WR,Cyrus Allen,Cyrus,ACT
-2026,13,PHI,QB,Cole Payton,Cole,ACT
+2026,13,PHI,QB,Cole Payton,Cole,INA
 2026,13,TEN,DL,Jackie Marshall,Jackie,ACT
 2026,13,TEN,OL,Pat Coogan,Pat,ACT
 2026,12,LV,WR,Malik Benson,Malik,ACT
@@ -2883,12 +2883,12 @@ season,week,team,position,full_name,football_name,status
 2026,13,CLE,WR,Denzel Boston,Denzel,ACT
 2026,12,NYJ,DB,D'Angelo Ponds,D'Angelo,ACT
 2026,12,IND,LB,CJ Allen,C.J.,ACT
-2026,13,WAS,WR,Antonio Williams,Antonio,ACT
+2026,13,WAS,WR,Antonio Williams,Antonio,INA
 2026,13,NO,TE,Oscar Delp,Oscar,ACT
 2026,13,NYG,WR,Malachi Fields,Malachi,ACT
 2026,12,IND,DB,A.J. Haulcy,A.J.,ACT
 2026,13,ATL,WR,Zachariah Branch,Zachariah,ACT
-2026,13,JAX,DL,Albert Regis,Albert,ACT
+2026,13,JAX,DL,Albert Regis,Albert,INA
 2026,13,MIN,DL,Domonique Orange,Domonique,ACT
 2026,13,CAR,WR,Chris Brazzell II,Chris,RES
 2026,13,TB,WR,Ted Hurst III,Ted,ACT
@@ -2898,58 +2898,58 @@ season,week,team,position,full_name,football_name,status
 2026,13,SF,RB,Kaelon Black,Kaelon,ACT
 2026,13,MIN,OL,Caleb Tiernan,Caleb,ACT
 2026,13,MIN,DB,Jakobe Thomas,Jakobe,ACT
-2026,13,JAX,DB,Jalen Huskey,Jalen,ACT
+2026,13,JAX,DB,Jalen Huskey,Jalen,INA
 2026,12,NYJ,QB,Cade Klubnik,Cade,ACT
 2026,13,TB,DB,Keionte Scott,Keionte,ACT
 2026,13,LAC,OL,Travis Burke,Travis,ACT
 2026,13,JAX,DL,Wesley Williams,Wesley,ACT
 2026,13,CHI,DB,Malik Muhammad,Malik,ACT
 2026,13,SF,OL,Carver Willis,Carver,ACT
-2026,13,CIN,OL,Connor Lew,Connor,ACT
+2026,13,CIN,OL,Connor Lew,Connor,INA
 2026,13,CAR,DB,Will Lee III,Will,ACT
 2026,13,LAC,DB,Genesis Smith,Genesis,ACT
 2026,13,NO,OL,Jeremiah Wright,Jeremiah,ACT
 2026,13,ATL,LB,Kendal Daniels,Kendal,ACT
 2026,13,NO,WR,Bryce Lance,Bryce,ACT
-2026,13,SF,DB,Ephesians Prysock,Ephesians,ACT
+2026,13,SF,DB,Ephesians Prysock,Ephesians,INA
 2026,13,CIN,WR,Colbie Young,Colbie,ACT
 2026,13,ARI,WR,Reggie Virgil,Reggie,ACT
-2026,13,CAR,OL,Sam Hecht,Sam,ACT
+2026,13,CAR,OL,Sam Hecht,Sam,INA
 2026,13,LAC,DL,Nick Barrett,Nick,ACT
-2026,13,CLE,OL,Parker Brailsford,Parker,ACT
+2026,13,CLE,OL,Parker Brailsford,Parker,INA
 2026,13,WAS,LB,Joshua Josephs,Joshua,ACT
-2026,13,CLE,LB,Justin Jefferson,Justin,ACT
+2026,13,CLE,LB,Justin Jefferson,Justin,INA
 2026,13,CAR,DB,Zakee Wheatley,Zakee,ACT
-2026,13,MIA,TE,Justin Joly,Justin,ACT
+2026,13,MIA,TE,Justin Joly,Justin,INA
 2026,13,SF,LB,Jaden Dugger,Jaden,ACT
-2026,13,TB,DL,DeMonte Capehart,DeMonte,ACT
+2026,13,TB,DL,DeMonte Capehart,DeMonte,INA
 2026,12,IND,DL,George Gumbs Jr.,George,ACT
 2026,13,MIN,RB,Max Bredeson,Max,ACT
-2026,13,TB,OL,Billy Schrauth,Billy,ACT
+2026,13,TB,OL,Billy Schrauth,Billy,INA
 2026,13,MIN,DB,Charles Demmings,Charles,ACT
 2026,13,JAX,TE,Tanner Koziol,Tanner,ACT
-2026,13,CHI,LB,Keyshaun Elliott,Keyshaun,ACT
-2026,13,BUF,DB,Jalon Kilgore,Jalon,ACT
+2026,13,CHI,LB,Keyshaun Elliott,Keyshaun,INA
+2026,13,BUF,DB,Jalon Kilgore,Jalon,INA
 2026,13,CLE,TE,Joe Royer,Joe,RES
-2026,13,NE,DB,Karon Prunty,Karon,ACT
+2026,13,NE,DB,Karon Prunty,Karon,INA
 2026,13,NO,DB,Lorenzo Styles Jr.,Lorenzo,ACT
 2026,13,SF,OL,Enrique Cruz Jr.,Enrique,ACT
 2026,13,BUF,DL,Zane Durant,Zane,RES
-2026,13,CLE,QB,Taylen Green,Taylen,ACT
+2026,13,CLE,QB,Taylen Green,Taylen,INA
 2026,13,ARI,LB,Karson Sharar,Karson,ACT
 2026,13,TB,TE,Bauer Sharp,Bauer,ACT
 2026,13,NYG,DL,Bobby Jamison-Travis,Bobby,ACT
 2026,13,MIA,RB,Kaytron Allen,Kaytron,ACT
 2026,4,WAS,RB,Kaytron Allen,Kaytron,ACT
 2026,12,NYJ,OL,Anez Cooper,Anez,RES
-2026,13,CIN,OL,Brian Parker II,Brian,ACT
+2026,13,CIN,OL,Brian Parker II,Brian,INA
 2026,13,NO,WR,Barion Brown,Barion,ACT
 2026,13,JAX,WR,Josh Cameron,Josh,ACT
-2026,13,NYG,OL,J.C. Davis,J.C.,ACT
+2026,13,NYG,OL,J.C. Davis,J.C.,INA
 2026,13,NYG,LB,Jack Kelly,Jack,ACT
-2026,13,NE,OL,Dametrious Crownover,Dametrious,ACT
+2026,13,NE,OL,Dametrious Crownover,Dametrious,INA
 2026,13,MIN,RB,Demond Claiborne,Demond,RES
-2026,13,LAC,OL,Logan Taylor,Logan,ACT
+2026,13,LAC,OL,Logan Taylor,Logan,INA
 2026,13,JAX,WR,C.J. Williams,C.J.,ACT
 2026,13,LAC,OL,Alex Harkey,Alex,ACT
 2026,13,WAS,OL,Matt Gulbin,Matt,ACT
@@ -2958,11 +2958,11 @@ season,week,team,position,full_name,football_name,status
 2026,12,IND,DL,Caden Curry,Caden,RES
 2026,13,ATL,LB,Harold Perkins Jr.,Harold,ACT
 2026,13,ARI,OL,Jayden Williams,Jayden,ACT
-2026,13,NO,DB,TJ Hall,T.J.,DEV
+2026,13,NO,DB,TJ Hall,T.J.,ACT
 2026,13,CLE,DB,Toriano Pride Jr.,Toriano,ACT
 2026,13,CIN,TE,Jack Endries,Jack,ACT
-2026,13,WAS,QB,Athan Kaliakmanis,Athan,ACT
-2026,13,CIN,DL,Landon Robinson,Landon,ACT
+2026,13,WAS,QB,Athan Kaliakmanis,Athan,INA
+2026,13,CIN,DL,Landon Robinson,Landon,INA
 2026,13,CAR,LB,Jackson Kuwatch,Jackson,ACT
 2026,12,NYJ,DB,VJ Payne,Victor,ACT
 2026,13,ATL,OL,Ethan Onianwa,Ethan,ACT
@@ -2973,12 +2973,12 @@ season,week,team,position,full_name,football_name,status
 2026,13,BUF,P,Tommy Doman Jr.,Tommy,ACT
 2026,13,JAX,LB,Parker Hughes,Parker,RES
 2026,13,BUF,OL,Ar'maj Reed-Adams,Ar'maj,RES
-2026,13,ATL,RB,Jam Miller,Jam,DEV
+2026,13,ATL,RB,Jam Miller,Jam,ACT
 2026,1,NE,RB,Jam Miller,Jam,CUT
 2026,13,DEN,DB,Miles Scott,Miles,DEV
-2026,13,CLE,TE,Carsen Ryan,Carsen,DEV
+2026,13,CLE,TE,Carsen Ryan,Carsen,ACT
 2026,12,IND,WR,Deion Burks,Deion,ACT
-2026,13,DEN,TE,Dallen Bentley,Dallen,ACT
+2026,13,DEN,TE,Dallen Bentley,Dallen,INA
 2026,13,DEN,LB,Red Murdock,Red,DEV
 2026,13,MIA,DL,Rene Konga,Rene,RES
 2026,1,MIA,OL,Kevin Cline,Kevin,CUT
@@ -2994,8 +2994,8 @@ season,week,team,position,full_name,football_name,status
 2026,13,NYG,K,Dominic Zvada,Dominic,ACT
 2026,4,CAR,OL,Isaia Glass,Isaia,DEV
 2026,1,PIT,DB,Jaylon Guilbeau,Jaylon,CUT
-2026,13,CAR,DL,Aaron Hall,Aaron,ACT
-2026,13,CAR,QB,Haynes King,Haynes,ACT
+2026,13,CAR,DL,Aaron Hall,Aaron,INA
+2026,13,CAR,QB,Haynes King,Haynes,INA
 2026,1,CAR,DB,Cam Miller,Cam,CUT
 2026,13,CAR,DL,Parker Petersen,Parker,DEV
 2026,1,NYG,WR,Kobe Prentice,Kobe,CUT
@@ -3006,7 +3006,7 @@ season,week,team,position,full_name,football_name,status
 2026,13,MIA,DL,Rodney McGraw,Rodney,ACT
 2026,1,MIA,DB,Louis Moore,Louis,CUT
 2026,13,MIA,RB,Le'Veon Moss,Le'Veon,RET
-2026,13,PHI,LB,Mason Reiger,Mason,DEV
+2026,13,PHI,LB,Mason Reiger,Mason,ACT
 2026,1,NO,DL,Kahlil Saunders,Kahlil,CUT
 2026,13,CHI,OL,Caden Barnett,Caden,DEV
 2026,1,MIA,RB,Coleman Bennett,Coleman,CUT
@@ -3015,19 +3015,19 @@ season,week,team,position,full_name,football_name,status
 2026,1,CHI,WR,Omari Kelly,Omari,CUT
 2026,1,CHI,OL,Jaren Kump,Jaren,CUT
 2026,13,CHI,TE,Hayden Large,Hayden,RES
-2026,13,CHI,DL,Jayden Loving,Jayden,ACT
+2026,13,CHI,DL,Jayden Loving,Jayden,INA
 2026,12,CHI,QB,Miller Moss,Miller,CUT
 2026,13,NO,OL,Mason Murphy,Mason,ACT
 2026,13,CHI,DB,Skyler Thomas,Skyler,ACT
 2026,13,WAS,WR,Jaden Bradley,Jaden,DEV
 2026,13,WAS,DB,Fred Davis,Fred,DEV
-2026,13,WAS,RB,Robert Henry Jr.,Robert,ACT
+2026,13,WAS,RB,Robert Henry Jr.,Robert,INA
 2026,8,SEA,RB,Robert Henry Jr.,Robert,CUT
 2026,2,GB,WR,Chris Hilton Jr.,Chris,CUT
 2026,13,WAS,TE,Quentin Moore,Quentin,DEV
 2026,1,WAS,DB,Malik Spencer,Malik,RES
 2026,13,WAS,K,Drew Stevens,Drew,ACT
-2026,13,WAS,OL,Tanoa Togiai,Tanoa,ACT
+2026,13,WAS,OL,Tanoa Togiai,Tanoa,INA
 2026,1,ATL,DL,Carlos Allen Jr.,Carlos,DEV
 2026,13,ATL,WR,Vinny Anthony II,Vinny,DEV
 2026,2,ATL,OL,James Brockermeyer,James,DEV
@@ -3036,13 +3036,13 @@ season,week,team,position,full_name,football_name,status
 2026,13,CAR,DB,Malcolm DeWalt IV,Malcolm,ACT
 2026,5,ATL,RB,Cash Jones,Cash,CUT
 2026,13,ATL,OL,Riley Mahlman,Riley,DEV
-2026,13,ATL,QB,Jack Strand,Jack,ACT
+2026,13,ATL,QB,Jack Strand,Jack,INA
 2026,7,ATL,TE,Jack Velling,Jack,DEV
 2026,12,NYJ,DB,Mory Bamba,Mory,DEV
 2026,1,NYJ,WR,Caullin Lacy,Caullin,CUT
 2026,11,NYJ,LB,Nathan Voorhis,Nathan,CUT
 2026,9,JAX,QB,Joey Aguilar,Joey,DEV
-2026,13,ARI,QB,Joey Aguilar,Joey,ACT
+2026,13,ARI,QB,Joey Aguilar,Joey,INA
 2026,13,JAX,DL,T.J. Bollers,T.J.,DEV
 2026,1,JAX,WR,Brady Boyd,Brady,CUT
 2026,13,MIA,WR,Brady Boyd,Brady,DEV
@@ -3151,7 +3151,7 @@ season,week,team,position,full_name,football_name,status
 2026,12,LV,DL,David Blay Jr.,David,DEV
 2026,1,PHI,DL,David Blay Jr.,David,CUT
 2026,13,NE,DB,Channing Canada,Channing,ACT
-2026,13,WAS,WR,Nick DeGennaro,Nick,DEV
+2026,13,WAS,WR,Nick DeGennaro,Nick,ACT
 2026,1,NE,WR,Nick DeGennaro,Nick,CUT
 2026,13,NE,WR,Kyle Dixon,Kyle,DEV
 2026,8,NE,WR,Cameron Dorner,Cameron,DEV
@@ -3226,8 +3226,8 @@ season,week,team,position,full_name,football_name,status
 2026,13,PIT,DB,Daylen Everette,Daylen,ACT
 2026,13,LA,OL,Keagen Trost,Keagen,ACT
 2026,13,NE,TE,Eli Raridon,Eli,ACT
-2026,13,PIT,OL,Gennings Dunker,Gennings,RES
-2026,13,PIT,WR,Kaden Wetjen,Kaden,ACT
+2026,13,PIT,OL,Gennings Dunker,Gennings,ACT
+2026,13,PIT,WR,Kaden Wetjen,Kaden,INA
 2026,13,PIT,RB,Riley Nowakowski,Riley,ACT
 2026,13,LA,WR,CJ Daniels,C.J.,ACT
 2026,13,PIT,DL,Gabe Rubio,Gabe,ACT
@@ -3268,11 +3268,11 @@ season,week,team,position,full_name,football_name,status
 2026,13,TEN,WR,Carnell Tate,Carnell,ACT
 2026,13,DET,OL,Blake Miller,Blake,ACT
 2026,13,HOU,DL,Kayden McDonald,Kayden,ACT
-2026,13,DET,LB,Derrick Moore,Derrick,ACT
+2026,13,DET,LB,Derrick Moore,Derrick,INA
 2026,13,DET,LB,Jimmy Rolder,Jimmy,RES
 2026,13,BUF,WR,Skyler Bell,Skyler,ACT
 2026,13,BUF,LB,Kaleb Elarms-Orr,Kaleb,ACT
-2026,13,DET,DB,Keith Abney II,Keith,ACT
+2026,13,DET,DB,Keith Abney II,Keith,INA
 2026,13,DET,WR,Kendrick Law,Kendrick,RES
 2026,13,DET,DL,Skyler Gill-Howard,Skyler,RES
 2026,1,DET,DL,Tyre West,Tyre,DEV
@@ -3313,19 +3313,19 @@ season,week,team,position,full_name,football_name,status
 2026,1,CAR,DL,Tywone Malone,Tywone,CUT
 2026,1,PIT,DB,Tamon Lynum,Tamon,CUT
 2026,13,PIT,WR,Germie Bernard,Germie,ACT
-2026,13,PIT,RB,Eli Heidenreich,Eli,ACT
+2026,13,PIT,RB,Eli Heidenreich,Eli,INA
 2026,1,TEN,LB,Reid Carrico,Reid,CUT
 2026,5,GB,DB,Marlon Jones,Marlon,CUT
 2026,12,BAL,LB,Zion Young,Zion,ACT
 2026,13,MIN,LB,Jake Golday,Jake,ACT
 2026,13,DEN,RB,Jonah Coleman,Jonah,ACT
 2026,13,KC,DB,Jadon Canady,Jadon,ACT
-2026,13,DEN,OL,Kage Casey,Kage,ACT
+2026,13,DEN,OL,Kage Casey,Kage,INA
 2026,1,TB,DL,Travis Shaw,Travis,CUT
 2026,13,KC,DL,R Mason Thomas,R Mason,ACT
 2026,13,TB,LB,Josiah Trotter,Josiah,ACT
 2026,13,JAX,TE,Nate Boerkircher,Nate,ACT
-2026,13,NYG,OL,Francis Mauigoa,Francis,ACT
+2026,13,NYG,OL,Francis Mauigoa,Francis,INA
 2026,1,NYJ,OL,Courtland Ford,Courtland,CUT
 2026,13,TEN,LB,Keldric Faulk,Keldric,ACT
 2026,13,NYG,LB,Arvell Reese,Arvell,ACT
@@ -3365,9 +3365,9 @@ season,week,team,position,full_name,football_name,status
 2026,13,KC,DL,Peter Woods,Peter,INA
 2026,13,CIN,DL,Cashius Howell,Cashius,RES
 2026,13,CLE,WR,KC Concepcion,K.C.,ACT
-2026,13,BUF,OL,Jude Bowry,Jude,ACT
+2026,13,BUF,OL,Jude Bowry,Jude,INA
 2026,12,NYJ,DL,Darrell Jackson Jr.,Darrell,ACT
-2026,13,LAC,WR,Brenen Thompson,Brenen,ACT
+2026,13,LAC,WR,Brenen Thompson,Brenen,RES
 2026,13,DEN,DL,Tyler Onyedim,Tyler,ACT
 2026,12,LV,LB,Keyron Crawford,Keyron,RES
 2026,13,PHI,OL,Markel Bell,Markel,ACT
@@ -3377,12 +3377,12 @@ season,week,team,position,full_name,football_name,status
 2026,13,CHI,TE,Sam Roush,Sam,ACT
 2026,13,HOU,OL,Febechi Nwaiwu,Febechi,ACT
 2026,13,LA,P,Jack Bouwmeester,Jack,DEV
-2026,13,ARI,QB,Carson Beck,Carson,ACT
+2026,13,ARI,QB,Carson Beck,Carson,INA
 2026,12,LV,QB,Fernando Mendoza,Fernando,ACT
 2026,12,LV,DB,Jermod McCoy,Jermod,ACT
-2026,13,ARI,LB,Riley Wilson,Riley,DEV
+2026,13,ARI,LB,Riley Wilson,Riley,ACT
 2026,4,NE,LB,Riley Wilson,Riley,CUT
-2026,13,PIT,QB,Drew Allar,Drew,ACT
+2026,13,PIT,QB,Drew Allar,Drew,INA
 2026,1,MIA,TE,Jeremiah Franklin,Jeremiah,CUT
 2026,13,LA,QB,Ty Simpson,Ty,INA
 2026,13,NE,LB,Gabe Jacas,Gabe,ACT
