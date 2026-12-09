@@ -708,3 +708,4 @@ ts,phase,status,events,rows,api_calls,api_remaining,note
 2026-12-08T17:21:34Z,capture,ok,14,1632,15,4846,hours_before=144; shadow=22; e1=10
 2026-12-08T17:21:44Z,research,ok,0,0,0,,legacy_auto=True; sgp_obs=0
 2026-12-09T02:59:07Z,capture,ok,15,2088,16,4985,hours_before=144; shadow=22; e1=2
+2026-12-09T02:59:11Z,research,ok,0,0,0,,legacy_auto=True; sgp_obs=0
