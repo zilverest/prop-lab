@@ -232,3 +232,11 @@ ts,phase,board_date,board_ts,week_key,model,model_name,slip_no,decision,qualifie
 2026-12-07T17:44:37Z,forward,2026-12-07,2026-12-07T17:44:36Z,2026-12-07,V6,Any 3,0,no_play,0,0,,[],,,,,,,,0,,,,no qualifying cross-game pair
 2026-12-07T17:44:37Z,forward,2026-12-07,2026-12-07T17:44:36Z,2026-12-07,V7,Value Floor,0,no_play,0,0,,[],,,,,,,,0,,,,blocked: actual cross-game parlay quote capture not implemented
 2026-12-07T17:44:37Z,forward,2026-12-07,2026-12-07T17:44:36Z,2026-12-07,V8,Strong Slate,0,no_play,0,0,,[],,,,,,,,0,,,,no qualifying cross-game pair
+2026-12-10T14:43:11Z,forward,2026-12-10,2026-12-10T14:43:11Z,2026-12-07,V1,Strict,0,no_play,0,0,,[],,,,,,,,0,,,,no qualifying cross-game pair
+2026-12-10T14:43:11Z,forward,2026-12-10,2026-12-10T14:43:11Z,2026-12-07,V2,Depth,0,no_play,0,0,,[],,,,,,,,0,,,,no qualifying cross-game pair
+2026-12-10T14:43:11Z,forward,2026-12-10,2026-12-10T14:43:11Z,2026-12-07,V3,Bovada,0,no_play,0,0,,[],,,,,,,,0,,,,no qualifying cross-game pair
+2026-12-10T14:43:11Z,forward,2026-12-10,2026-12-10T14:43:11Z,2026-12-07,V4,DraftKings,0,no_play,0,0,,[],,,,,,,,0,,,,no qualifying cross-game pair
+2026-12-10T14:43:11Z,forward,2026-12-10,2026-12-10T14:43:11Z,2026-12-07,V5,Any 2,0,no_play,0,0,,[],,,,,,,,0,,,,no qualifying cross-game pair
+2026-12-10T14:43:11Z,forward,2026-12-10,2026-12-10T14:43:11Z,2026-12-07,V6,Any 3,0,no_play,0,0,,[],,,,,,,,0,,,,no qualifying cross-game pair
+2026-12-10T14:43:11Z,forward,2026-12-10,2026-12-10T14:43:11Z,2026-12-07,V7,Value Floor,0,no_play,0,0,,[],,,,,,,,0,,,,blocked: actual cross-game parlay quote capture not implemented
+2026-12-10T14:43:11Z,forward,2026-12-10,2026-12-10T14:43:11Z,2026-12-07,V8,Strong Slate,0,no_play,0,0,,[],,,,,,,,0,,,,no qualifying cross-game pair

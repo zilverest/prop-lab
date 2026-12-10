@@ -1348,14 +1348,14 @@
   "918901|player_rush_yds|Tommy DeVito|9.5|Under|kalshi": "223|0.3067|-0.92"
  },
  "parlay_board_last": {
-  "date": "2026-12-07",
+  "date": "2026-12-10",
   "events": [
-   "53191"
+   "918901"
   ],
   "rows": 8,
-  "ts": "2026-12-07T17:44:36Z"
+  "ts": "2026-12-10T14:43:11Z"
  },
- "parlay_gameday_msg_date": "2026-12-07",
+ "parlay_gameday_msg_date": "2026-12-10",
  "parlay_summary_week": "2026-W46",
  "sgp_attempted": {
   "draftkings|23215|23215/player_pass_tds/Lamar Jackson/1.5/Under|23215/player_receptions/Javonte Williams/2.5/Under": "2026-09-25T16:11:03Z",
