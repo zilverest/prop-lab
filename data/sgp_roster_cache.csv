@@ -1400,10 +1400,10 @@ season,week,team,position,full_name,football_name,status
 2026,14,ATL,DB,Jammie Robinson,Jammie,ACT
 2026,14,NO,DB,Jordan Howden,Jordan,ACT
 2026,14,GB,TE,Josh Whyle,Josh,RES
-2026,14,PHI,WR,Justin Shorter,Justin,DEV
+2026,14,PHI,WR,Justin Shorter,Justin,CUT
 2026,4,LV,WR,Justin Shorter,Justin,CUT
 2026,14,SEA,DL,Mike Morris,Mike,ACT
-2026,14,NO,OL,Colby Sorsdal,Colby,DEV
+2026,14,NO,OL,Colby Sorsdal,Colby,CUT
 2026,8,ATL,OL,Colby Sorsdal,Colby,DEV
 2026,1,DET,OL,Colby Sorsdal,Colby,CUT
 2026,14,SEA,OL,Olu Oluwatimi,Olusegun,ACT
@@ -1874,7 +1874,7 @@ season,week,team,position,full_name,football_name,status
 2026,1,ARI,P,Jack Browning,Jack,CUT
 2026,7,MIA,DB,Storm Duck,Storm,CUT
 2026,14,MIA,OL,Andrew Meyer,Andrew,ACT
-2026,14,SEA,DB,Mark Perry,Mark,DEV
+2026,14,SEA,DB,Mark Perry,Mark,CUT
 2026,7,ARI,DB,Mark Perry,Mark,CUT
 2026,1,GB,DB,Mark Perry,Mark,CUT
 2026,10,LAC,TE,Hayden Rucci,Hayden,CUT
@@ -2862,7 +2862,7 @@ season,week,team,position,full_name,football_name,status
 2026,14,LV,RB,Roman Hemby,Roman,DEV
 2026,1,LV,OL,Isaiah Jatta,Isaiah,CUT
 2026,1,LV,DB,Devin Lafayette,Devin,DEV
-2026,14,NO,TE,Matt Lauter,Matt,DEV
+2026,14,NO,TE,Matt Lauter,Matt,CUT
 2026,1,MIN,TE,Matt Lauter,Matt,CUT
 2026,1,LV,DB,Caleb Offord,Caleb,CUT
 2026,14,LV,OL,Justin Pickett,Justin,RES
@@ -3111,7 +3111,7 @@ season,week,team,position,full_name,football_name,status
 2026,5,IND,TE,Kenny Fletcher Jr.,Kenny,CUT
 2026,14,TB,DB,Ayden Garnes,Ayden,ACT
 2026,1,TB,DL,Josiah Green,Josiah,CUT
-2026,14,TB,OL,Henry Lutovsky,Henry,DEV
+2026,14,TB,OL,Henry Lutovsky,Henry,CUT
 2026,14,KC,LB,Jack Pyburn,Jack,DEV
 2026,14,TB,WR,Eric Rivers Jr.,Eric,DEV
 2026,1,PIT,DB,Devan Boykin,Devan,CUT
@@ -3184,7 +3184,7 @@ season,week,team,position,full_name,football_name,status
 2026,1,NO,LB,Michael Heldman,Michael,RES
 2026,14,NO,OL,Alan Herron,Alan,DEV
 2026,1,CLE,DB,Jeremiah McClendon,Jeremiah,CUT
-2026,14,NO,DL,Jay'Viar Suggs,Jay'viar,DEV
+2026,14,NO,DL,Jay'Viar Suggs,Jay'viar,CUT
 2026,14,NO,OL,Alex Wollschlaeger,Alex,DEV
 2026,14,TB,LB,Caden Fordham,Caden,DEV
 2026,3,TB,DL,Deshawn McKnight,DeShawn,CUT
@@ -3259,7 +3259,7 @@ season,week,team,position,full_name,football_name,status
 2026,1,ATL,LB,Daveren Rayner,Daveren,CUT
 2026,14,NYJ,LB,Jaden Keller,Jaden,ACT
 2026,14,CLE,DB,Michael Coats Jr.,Michael,DEV
-2026,14,NE,LB,Xavier Holmes,Xavier,DEV
+2026,14,NE,LB,Xavier Holmes,Xavier,CUT
 2026,14,LA,DB,Nick Andersen,Nick,DEV
 2026,14,LA,QB,Matthew Caldwell,Matthew,RES
 2026,14,LA,RB,Dean Connors,Dean,RES
