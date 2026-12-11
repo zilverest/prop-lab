@@ -720,3 +720,4 @@ ts,phase,status,events,rows,api_calls,api_remaining,note
 2026-12-11T07:44:37Z,capture,ok,0,0,1,4745,hours_before=30.0; shadow=0; e1=0
 2026-12-11T07:44:40Z,research,ok,0,0,0,,legacy_auto=False; sgp_obs=0
 2026-12-11T22:35:38Z,capture,ok,14,12658,15,4733,hours_before=144; shadow=22; e1=62
+2026-12-11T22:35:58Z,research,ok,0,0,0,,legacy_auto=True; sgp_obs=0
