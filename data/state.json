@@ -11494,14 +11494,26 @@
   "931677|player_rush_yds|Omarion Hampton|89.5|Under|kalshi": "-223|0.6829|-1.08"
  },
  "parlay_board_last": {
-  "date": "2026-12-10",
+  "date": "2026-12-13",
   "events": [
-   "918901"
+   "53192",
+   "925939",
+   "931655",
+   "931671",
+   "931662",
+   "931670",
+   "931676",
+   "53193",
+   "931663",
+   "931677",
+   "925219",
+   "53194",
+   "925970"
   ],
   "rows": 8,
-  "ts": "2026-12-10T14:43:11Z"
+  "ts": "2026-12-13T13:45:28Z"
  },
- "parlay_gameday_msg_date": "2026-12-10",
+ "parlay_gameday_msg_date": "2026-12-13",
  "parlay_summary_week": "2026-W46",
  "sgp_attempted": {
   "draftkings|23215|23215/player_pass_tds/Lamar Jackson/1.5/Under|23215/player_receptions/Javonte Williams/2.5/Under": "2026-09-25T16:11:03Z",
@@ -13538,7 +13550,7 @@
   "fanduel|931677|931677/player_rush_yds/Fernando Mendoza/9.5/Under|931677/player_rush_yds/Justin Herbert/14.5/Under": "2026-12-12T12:49:53Z"
  },
  "sgp_roster_cache": {
-  "downloaded_at": "2026-12-12T12:49:53Z",
+  "downloaded_at": "2026-12-13T13:45:28Z",
   "rows": 3454,
   "season": 2026,
   "source": "https://github.com/nflverse/nflverse-data/releases/download/weekly_rosters/roster_weekly_2026.csv"

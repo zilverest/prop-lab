@@ -1921,7 +1921,7 @@ season,week,team,position,full_name,football_name,status
 2026,1,CLE,P,Nik Constantinou,Nik,CUT
 2026,14,DEN,OL,Frank Crum,Frank,RES
 2026,3,MIA,DL,Jordan Miller,Jordan,DEV
-2026,14,DEN,DL,Jordan Miller,Jordan,DEV
+2026,14,DEN,DL,Jordan Miller,Jordan,CUT
 2026,14,IND,K,Spencer Shrader,Spencer,ACT
 2026,8,GB,QB,Kedon Slovis,Kedon,DEV
 2026,13,ARI,QB,Kedon Slovis,Kedon,ACT
@@ -2535,7 +2535,7 @@ season,week,team,position,full_name,football_name,status
 2026,14,MIN,TE,Ben Yurosek,Ben,ACT
 2026,14,TEN,OL,Brandon Crenshaw-Dickson,Brandon,ACT
 2026,8,ARI,DL,Cam Horsley,Cam,DEV
-2026,14,TEN,DL,Cam Horsley,Cam,DEV
+2026,14,TEN,DL,Cam Horsley,Cam,CUT
 2026,12,CAR,DL,Cam Horsley,Cam,CUT
 2026,1,CIN,DB,Jalen Kimber,Jalen,CUT
 2026,14,TEN,WR,Xavier Restrepo,Xavier,ACT
