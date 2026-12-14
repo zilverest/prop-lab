@@ -1390,26 +1390,14 @@
   "53195|player_rush_yds|Trevor Lawrence|9.5|Under|kalshi": "156|0.3866|-1.03"
  },
  "parlay_board_last": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "events": [
-   "53192",
-   "925939",
-   "931655",
-   "931671",
-   "931662",
-   "931670",
-   "931676",
-   "53193",
-   "931663",
-   "931677",
-   "925219",
-   "53194",
-   "925970"
+   "53195"
   ],
   "rows": 8,
-  "ts": "2026-12-13T13:45:28Z"
+  "ts": "2026-12-14T23:07:17Z"
  },
- "parlay_gameday_msg_date": "2026-12-13",
+ "parlay_gameday_msg_date": "2026-12-14",
  "parlay_summary_week": "2026-W46",
  "sgp_attempted": {
   "draftkings|23215|23215/player_pass_tds/Lamar Jackson/1.5/Under|23215/player_receptions/Javonte Williams/2.5/Under": "2026-09-25T16:11:03Z",
@@ -3450,7 +3438,7 @@
   "fanduel|931677|931677/player_rush_yds/Fernando Mendoza/9.5/Under|931677/player_rush_yds/Justin Herbert/14.5/Under": "2026-12-12T12:49:53Z"
  },
  "sgp_roster_cache": {
-  "downloaded_at": "2026-12-13T13:45:28Z",
+  "downloaded_at": "2026-12-14T23:07:17Z",
   "rows": 3454,
   "season": 2026,
   "source": "https://github.com/nflverse/nflverse-data/releases/download/weekly_rosters/roster_weekly_2026.csv"
