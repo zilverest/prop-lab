@@ -3101,6 +3101,7 @@
   "draftkings|53195|53195/player_reception_yds/Jaylen Warren/9.5/Under|53195/player_receptions/Michael Pittman Jr./1.5/Over": "2026-12-12T12:49:53Z",
   "draftkings|53195|53195/player_reception_yds/Jaylen Warren/9.5/Under|53195/player_rush_yds/J.K. Dobbins/9.5/Under": "2026-12-14T23:45:21Z",
   "draftkings|53195|53195/player_reception_yds/Jaylen Warren/9.5/Under|53195/player_rush_yds/Trevor Lawrence/9.5/Over": "2026-12-11T22:35:42Z",
+  "draftkings|53197|53197/player_receptions/Cooper Kupp/2.5/Over|53197/player_rush_yds/Zach Charbonnet/74.5/Under": "2026-12-15T17:20:28Z",
   "draftkings|53245|53245/player_pass_tds/Jalon Daniels/0.5/Under|53245/player_receptions/Cade Otton/3.5/Over": "2026-10-15T15:54:10Z",
   "draftkings|53245|53245/player_pass_tds/Jalon Daniels/0.5/Under|53245/player_receptions/Germie Bernard/2.5/Under": "2026-10-16T10:16:42Z",
   "draftkings|53245|53245/player_pass_tds/Jalon Daniels/0.5/Under|53245/player_receptions/Germie Bernard/3.5/Under": "2026-10-15T20:40:19Z",
@@ -3539,6 +3540,7 @@
   "draftkings|931676|931676/player_receptions/Daniel Bellinger/1.5/Over|931676/player_rush_yds/Cam Ward/9.5/Under": "2026-12-12T12:49:53Z",
   "draftkings|931676|931676/player_receptions/Jameson Williams/3.5/Under|931676/player_rush_yds/Cam Ward/9.5/Under": "2026-12-11T04:56:10Z",
   "draftkings|931677|931677/player_rush_yds/Fernando Mendoza/9.5/Under|931677/player_rush_yds/Justin Herbert/14.5/Under": "2026-12-12T12:49:53Z",
+  "draftkings|988931|988931/player_pass_completions/Caleb Williams/22.5/Over|988931/player_rush_yds/Josh Allen/44.5/Under": "2026-12-15T17:20:28Z",
   "fanduel|23215|23215/player_pass_tds/Lamar Jackson/1.5/Under|23215/player_receptions/Javonte Williams/2.5/Under": "2026-09-25T16:11:03Z",
   "fanduel|23215|23215/player_pass_yds/Lamar Jackson/199.5/Under|23215/player_receptions/Javonte Williams/2.5/Under": "2026-09-26T20:20:37Z",
   "fanduel|23215|23215/player_reception_yds/George Pickens/59.5/Under|23215/player_receptions/Javonte Williams/2.5/Under": "2026-09-24T20:56:16Z",
@@ -4120,6 +4122,7 @@
   "fanduel|53195|53195/player_reception_yds/Jaylen Warren/9.5/Under|53195/player_receptions/Michael Pittman Jr./1.5/Over": "2026-12-12T12:49:53Z",
   "fanduel|53195|53195/player_reception_yds/Jaylen Warren/9.5/Under|53195/player_rush_yds/J.K. Dobbins/9.5/Under": "2026-12-14T23:45:21Z",
   "fanduel|53195|53195/player_reception_yds/Jaylen Warren/9.5/Under|53195/player_rush_yds/Trevor Lawrence/9.5/Over": "2026-12-11T22:35:42Z",
+  "fanduel|53197|53197/player_receptions/Cooper Kupp/2.5/Over|53197/player_rush_yds/Zach Charbonnet/74.5/Under": "2026-12-15T17:20:28Z",
   "fanduel|53245|53245/player_pass_tds/Jalon Daniels/0.5/Under|53245/player_receptions/Cade Otton/3.5/Over": "2026-10-15T15:54:10Z",
   "fanduel|53245|53245/player_pass_tds/Jalon Daniels/0.5/Under|53245/player_receptions/Germie Bernard/2.5/Under": "2026-10-16T10:16:42Z",
   "fanduel|53245|53245/player_pass_tds/Jalon Daniels/0.5/Under|53245/player_receptions/Germie Bernard/3.5/Under": "2026-10-15T20:40:19Z",
@@ -4557,7 +4560,8 @@
   "fanduel|931676|931676/player_pass_tds/Jared Goff/2.5/Over|931676/player_receptions/Daniel Bellinger/1.5/Over": "2026-12-13T07:13:04Z",
   "fanduel|931676|931676/player_receptions/Daniel Bellinger/1.5/Over|931676/player_rush_yds/Cam Ward/9.5/Under": "2026-12-12T12:49:53Z",
   "fanduel|931676|931676/player_receptions/Jameson Williams/3.5/Under|931676/player_rush_yds/Cam Ward/9.5/Under": "2026-12-11T04:56:10Z",
-  "fanduel|931677|931677/player_rush_yds/Fernando Mendoza/9.5/Under|931677/player_rush_yds/Justin Herbert/14.5/Under": "2026-12-12T12:49:53Z"
+  "fanduel|931677|931677/player_rush_yds/Fernando Mendoza/9.5/Under|931677/player_rush_yds/Justin Herbert/14.5/Under": "2026-12-12T12:49:53Z",
+  "fanduel|988931|988931/player_pass_completions/Caleb Williams/22.5/Over|988931/player_rush_yds/Josh Allen/44.5/Under": "2026-12-15T17:20:28Z"
  },
  "sgp_roster_cache": {
   "downloaded_at": "2026-12-14T23:07:17Z",
