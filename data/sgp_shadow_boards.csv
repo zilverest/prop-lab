@@ -1175,3 +1175,4 @@ ts,snapshot_ts,board_date,week_key,event_id,commence_time,home,away,hours_to_kic
 2026-12-16T20:33:17Z,2026-12-16T20:31:14Z,2026-12-16,2026-12-14,53196,2026-12-18T01:15:00Z,Los Angeles Chargers,San Francisco 49ers,28.7,fresh,602,5,0,9,5746,0,18,34,,fresh
 2026-12-17T03:44:52Z,2026-12-17T03:43:29Z,2026-12-16,2026-12-14,53196,2026-12-18T01:15:00Z,Los Angeles Chargers,San Francisco 49ers,21.5,fresh,626,10,2,39,5950,0,18,34,,fresh
 2026-12-17T06:20:45Z,2026-12-17T06:20:13Z,2026-12-17,2026-12-14,53196,2026-12-18T01:15:00Z,Los Angeles Chargers,San Francisco 49ers,18.9,fresh,626,10,2,39,5950,0,16,34,,fresh
+2026-12-17T12:01:58Z,2026-12-17T12:00:22Z,2026-12-17,2026-12-14,53196,2026-12-18T01:15:00Z,Los Angeles Chargers,San Francisco 49ers,13.22,refreshed,670,10,1,40,6698,0,14,26,,fresh
