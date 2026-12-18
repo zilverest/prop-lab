@@ -1178,3 +1178,5 @@ ts,snapshot_ts,board_date,week_key,event_id,commence_time,home,away,hours_to_kic
 2026-12-17T12:01:58Z,2026-12-17T12:00:22Z,2026-12-17,2026-12-14,53196,2026-12-18T01:15:00Z,Los Angeles Chargers,San Francisco 49ers,13.22,refreshed,670,10,1,40,6698,0,14,26,,fresh
 2026-12-17T13:37:52Z,2026-12-17T13:37:24Z,2026-12-17,2026-12-14,53196,2026-12-18T01:15:00Z,Los Angeles Chargers,San Francisco 49ers,11.62,fresh,670,10,1,40,6698,0,18,20,,fresh
 2026-12-18T11:44:40Z,2026-12-18T11:42:36Z,2026-12-18,2026-12-14,53197,2026-12-19T22:00:00Z,Philadelphia Eagles,Seattle Seahawks,34.26,fresh,698,4,1,4,9050,0,6,6,,fresh
+2026-12-18T17:08:39Z,2026-12-18T17:00:24Z,2026-12-18,2026-12-14,53197,2026-12-19T22:00:00Z,Philadelphia Eagles,Seattle Seahawks,28.86,refreshed,738,6,0,14,9982,0,24,24,,fresh
+2026-12-18T17:08:39Z,2026-12-18T17:00:24Z,2026-12-18,2026-12-14,988931,2026-12-20T01:20:00Z,Buffalo Bills,Chicago Bears,32.19,refreshed,930,4,0,6,13392,0,20,18,,fresh
